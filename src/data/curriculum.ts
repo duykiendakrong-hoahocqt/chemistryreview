@@ -1,4 +1,5 @@
 import { Chapter, TheoryCard, ChapterExamData, PeriodicElement, ElectrochemicalRow } from '../types';
+import { GRADE_11_EXAM_BANK } from './grade11ExamBank';
 import { GRADE_12_EXAM_BANK } from './grade12ExamBank';
 
 export const CURRICULUM: Record<number, Chapter[]> = {
@@ -69,6 +70,7 @@ export const CHAPTER_THEORY_DATA: Record<string, TheoryCard[]> = {
 };
 
 export const DEFAULT_EXAM_BANK: Record<string, ChapterExamData> = {
+  ...GRADE_11_EXAM_BANK,
   ...GRADE_12_EXAM_BANK
 };
 

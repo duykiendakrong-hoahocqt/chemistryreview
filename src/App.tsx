@@ -12,6 +12,7 @@ import { ResultView } from './components/ResultView';
 import { AdminPortal } from './components/AdminPortal';
 import { CURRICULUM, DEFAULT_EXAM_BANK } from './data/curriculum';
 import { Chapter, StudentProfile, ExamSubmission, ChapterExamData } from './types';
+import { isShortAnswerCorrect } from './utils/grading';
 
 export default function App() {
   // Navigation State
@@ -158,9 +159,7 @@ export default function App() {
 
     let p3Correct = 0;
     currentExamData.part3.forEach((q, idx) => {
-      const user = (answers.part3[idx] || '').trim().toLowerCase().replace(/,/g, '.');
-      const trueAns = q.ans.trim().toLowerCase().replace(/,/g, '.');
-      if (user && user === trueAns) p3Correct++;
+      if (isShortAnswerCorrect(answers.part3[idx], q.ans)) p3Correct++;
     });
 
     const p1Total = currentExamData.part1.length;
@@ -442,7 +441,7 @@ export default function App() {
                     Chưa có ngân hàng đề cho Chương {currentChapter.num}: {currentChapter.title}
                   </h3>
                   <p className="text-sm text-slate-600 leading-relaxed">
-                    Hiện tại hệ thống đã tích hợp đầy đủ bộ đề ôn tập theo từng chương của <strong>Hóa học Lớp 12</strong>. Giáo viên có thể nạp thêm câu hỏi cho Khối {currentGrade} trong mục <strong>Quản trị GV</strong>.
+                    Hiện tại hệ thống đã tích hợp đầy đủ bộ đề ôn tập theo từng chương của <strong>Hóa học Lớp 11 &amp; Lớp 12</strong>. Giáo viên có thể nạp thêm câu hỏi cho Khối {currentGrade} trong mục <strong>Quản trị GV</strong>.
                   </p>
                   <button
                     onClick={() => setChapterTab('theory')}

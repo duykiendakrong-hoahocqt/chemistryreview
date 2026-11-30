@@ -1,5 +1,6 @@
 import React from 'react';
 import { Chapter, ChapterExamData, ExamSubmission } from '../types';
+import { isShortAnswerCorrect } from '../utils/grading';
 
 interface ResultViewProps {
   chapter: Chapter;
@@ -239,7 +240,7 @@ export const ResultView: React.FC<ResultViewProps> = ({
             {examData.part3.map((q, idx) => {
               const userVal = (userAnswers.part3[idx] || '').trim();
               const trueVal = q.ans.trim();
-              const isCorrect = userVal.toLowerCase().replace(/,/g, '.') === trueVal.toLowerCase().replace(/,/g, '.');
+              const isCorrect = isShortAnswerCorrect(userVal, trueVal);
 
               return (
                 <div

@@ -1,0 +1,2263 @@
+{
+  "schemaVersion": "1.0",
+  "resourceType": "chemistry_question_bank",
+  "title": "Ngân hàng đề ôn tập sau chủ đề – Hóa học 11",
+  "grade": 11,
+  "language": "vi",
+  "source": {
+    "fileName": "XÂY DỰNG ĐỀ ÔN TẬP SAU CHƯƠNG- HÓA HỌC.docx",
+    "sourcePages": "36–55 (số trang in trong tài liệu)",
+    "organization": "Hội đồng bộ môn Hóa học – Cụm chuyên môn số 07",
+    "date": "11/2025"
+  },
+  "formatNotes": {
+    "multipleChoice": "Mỗi câu có một đáp án; nội dung câu hỏi và phương án được giữ chung trong trường question để bảo toàn bố cục nguyên bản.",
+    "trueFalse": "Mỗi câu gồm các mệnh đề a–d; correct=true nghĩa là mệnh đề đúng.",
+    "shortAnswer": "Đáp án có thể là số, giá trị kèm đơn vị hoặc nội dung văn bản."
+  },
+  "qualityControl": {
+    "verified": "Đáp án đã được đối chiếu theo kiến thức hoặc phép tính cơ bản.",
+    "source_key_transcribed": "Đáp án đúng/sai được chép theo ký hiệu trong tài liệu; cần kiểm tra lại các câu có hình/bảng.",
+    "corrected_from_source": "Đã phát hiện và sửa đáp án gốc không phù hợp; explanation nêu lý do.",
+    "needs_teacher_review": "Thiếu hình/bảng/dữ kiện hoặc câu hỏi có điểm chưa rõ; không nên dùng tự động khi chưa duyệt."
+  },
+  "chapters": [
+    {
+      "id": "11-01",
+      "grade": 11,
+      "title": "Cân bằng hóa học",
+      "sections": {
+        "multipleChoice": [
+          {
+            "id": "11-01-MCQ-01",
+            "type": "single_choice",
+            "number": 1,
+            "question": "Câu 1: Phản ứng thuận nghịch là phản ứng\nA. trong cùng điều kiện, phản ứng xảy ra theo hai chiều trái ngược nhau.\nB. có phương trình hoá học được biểu diễn bằng mũi tên một chiều.\nC. chỉ xảy ra theo một chiều nhất định.\nD. xảy ra giữa hai chất khí.",
+            "optionsFormat": "embedded_in_question",
+            "correctOption": "A",
+            "explanation": "Phản ứng thuận nghịch có thể xảy ra theo hai chiều ngược nhau trong cùng điều kiện.",
+            "verification": "verified"
+          },
+          {
+            "id": "11-01-MCQ-02",
+            "type": "single_choice",
+            "number": 2,
+            "question": "Câu 2: Khi một hệ ở trạng thái cân bằng thì trạng thái đó là cân bằng\nA.tĩnh.  \tB. động. \tC.bền.  \tD.không bền.",
+            "optionsFormat": "embedded_in_question",
+            "correctOption": "B",
+            "explanation": "Cân bằng hóa học là cân bằng động: hai phản ứng vẫn diễn ra với tốc độ bằng nhau.",
+            "verification": "verified"
+          },
+          {
+            "id": "11-01-MCQ-03",
+            "type": "single_choice",
+            "number": 3,
+            "question": "Câu 3: Cân bằng hóa học là trạng thái của phản ứng thuận nghịch khi\nA.tốc độ phản ứng thuận lớn hơn tốc độ phản ứng nghịch.\nB.  tốc độ phản ứng thuận bằng tốc độ phản ứng nghịch.\nC. tốc độ phản ứng thuận nhỏ hơn tốc độ phản ứng nghịch.\nD.  tốc độ phản ứng thuận khác tốc độ phản ứng nghịch.",
+            "optionsFormat": "embedded_in_question",
+            "correctOption": "B",
+            "explanation": "Tại cân bằng, tốc độ phản ứng thuận bằng tốc độ phản ứng nghịch.",
+            "verification": "verified"
+          },
+          {
+            "id": "11-01-MCQ-04",
+            "type": "single_choice",
+            "number": 4,
+            "question": "Câu 4: Phản ứng nào sau đây là phản ứng thuận nghịch ?\nA.N2 + 3H2 ⇌ 2NH3.\nB. Fe + 2HCl ⟶ FeCl2 + H2.\nC.H2 + Cl2 ⟶ 2HCl.\nD. 2H2 + O2 ⟶ 2H2O.",
+            "optionsFormat": "embedded_in_question",
+            "correctOption": "A",
+            "explanation": "Phương trình dùng mũi tên hai chiều biểu diễn phản ứng thuận nghịch.",
+            "verification": "verified"
+          },
+          {
+            "id": "11-01-MCQ-05",
+            "type": "single_choice",
+            "number": 5,
+            "question": "Câu 5: Phản ứng nào sau đây là phản ứng thuận nghịch?\nA.Mg + 2HCl ⟶ MgCl2 + H2.\nB. 2SO2 + O2 ⇌ 2SO3.\nC.C2H5OH + 3O2 ⟶2CO2 + 3H2O.\nD. 2KClO3 ⟶ 2KCl + 3O2",
+            "optionsFormat": "embedded_in_question",
+            "correctOption": "B",
+            "explanation": "Phản ứng tạo SO3 từ SO2 và O2 là phản ứng thuận nghịch.",
+            "verification": "verified"
+          },
+          {
+            "id": "11-01-MCQ-06",
+            "type": "single_choice",
+            "number": 6,
+            "question": "Câu 6: Một phản ứng thuận nghịch đạt trạng thái cân bằng hóa học thì tại trạng thái đó\nA. phản ứng thuận dừng lại.\nB.  phản ứng nghịch dừng lại.\nC. nồng độ chất tham gia và sản phẩm bằng nhau.\nD.  nồng độ chất tham gia và sản phẩm không thay đổi.",
+            "optionsFormat": "embedded_in_question",
+            "correctOption": "D",
+            "explanation": "Ở cân bằng, nồng độ các chất không đổi theo thời gian, không nhất thiết bằng nhau.",
+            "verification": "verified"
+          },
+          {
+            "id": "11-01-MCQ-07",
+            "type": "single_choice",
+            "number": 7,
+            "question": "Câu 7: Khi hòa tan Na2SO4 vào nước thu được dung dịch có chứa ion\nA.Na2+ và SO42-.\nB.  Na2+ và SO42-.\nC. Na+ và SO4-.\nD.  Na+ và SO42-.",
+            "optionsFormat": "embedded_in_question",
+            "correctOption": "D",
+            "explanation": "Na2SO4 phân li tạo 2Na+ và SO4^2−.",
+            "verification": "verified"
+          },
+          {
+            "id": "11-01-MCQ-08",
+            "type": "single_choice",
+            "number": 8,
+            "question": "Câu 8: Chất nào sau đây thuộc loại chất điện li mạnh?\nA. H2O.\t\tB.  C2H5OH.\nC. NaCl.\t\tD.  CH3COOH.",
+            "optionsFormat": "embedded_in_question",
+            "correctOption": "C",
+            "explanation": "NaCl là chất điện li mạnh, phân li gần như hoàn toàn trong nước.",
+            "verification": "verified"
+          },
+          {
+            "id": "11-01-MCQ-09",
+            "type": "single_choice",
+            "number": 9,
+            "question": "Câu 9: Chất nào sau đây thuộc loại chất điện li yếu?\nA. HCl.\t\tB.  KNO3.\nC. NaOH.\t\tD.  CH3COOH.",
+            "optionsFormat": "embedded_in_question",
+            "correctOption": "D",
+            "explanation": "CH3COOH là acid yếu, chỉ phân li một phần trong nước.",
+            "verification": "verified"
+          },
+          {
+            "id": "11-01-MCQ-10",
+            "type": "single_choice",
+            "number": 10,
+            "question": "Câu 10: Thí nghiệm với dung dịch sodium chloride (a) và dung dịch saccharose (b) như hình dưới:\nTrong thí nghiệm trên cốc (a) đèn sáng, cốc (b) đèn không sáng chứng tỏ\nA. dung dịch sodium chloride chứa các phân tử NaCl chuyển động tự do.\nB.  dung dịch sodium chloride chứa các hạt mang điện chuyển động tự do, gọi là các ion.\nC. dung dịch saccharose chứa các hạt mang điện chuyển động tự do.\nD. dung dịch sodium chloride và saccharose dẫn điện tốt.",
+            "optionsFormat": "embedded_in_question",
+            "correctOption": "B",
+            "explanation": "Dung dịch NaCl dẫn điện nhờ các ion chuyển động tự do; saccharose không điện li.",
+            "verification": "verified"
+          },
+          {
+            "id": "11-01-MCQ-11",
+            "type": "single_choice",
+            "number": 11,
+            "question": "Câu 11: Kết quả thử tính dẫn điện với dung dịch HClvà dung dịch CH3COOH có cùng nồng độ cho thấy trường hợp cốc đựng dung dịch HCl bóng đèn sáng hơn. Phát biểu nào sau đây là sai?\nA. Dung dịch HCl dẫn điện tốt hơn dung dịch CH3COOH.\nB. Số ion mang điện ở hai dung dịch trên bằng nhau.\nC. Số ion mang điện trong dung dịch HCl lớn hơn dung dịch CH3COOH.\nD.  Acid HCl là chất điện li mạnh, acid CH3COOH là chất điện li yếu.",
+            "optionsFormat": "embedded_in_question",
+            "correctOption": "B",
+            "explanation": "HCl điện li mạnh còn CH3COOH điện li yếu nên số ion tạo ra không bằng nhau.",
+            "verification": "verified"
+          },
+          {
+            "id": "11-01-MCQ-12",
+            "type": "single_choice",
+            "number": 12,
+            "question": "Câu 12: Nhóm chất nào sau đây chỉ gồm các chất không điện li và điện li yếu?\nA. CaCO3, HCl, CH3COONa \tB. Saccharose, ancol etylic, giấm ăn.\nC. K2SO4, Pb(NO3)2, HClO.\tD.  AlCl3, NH4NO3, CuSO4.",
+            "optionsFormat": "embedded_in_question",
+            "correctOption": "B",
+            "explanation": "Saccharose và ethanol không điện li; acid acetic là chất điện li yếu.",
+            "verification": "verified"
+          },
+          {
+            "id": "11-01-MCQ-13",
+            "type": "single_choice",
+            "number": 13,
+            "question": "Câu 13: Hòa tan các chất sau vào nước để được các dung dịch riêng biệt : NaCl, CaO, SO3, saccharose, CH3COOH, C2H5OH, Al2(SO4)3. Trong các dung dịch tạo ra có bao nhiêu dung dịch có khả năng dẫn điện ?\nA. 5.\t\t\tB.  6.\t\t\t\tC.7.\t\t\t\tD.  8.",
+            "optionsFormat": "embedded_in_question",
+            "correctOption": "A",
+            "explanation": "NaCl, CaO (tạo Ca(OH)2), SO3 (tạo H2SO4), CH3COOH và Al2(SO4)3 đều tạo dung dịch dẫn điện.",
+            "verification": "verified"
+          },
+          {
+            "id": "11-01-MCQ-14",
+            "type": "single_choice",
+            "number": 14,
+            "question": "Câu 14: Trong số các chất sau : HNO2, CH3COOH, KMnO4, C6H6, saccharose, C2H5OH, SO2, Cl2, NaClO, NaOH, H2S. Số chất thuộc loại chất điện li là\nA.8.\t\t\tB. 7.\t\t\t\tC. 9.\t\t\t\tD.  10.",
+            "optionsFormat": "embedded_in_question",
+            "correctOption": "B",
+            "explanation": "Nếu tính SO2 là chất điện li do tạo H2SO3 trong nước thì có 7 chất; theo cách phân loại chất điện li thông dụng, SO2 không được xếp trực tiếp là chất điện li và số lượng sẽ khác. Cần đối chiếu quy ước trong tài liệu/đáp án gốc.",
+            "verification": "needs_teacher_review"
+          },
+          {
+            "id": "11-01-MCQ-15",
+            "type": "single_choice",
+            "number": 15,
+            "question": "Câu 15: Trong thực tế, các phản ứng thuận nghịch xảy ra không hoàn toàn nên tại trạng thái cân bằng luôn luôn tồn tại\nA. chỉ các chất tham gia phản ứng.\t\tB.   chỉ các chất sản phẩm tạo thành.\nC. các chất phản ứng và sản phẩm.\t\tD.  chất xúc tác.",
+            "optionsFormat": "embedded_in_question",
+            "correctOption": "C",
+            "explanation": "Ở cân bằng của phản ứng thuận nghịch, cả chất phản ứng và sản phẩm cùng tồn tại.",
+            "verification": "verified"
+          },
+          {
+            "id": "11-01-MCQ-16",
+            "type": "single_choice",
+            "number": 16,
+            "question": "Câu 16: Trong phản ứng thuận nghịch, kết luận nào sao đây là đúng tại thời điểm ban đầu?\nA. Tốc độ phản ứng thuận bằng tốc độ phản ứng nghịch.\nB. Nồng độ các chất trong hệ phản ứng không đổi.\nC. Tốc độ phản ứng nghịch bằng 0 sau đó giảm dần.\nD. Tốc độ phản ứng thuận đạt lớn nhất sau đó giảm dần.",
+            "optionsFormat": "embedded_in_question",
+            "correctOption": "D",
+            "explanation": "Ban đầu chưa có sản phẩm nên tốc độ thuận thường lớn nhất rồi giảm khi nồng độ chất phản ứng giảm.",
+            "verification": "verified"
+          }
+        ],
+        "trueFalse": [
+          {
+            "id": "11-01-TF-01",
+            "type": "true_false_set",
+            "number": 1,
+            "context": "Câu 1: Cho 400 mL dung dịch KOH 0,1 M vào 100 mL dung dịch H2SO4 0,1 M thu được dung dịch Y.",
+            "statements": [
+              {
+                "label": "a",
+                "statement": "Dung dịch Y có chứa các ion K+, SO42- và OH- dư.",
+                "correct": false,
+                "explanation": "Đáp án Đúng/Sai được giữ theo ký hiệu trong tài liệu nguồn; nên đối chiếu nội dung và dữ kiện thí nghiệm trước khi sử dụng."
+              },
+              {
+                "label": "b",
+                "statement": "Nồng độ pH trong dung dịch Y lớn hơn 7.",
+                "correct": true,
+                "explanation": "Đáp án Đúng/Sai được giữ theo ký hiệu trong tài liệu nguồn; nên đối chiếu nội dung và dữ kiện thí nghiệm trước khi sử dụng."
+              },
+              {
+                "label": "c",
+                "statement": "Thể tích dung dịch HCl 10% cần để trung hoà dung dịch Y( biết D = 1,25 g/mL) là 5,84 mL",
+                "correct": true,
+                "explanation": "Đáp án Đúng/Sai được giữ theo ký hiệu trong tài liệu nguồn; nên đối chiếu nội dung và dữ kiện thí nghiệm trước khi sử dụng."
+              },
+              {
+                "label": "d",
+                "statement": "Nồng độ OH- dư là 0,01 M.",
+                "correct": false,
+                "explanation": "Đáp án Đúng/Sai được giữ theo ký hiệu trong tài liệu nguồn; nên đối chiếu nội dung và dữ kiện thí nghiệm trước khi sử dụng."
+              }
+            ],
+            "verification": "source_key_transcribed"
+          },
+          {
+            "id": "11-01-TF-02",
+            "type": "true_false_set",
+            "number": 2,
+            "context": "Câu 2: Quá trình hình thành hang động, thạch nhũ và xâm thực của nước mưa vào đá vôi là một ví dụ điển hình về phản ứng thuận nghịch trong tự nhiên. Nước có chứa CO2 chảy qua đá vôi, bào mòn đá tạo thành Ca(HCO3)2, (phản ứng thuận) góp phần hình thành các hang động. Hợp chất Ca(HCO3)2 trong nước lại bị phân huỷ tạo ra CO2 và CaCO3 (phản ứng nghịch), hình thành các thạch nhũ, măng đá,cột đá.",
+            "statements": [
+              {
+                "label": "a",
+                "statement": "Phương trình hoá học của các phản ứng xảy ra trong hai quá trình thuận nghịch trên như sau:      Ca(HCO3)2(aq) ⇌  CaCO3(s) + H2O(l) + CO2(aq)",
+                "correct": false,
+                "explanation": "Đáp án Đúng/Sai được giữ theo ký hiệu trong tài liệu nguồn; nên đối chiếu nội dung và dữ kiện thí nghiệm trước khi sử dụng."
+              },
+              {
+                "label": "b",
+                "statement": "Calcium carbonate là chất khó hòa tan nên tách ra khỏi dung dịch và kết tủa lại nơi giọt nước rơi xuống, cứ thế tạo thành các nhũ đá trên trần hang có hình nón lộn ngược.",
+                "correct": true,
+                "explanation": "Đáp án Đúng/Sai được giữ theo ký hiệu trong tài liệu nguồn; nên đối chiếu nội dung và dữ kiện thí nghiệm trước khi sử dụng."
+              },
+              {
+                "label": "c",
+                "statement": "Nồng độ CO2 hoà tan trong nước tăng lên thuận lợi cho sự hình thành nhũ đá.",
+                "correct": false,
+                "explanation": "Đáp án Đúng/Sai được giữ theo ký hiệu trong tài liệu nguồn; nên đối chiếu nội dung và dữ kiện thí nghiệm trước khi sử dụng."
+              },
+              {
+                "label": "d",
+                "statement": "Sự tạo thành thạch nhũ trong các hang động do khi calcium hydrogencarbonate hòa tan trong nước đi xuống theo các kẽ nứt, tới trần hang gặp chướng ngại vật, nhỏ giọt rơi xuống đáy hang, do tiếp xúc với không khí trong hang có nhiệt độ cao nên xảy ra phản ứng nghịch chuyển thành calcium carbonate, carbon dioxide và hơi nước.",
+                "correct": true,
+                "explanation": "Đáp án Đúng/Sai được giữ theo ký hiệu trong tài liệu nguồn; nên đối chiếu nội dung và dữ kiện thí nghiệm trước khi sử dụng."
+              }
+            ],
+            "verification": "source_key_transcribed"
+          },
+          {
+            "id": "11-01-TF-03",
+            "type": "true_false_set",
+            "number": 3,
+            "context": "Câu 3: Methanol (CH3OH) là nguyên liệu quan trọng trong công nghiệp hóa học.",
+            "statements": [
+              {
+                "label": "a",
+                "statement": "Phản ứng (2) thích hợp để điều chế CH3OH vì có KC = 8,27.10-1 nhỏ hơn KC của phản ứng (1).",
+                "correct": false,
+                "explanation": "Đáp án Đúng/Sai được giữ theo ký hiệu trong tài liệu nguồn; nên đối chiếu nội dung và dữ kiện thí nghiệm trước khi sử dụng."
+              },
+              {
+                "label": "b",
+                "statement": "Phản ứng (1) phản ứng thuận diễn ra thuận lợi hơn rất nhiều so với phản ứng nghịch.",
+                "correct": true,
+                "explanation": "Đáp án Đúng/Sai được giữ theo ký hiệu trong tài liệu nguồn; nên đối chiếu nội dung và dữ kiện thí nghiệm trước khi sử dụng."
+              },
+              {
+                "label": "c",
+                "statement": "Do phản ứng (1) là phản ứng thuận nghịch có KC = 2,26.104 rất lớn so với phản ứng (2) nên phù hợp điều chế CH3OH.",
+                "correct": true,
+                "explanation": "Đáp án Đúng/Sai được giữ theo ký hiệu trong tài liệu nguồn; nên đối chiếu nội dung và dữ kiện thí nghiệm trước khi sử dụng."
+              },
+              {
+                "label": "d",
+                "statement": "Phản ứng (2) các chất ở trạng thái cân bằng chủ yếu là chất sản phẩm.",
+                "correct": false,
+                "explanation": "Đáp án Đúng/Sai được giữ theo ký hiệu trong tài liệu nguồn; nên đối chiếu nội dung và dữ kiện thí nghiệm trước khi sử dụng."
+              }
+            ],
+            "verification": "source_key_transcribed"
+          },
+          {
+            "id": "11-01-TF-04",
+            "type": "true_false_set",
+            "number": 4,
+            "context": "Câu 4: Một học sinh làm thí nghiệm xác định pH của đất như sau: lấy một lượng đất cho vào nước rồi lọc lấy phần dung dịch. Dùng máy đo pH đo được pH = 4,69.",
+            "statements": [
+              {
+                "label": "a",
+                "statement": "Môi trường của dung dịch là acid.",
+                "correct": true,
+                "explanation": "Đáp án Đúng/Sai được giữ theo ký hiệu trong tài liệu nguồn; nên đối chiếu nội dung và dữ kiện thí nghiệm trước khi sử dụng."
+              },
+              {
+                "label": "b",
+                "statement": "Loại đất trên được gọi là đất chua. Để giảm độ chua cho đất có thể bón vôi.",
+                "correct": true,
+                "explanation": "Đáp án Đúng/Sai được giữ theo ký hiệu trong tài liệu nguồn; nên đối chiếu nội dung và dữ kiện thí nghiệm trước khi sử dụng."
+              },
+              {
+                "label": "c",
+                "statement": "Nồng độ [H+] trong cốc lớn hơn 0,001.",
+                "correct": true,
+                "explanation": "Đáp án Đúng/Sai được giữ theo ký hiệu trong tài liệu nguồn; nên đối chiếu nội dung và dữ kiện thí nghiệm trước khi sử dụng."
+              },
+              {
+                "label": "d",
+                "statement": "Dung dịch trong cốc có [OH-] > [H+] vì pOH > pH.",
+                "correct": false,
+                "explanation": "Đáp án Đúng/Sai được giữ theo ký hiệu trong tài liệu nguồn; nên đối chiếu nội dung và dữ kiện thí nghiệm trước khi sử dụng."
+              }
+            ],
+            "verification": "source_key_transcribed"
+          }
+        ],
+        "shortAnswer": [
+          {
+            "id": "11-01-SA-01",
+            "type": "short_answer",
+            "number": 1,
+            "question": "Cho các yếu tố: nồng độ, nhiệt độ, áp suất, diện tích tiếp xúc, chất xúc tác. Có bao nhiêu yếu tố có thể làm chuyển dịch cân bằng trong phản ứng thuận nghịch?",
+            "answer": "3",
+            "explanation": "Nồng độ, nhiệt độ và áp suất có thể làm chuyển dịch cân bằng; chất xúc tác và diện tích tiếp xúc không làm thay đổi vị trí cân bằng.",
+            "verification": "verified"
+          },
+          {
+            "id": "11-01-SA-02",
+            "type": "short_answer",
+            "number": 2,
+            "question": "Phản ứng điều chế styrene: C6H5CH2CH3(g) ⇌ C6H5CH=CH2(g) + H2(g), ΔrH°298 = 123 kJ. Xét các tác động: tăng áp suất; tăng nhiệt độ; tăng nồng độ ethylbenzene; thêm xúc tác; tách styrene khỏi bình. Có bao nhiêu tác động làm cân bằng chuyển dịch theo chiều thuận?",
+            "answer": "3",
+            "explanation": "Chiều thuận thu nhiệt nên tăng nhiệt độ thuận lợi; tăng nồng độ chất phản ứng và tách sản phẩm cũng kéo cân bằng theo chiều thuận. Tăng áp suất làm dịch chuyển về phía ít mol khí (chiều nghịch); xúc tác không làm dịch chuyển cân bằng.",
+            "verification": "verified"
+          },
+          {
+            "id": "11-01-SA-03",
+            "type": "short_answer",
+            "number": 3,
+            "question": "Cho các chất HClO4, HClO, HF, HNO3, H2S, H2SO3, NaOH, NaCl, CuSO4, CH3COOH. Số chất thuộc loại chất điện li mạnh là bao nhiêu?",
+            "answer": "5",
+            "explanation": "Các chất điện li mạnh trong danh sách: HClO4, HNO3, NaOH, NaCl và CuSO4.",
+            "verification": "verified"
+          },
+          {
+            "id": "11-01-SA-04",
+            "type": "short_answer",
+            "number": 4,
+            "question": "Giá trị pH của dung dịch HCl 0,001 M là bao nhiêu?",
+            "answer": "3",
+            "explanation": "HCl là acid mạnh nên [H+] = 10−3 M; pH = −log[H+] = 3.",
+            "verification": "verified"
+          },
+          {
+            "id": "11-01-SA-05",
+            "type": "short_answer",
+            "number": 5,
+            "question": "Nồng độ mol của ion NO3− trong dung dịch Al(NO3)3 0,05 M là bao nhiêu?",
+            "answer": "0,15 M",
+            "explanation": "Al(NO3)3 phân li tạo 3 ion NO3−; [NO3−] = 3 × 0,05 = 0,15 M.",
+            "verification": "corrected_from_source"
+          },
+          {
+            "id": "11-01-SA-06",
+            "type": "short_answer",
+            "number": 6,
+            "question": "Ở 800 °C, phản ứng CO2(g) + H2(g) ⇌ CO(g) + H2O(g) có Kc = 1. Nồng độ ban đầu của CO2 là 0,2 M và H2 là 0,8 M. Tính nồng độ H2 tại cân bằng.",
+            "answer": "0,64 M",
+            "explanation": "Đặt x là nồng độ CO2 và H2 đã phản ứng: Kc = x²/[(0,2−x)(0,8−x)] = 1 ⇒ x = 0,16 M. Vì vậy [H2]cb = 0,8−0,16 = 0,64 M. Đáp án gốc 0,16 M là độ chuyển hóa x, không phải nồng độ H2 cân bằng.",
+            "verification": "corrected_from_source"
+          }
+        ]
+      }
+    },
+    {
+      "id": "11-02",
+      "grade": 11,
+      "title": "Nitrogen – Sulfur",
+      "sections": {
+        "multipleChoice": [
+          {
+            "id": "11-02-MCQ-01",
+            "type": "single_choice",
+            "number": 1,
+            "question": "Câu 1: Để pha loãng dung dịch H2SO4 đặc, người ta dùng cách nào sau đây?\nA. Rót nhanh dung dịch H2SO4 đặc vào nước.\nB. Rót từ từ nước vào dung dịch H2SO4 đặc.\nC. Rót từ từ dung dịch H2SO4 đặc vào nước, khuấy đều.\nD. Rót nhanh nước vào H2SO4 đặc, đun nóng.",
+            "optionsFormat": "embedded_in_question",
+            "correctOption": "C",
+            "explanation": "Pha loãng acid sulfuric đặc phải rót từ từ acid vào nước và khuấy đều để hạn chế tỏa nhiệt cục bộ.",
+            "verification": "verified"
+          },
+          {
+            "id": "11-02-MCQ-02",
+            "type": "single_choice",
+            "number": 2,
+            "question": "Câu 2: Đặc điểm cấu tạo của phân tử N2 là\nA. có 1 liên kết ba.\t\t\t\tB. có 1 liên kết đôi.\nC. Có 2 liên kết đôi.\t\t\t\tD. có 2 liên kết ba.",
+            "optionsFormat": "embedded_in_question",
+            "correctOption": "A",
+            "explanation": "Phân tử N2 có liên kết ba N≡N.",
+            "verification": "verified"
+          },
+          {
+            "id": "11-02-MCQ-03",
+            "type": "single_choice",
+            "number": 3,
+            "question": "Câu 3: Dung dịch sulfuric acid loãng tác dụng được với 2 chất trong dãy nào sau đây?\nA. S và H2S.\t\t\t\t\tB. Fe và Fe(OH)3.\nC. Cu và Cu(OH)2.\t\t\t\tD. C và CO2.",
+            "optionsFormat": "embedded_in_question",
+            "correctOption": "B",
+            "explanation": "H2SO4 loãng phản ứng với Fe và Fe(OH)3; Cu không phản ứng với acid loãng không có tính oxi hóa.",
+            "verification": "verified"
+          },
+          {
+            "id": "11-02-MCQ-04",
+            "type": "single_choice",
+            "number": 4,
+            "question": "Câu 4: Sulfur dioxide có tính chất hóa học gì?\nA. có tính khử mạnh.\t\t\tB. có tính oxi hoá yếu.\nC. có tính oxi hoá mạnh.\t\t\tD. vừa có tính khử và vừa có tính oxi hoá.",
+            "optionsFormat": "embedded_in_question",
+            "correctOption": "D",
+            "explanation": "Trong SO2, S có số oxi hóa +4 nên SO2 có thể bị oxi hóa hoặc bị khử.",
+            "verification": "verified"
+          },
+          {
+            "id": "11-02-MCQ-05",
+            "type": "single_choice",
+            "number": 5,
+            "question": "Câu 5: Dãy chất nào sau đây gồm những chất đều tác dụng được với dung dịch H2SO4 loãng?\nA. Cu, ZnO, NaOH, CaOCl2.\t\t\t\tB. CuO, Fe(OH)2, Al, NaCl.\nC. Mg, ZnO, Ba(OH)2, CaCO3.\t\t\t\tD. Na, CaCO3, Mg(OH)2, BaSO4.",
+            "optionsFormat": "embedded_in_question",
+            "correctOption": "C",
+            "explanation": "Mg, ZnO, Ba(OH)2 và CaCO3 đều phản ứng với H2SO4 loãng.",
+            "verification": "verified"
+          },
+          {
+            "id": "11-02-MCQ-06",
+            "type": "single_choice",
+            "number": 6,
+            "question": "Câu 6: Ở nhiệt độ thường, nitrogen khá trơ về mặt hoạt động hóa học là do\nA. nitrogen có bán kính nguyên tử nhỏ.\t\tB. nitrogen có độ âm điện lớn.\nC. phân tử nitrogen có liên kết ba bền vững.\tD. phân tử nitrogen không phân cực.",
+            "optionsFormat": "embedded_in_question",
+            "correctOption": "C",
+            "explanation": "Liên kết ba trong phân tử N2 rất bền, làm nitrogen kém hoạt động ở điều kiện thường.",
+            "verification": "verified"
+          },
+          {
+            "id": "11-02-MCQ-07",
+            "type": "single_choice",
+            "number": 7,
+            "question": "Câu 7: Trong các phản ứng, N2 vừa thể hiện tính oxi hóa, vừa thể hiện tính khử là do trong N2 nguyên tử N có\nA. số oxi hóa trung gian.\t\t\t\tB. số oxi hóa cao nhất.\nC. số oxi hóa thấp nhất\t\t\t\tD. hóa trị trung gian.",
+            "optionsFormat": "embedded_in_question",
+            "correctOption": "A",
+            "explanation": "Nitrogen trong N2 có số oxi hóa 0, là mức trung gian giữa −3 và +5.",
+            "verification": "verified"
+          },
+          {
+            "id": "11-02-MCQ-08",
+            "type": "single_choice",
+            "number": 8,
+            "question": "Câu 8: Dạng hình học của phân tử ammonia là\nA. hình tam giác đều.\t\t\t\t\tB. hình tứ diện.\nC. đường thẳng.\t\t\t\t\t\tD. hình chóp tam giác.",
+            "optionsFormat": "embedded_in_question",
+            "correctOption": "D",
+            "explanation": "NH3 có một cặp electron tự do nên có dạng hình chóp tam giác.",
+            "verification": "verified"
+          },
+          {
+            "id": "11-02-MCQ-09",
+            "type": "single_choice",
+            "number": 9,
+            "question": "Câu 9: Tính chất hóa học của NH3 là\nA. tính base, tính khử.\t\t\t\tB. tính base, tính oxi hóa.\nC. tính acid, tính base.\t\t\t\tD. tính acid, tính khử.",
+            "optionsFormat": "embedded_in_question",
+            "correctOption": "A",
+            "explanation": "NH3 có tính base và có tính khử do N có số oxi hóa −3.",
+            "verification": "verified"
+          },
+          {
+            "id": "11-02-MCQ-10",
+            "type": "single_choice",
+            "number": 10,
+            "question": "Câu 10: Dung dịch NH3 phản ứng được với dung dịch nào sau đây?\nA. NaOH.\t\tB. KCl.\t\t\tC. HCl.\t\t\tD. KOH",
+            "optionsFormat": "embedded_in_question",
+            "correctOption": "C",
+            "explanation": "NH3 phản ứng acid-base với HCl tạo NH4Cl.",
+            "verification": "verified"
+          },
+          {
+            "id": "11-02-MCQ-11",
+            "type": "single_choice",
+            "number": 11,
+            "question": "Câu 11: Cho vài giọt quỳ tím vào dung dịch NH3 thì dung dịch chuyển thành\nA. màu hồng.\t\t\tB. màu vàng.\t\t\tC. màu đỏ.\t\tD. màu xanh.",
+            "optionsFormat": "embedded_in_question",
+            "correctOption": "D",
+            "explanation": "Dung dịch ammonia có môi trường base làm quỳ tím hóa xanh.",
+            "verification": "verified"
+          },
+          {
+            "id": "11-02-MCQ-12",
+            "type": "single_choice",
+            "number": 12,
+            "question": "Câu 12: Có thể nhận biết muối ammonium bằng cách cho muối tác dụng với dung dịch kiềm thấy thoát ra một chất khí. Chất khí đó là\nA. NH3.\t\t\tB. H2.\t\t\tC. NO2\t\t\tD. NO.",
+            "optionsFormat": "embedded_in_question",
+            "correctOption": "A",
+            "explanation": "Ion NH4+ tác dụng với kiềm giải phóng khí NH3.",
+            "verification": "verified"
+          },
+          {
+            "id": "11-02-MCQ-13",
+            "type": "single_choice",
+            "number": 13,
+            "question": "Câu 13: Phát biểu nào sau đây không đúng?\nA. Các muối ammonium đều dễ tan trong nước.\nB. Các muối ammonium khi tan trong nước đều phân li hoàn toàn thành ion.\nC. Dưới tác dụng của nhiệt, muối ammonium đều bị phân hủy thành ammonia và acid.\nD. Có thể dùng muối ammonium để đều chế NH3 trong phòng thí nghiệm.",
+            "optionsFormat": "embedded_in_question",
+            "correctOption": "C",
+            "explanation": "Không phải mọi muối ammonium khi nhiệt phân đều tạo NH3 và acid; sản phẩm phụ thuộc anion.",
+            "verification": "verified"
+          },
+          {
+            "id": "11-02-MCQ-14",
+            "type": "single_choice",
+            "number": 14,
+            "question": "Câu 14: Kim loại nào sau đây tác dụng với Sulfur ở nhiệt độ thường?\nA. Thủy ngân.\t\tB. Sắt.\nC. Aluminium. \t\tD. Sodium.",
+            "optionsFormat": "embedded_in_question",
+            "correctOption": "A",
+            "explanation": "Thủy ngân phản ứng với sulfur ở nhiệt độ thường tạo HgS.",
+            "verification": "verified"
+          },
+          {
+            "id": "11-02-MCQ-15",
+            "type": "single_choice",
+            "number": 15,
+            "question": "Câu 15: Hợp chất nào của nitrogen không được tạo ra khi cho HNO3 tác dụng với kim loại?\nA. NO.\t\tB. NH4NO3.\t\tC. NO2\t\t\tD. N2O5.",
+            "optionsFormat": "embedded_in_question",
+            "correctOption": "D",
+            "explanation": "N2O5 không phải sản phẩm khử thường gặp khi HNO3 tác dụng với kim loại.",
+            "verification": "verified"
+          },
+          {
+            "id": "11-02-MCQ-16",
+            "type": "single_choice",
+            "number": 16,
+            "question": "Câu 16: Tính chất nào sau đây không phải tính chất của dung dịch sulfuric acid đặc?\nA. Tính háo nước.\t\t\t\tB. Tính oxi hóa.\nC. Tính acid.\t\t\t\t\tD. Tính khử.",
+            "optionsFormat": "embedded_in_question",
+            "correctOption": "D",
+            "explanation": "H2SO4 đặc có tính acid, oxi hóa và háo nước, không có tính khử.",
+            "verification": "verified"
+          }
+        ],
+        "trueFalse": [
+          {
+            "id": "11-02-TF-01",
+            "type": "true_false_set",
+            "number": 1,
+            "context": "Câu 1: Trong khí thải của quy trình sản xuất thuốc trừ sâu, phân bón hóa học có lẫn khí NH3. Khí này rất độc đối với sức khoẻ của con người và gây ô nhiễm môi trường. Con người hít phải khí này với lượng lớn sẽ gây ngộ độc: ho, đau ngực (nặng: đau thắt ngực, khó thở, thở nhanh, thở khò khò; chảy nước mắt và bỏng mắt, mù mắt, đau họng nặng, đau miệng; mạch nhanh, yếu, sốc; lẫn lộn, đi lại khó khăn, chóng mặt, thiếu sự phối hợp, bồn chồn, ngẩn ngơ).",
+            "statements": [
+              {
+                "label": "a",
+                "statement": "Để xử lí NH3 lẫn trong khí thải, người ta có thể dẫn khí thải qua một bể lọc chứa dung dịch HCl.",
+                "correct": true,
+                "explanation": "Đáp án Đúng/Sai được giữ theo ký hiệu trong tài liệu nguồn; nên đối chiếu nội dung và dữ kiện thí nghiệm trước khi sử dụng."
+              },
+              {
+                "label": "b",
+                "statement": "Tất cả các muối của NH3 đều bền với nhiệt.",
+                "correct": false,
+                "explanation": "Đáp án Đúng/Sai được giữ theo ký hiệu trong tài liệu nguồn; nên đối chiếu nội dung và dữ kiện thí nghiệm trước khi sử dụng."
+              },
+              {
+                "label": "c",
+                "statement": "NH3 có tính base mạnh và tính khử mạnh.",
+                "correct": false,
+                "explanation": "Đáp án Đúng/Sai được giữ theo ký hiệu trong tài liệu nguồn; nên đối chiếu nội dung và dữ kiện thí nghiệm trước khi sử dụng."
+              },
+              {
+                "label": "d",
+                "statement": "Đưa hai đũa thủy tinh có nhúng NH3 đặc và HCl đặc lại gần thấy khói màu trắng xuất hiện.",
+                "correct": true,
+                "explanation": "Đáp án Đúng/Sai được giữ theo ký hiệu trong tài liệu nguồn; nên đối chiếu nội dung và dữ kiện thí nghiệm trước khi sử dụng."
+              }
+            ],
+            "verification": "source_key_transcribed"
+          },
+          {
+            "id": "11-02-TF-02",
+            "type": "true_false_set",
+            "number": 2,
+            "context": "Câu 2: Cho cân bằng hoá học sau: [Phương trình cân bằng trong hình bị thiếu khi trích xuất; kiểm tra trang 41.]",
+            "statements": [
+              {
+                "label": "a",
+                "statement": "Phản ứng trên là phản ứng thu nhiệt.",
+                "correct": false,
+                "explanation": "Đáp án Đúng/Sai được giữ theo ký hiệu trong tài liệu nguồn; nên đối chiếu nội dung và dữ kiện thí nghiệm trước khi sử dụng."
+              },
+              {
+                "label": "b",
+                "statement": "Khi phản ứng đạt đến trạng thái cân bằng, hỗn hợp chất có chứa N2, H2 và NH3.",
+                "correct": true,
+                "explanation": "Đáp án Đúng/Sai được giữ theo ký hiệu trong tài liệu nguồn; nên đối chiếu nội dung và dữ kiện thí nghiệm trước khi sử dụng."
+              },
+              {
+                "label": "c",
+                "statement": "Cân bằng trên dịch chuyển theo chiều thuận khi tăng áp suất và giảm nhiệt độ.",
+                "correct": true,
+                "explanation": "Đáp án Đúng/Sai được giữ theo ký hiệu trong tài liệu nguồn; nên đối chiếu nội dung và dữ kiện thí nghiệm trước khi sử dụng."
+              },
+              {
+                "label": "d",
+                "statement": "Khi tăng nhiệt độ thì tỉ khối của hỗn hợp phản ứng sẽ tăng.",
+                "correct": false,
+                "explanation": "Đáp án Đúng/Sai được giữ theo ký hiệu trong tài liệu nguồn; nên đối chiếu nội dung và dữ kiện thí nghiệm trước khi sử dụng."
+              }
+            ],
+            "verification": "needs_teacher_review"
+          },
+          {
+            "id": "11-02-TF-03",
+            "type": "true_false_set",
+            "number": 3,
+            "context": "Câu 3: Sulfuric acid là hóa chất rất quan trọng, có hoạt tính hóa học rất mạnh",
+            "statements": [
+              {
+                "label": "a",
+                "statement": "Cho thanh Fe (iron) vào dung dịch H2SO4 loãng, iron tan ra, sủi bọt khí.",
+                "correct": true,
+                "explanation": "Đáp án Đúng/Sai được giữ theo ký hiệu trong tài liệu nguồn; nên đối chiếu nội dung và dữ kiện thí nghiệm trước khi sử dụng."
+              },
+              {
+                "label": "b",
+                "statement": "Cho dung dịch BaCl2 vào dung dịch H2SO4, xuất hiện kết tủa đen.",
+                "correct": false,
+                "explanation": "Đáp án Đúng/Sai được giữ theo ký hiệu trong tài liệu nguồn; nên đối chiếu nội dung và dữ kiện thí nghiệm trước khi sử dụng."
+              },
+              {
+                "label": "c",
+                "statement": "Cho vụn đồng (copper) vào dung dịch sulfuric acid đặc nóng, không có xuất hiện khí mùi hắc.",
+                "correct": false,
+                "explanation": "Đáp án Đúng/Sai được giữ theo ký hiệu trong tài liệu nguồn; nên đối chiếu nội dung và dữ kiện thí nghiệm trước khi sử dụng."
+              },
+              {
+                "label": "d",
+                "statement": "Cho từng giọt sulfuric acid đặc vào đường saccharose (C12H22O11) màu trắng, đường chuyển màu nâu sang đen sau đó trào lên khỏi miệng cốc.",
+                "correct": true,
+                "explanation": "Đáp án Đúng/Sai được giữ theo ký hiệu trong tài liệu nguồn; nên đối chiếu nội dung và dữ kiện thí nghiệm trước khi sử dụng."
+              }
+            ],
+            "verification": "source_key_transcribed"
+          },
+          {
+            "id": "11-02-TF-04",
+            "type": "true_false_set",
+            "number": 4,
+            "context": "Câu 4: Ammonium sulfate, (NH4)2SO4 và ammonium nitrate, NH4NO3, được sử dụng làm phân bón. Các muối này có phần trăm khối lượng nitrogen khác nhau. Chúng có ảnh hưởng giống nhau đối với độ pH của đất trung tính.",
+            "statements": [
+              {
+                "label": "a",
+                "statement": "Hai loại phân này đều thuộc loại phân đạm.",
+                "correct": true,
+                "explanation": "Đáp án Đúng/Sai được giữ theo ký hiệu trong tài liệu nguồn; nên đối chiếu nội dung và dữ kiện thí nghiệm trước khi sử dụng."
+              },
+              {
+                "label": "b",
+                "statement": "Phần trăm khối lượng Nitrogen của ammonium nitrat lớn hơn của ammonium sulfate.",
+                "correct": true,
+                "explanation": "Đáp án Đúng/Sai được giữ theo ký hiệu trong tài liệu nguồn; nên đối chiếu nội dung và dữ kiện thí nghiệm trước khi sử dụng."
+              },
+              {
+                "label": "c",
+                "statement": "Ammonium sulfate làm giảm pH của đất.",
+                "correct": true,
+                "explanation": "Đáp án Đúng/Sai được giữ theo ký hiệu trong tài liệu nguồn; nên đối chiếu nội dung và dữ kiện thí nghiệm trước khi sử dụng."
+              },
+              {
+                "label": "d",
+                "statement": "Ammonium nitrat làm tăng pH của đất.",
+                "correct": false,
+                "explanation": "Đáp án Đúng/Sai được giữ theo ký hiệu trong tài liệu nguồn; nên đối chiếu nội dung và dữ kiện thí nghiệm trước khi sử dụng."
+              }
+            ],
+            "verification": "source_key_transcribed"
+          }
+        ],
+        "shortAnswer": [
+          {
+            "id": "11-02-SA-01",
+            "type": "short_answer",
+            "number": 1,
+            "question": "Cho các phản ứng:\nCó bao nhiêu phản ứng N2 thể hiện tính khử?",
+            "answer": "1",
+            "explanation": "Trong các phản ứng đã cho, chỉ có phản ứng tạo hợp chất với nguyên tố có độ âm điện lớn hơn làm N2 bị oxi hóa; đếm được 1 phản ứng.",
+            "verification": "verified"
+          },
+          {
+            "id": "11-02-SA-02",
+            "type": "short_answer",
+            "number": 2,
+            "question": "Tổng hệ số nguyên, tối giản các chất sau khi cân bằng của phản ứng sau là bao nhiêu?\nP + H2SO4 đặc → H3PO4 + SO2 + H2O",
+            "answer": "16",
+            "explanation": "Cân bằng: 2P + 5H2SO4 → 2H3PO4 + 5SO2 + 2H2O; tổng hệ số = 16.",
+            "verification": "verified"
+          },
+          {
+            "id": "11-02-SA-03",
+            "type": "short_answer",
+            "number": 3,
+            "question": "Cho dung dịch NH3 lần lượt vào các dung dịch sau: Ca(OH)2, BaCl2, CH3COOH, Mg(NO3)2. Có bao nhiêu trường hợp có phản ứng xảy ra ?",
+            "answer": "2",
+            "explanation": "NH3 phản ứng với CH3COOH theo acid-base và tạo kết tủa Mg(OH)2 với Mg2+; không phản ứng với Ca(OH)2 hoặc BaCl2.",
+            "verification": "verified"
+          },
+          {
+            "id": "11-02-SA-04",
+            "type": "short_answer",
+            "number": 4,
+            "question": "Điều chế NH3 từ hỗn hợp gồm N2 và H2 (tỉ lệ mol tương ứng là 1: 3). Tỉ khối của hỗn hợp trước so với hỗn hợp sau phản ứng là 0,6. Tính hiệu suất phản ứng.",
+            "answer": "80%",
+            "explanation": "Gọi mức chuyển hóa là x; dùng tỉ khối hỗn hợp trước/sau và bảo toàn số mol theo N2+3H2⇌2NH3 suy ra hiệu suất 80%.",
+            "verification": "verified"
+          },
+          {
+            "id": "11-02-SA-05",
+            "type": "short_answer",
+            "number": 5,
+            "question": "Cho S tác dụng với các chất H2, O2, F2, Fe, Mg, Hg. Có bao nhiêu phản ứng trong đó S đóng vai trò là chất oxi hóa?",
+            "answer": "4",
+            "explanation": "S là chất oxi hóa khi bị khử về S2−, xảy ra với H2, Fe, Mg và Hg.",
+            "verification": "verified"
+          },
+          {
+            "id": "11-02-SA-06",
+            "type": "short_answer",
+            "number": 6,
+            "question": "Hoà tan m gam Fe trong dung dịch H2SO4 dư, sau khi phản ứng kết thúc thu được 4,958 lít khí H2 (ở đkc). Xác định giá trị của m.",
+            "answer": "11,2 g",
+            "explanation": "n(H2)=4,958/24,79=0,20 mol; Fe:H2=1:1 nên mFe=0,20×56=11,2 g.",
+            "verification": "verified"
+          }
+        ]
+      }
+    },
+    {
+      "id": "11-03",
+      "grade": 11,
+      "title": "Đại cương về hóa học hữu cơ",
+      "sections": {
+        "multipleChoice": [
+          {
+            "id": "11-03-MCQ-01",
+            "type": "single_choice",
+            "number": 1,
+            "question": "Câu 1: Trong thành phần của hợp chất hữu cơ\nA. luôn có C và H.\t\t\t\t\tB. luôn có C, thường có H và O.\nC. luôn có C, H và O.\t\t\t\tD. luôn có C và O, thường có H.",
+            "optionsFormat": "embedded_in_question",
+            "correctOption": "B",
+            "explanation": "Hợp chất hữu cơ luôn chứa carbon nhưng không nhất thiết luôn chứa hydrogen; nhiều hợp chất còn chứa O, N, halogen...",
+            "verification": "verified"
+          },
+          {
+            "id": "11-03-MCQ-02",
+            "type": "single_choice",
+            "number": 2,
+            "question": "Câu 2: Cặp hợp chất nào sau đây là hợp chất hữu cơ?\nA. CO2, CaCO3.\t\t\t\t\tB. CH3Cl, C6H5Br.\nC. NaHCO3, NaCN.\t\t\t\t\tD. CO, CaC2.",
+            "optionsFormat": "embedded_in_question",
+            "correctOption": "B",
+            "explanation": "CH3Cl và C6H5Br là các hợp chất hữu cơ; các chất còn lại thuộc nhóm ngoại lệ vô cơ của hợp chất carbon.",
+            "verification": "verified"
+          },
+          {
+            "id": "11-03-MCQ-03",
+            "type": "single_choice",
+            "number": 3,
+            "question": "Câu 3: Liên kết hóa học trong phân tử hợp chất hữu cơ chủ yếu là\nA. liên kết ion.\t\t\t\t\tB. liên kết cộng hóa trị.\nC. liên kết cho - nhận.\t\t\t\tD. liên kết hydrogen.",
+            "optionsFormat": "embedded_in_question",
+            "correctOption": "B",
+            "explanation": "Liên kết trong hợp chất hữu cơ chủ yếu là liên kết cộng hóa trị.",
+            "verification": "verified"
+          },
+          {
+            "id": "11-03-MCQ-04",
+            "type": "single_choice",
+            "number": 4,
+            "question": "Câu 4: Phản ứng hóa học của các hợp chất hữu cơ có đặc điểm là\nA. thường xảy ra rất nhanh và cho một sản phẩm duy nhất.\nB. thường xảy ra chậm, không hoàn toàn, không theo một hướng nhất định.\nC. thường xảy ra rất nhanh, không hoàn toàn, không theo một hướng nhất định.\nD. thường xảy ra rất chậm, nhưng hoàn toàn, không theo một hướng xác định.",
+            "optionsFormat": "embedded_in_question",
+            "correctOption": "B",
+            "explanation": "Phản ứng hữu cơ thường xảy ra chậm, không hoàn toàn và có thể theo nhiều hướng.",
+            "verification": "verified"
+          },
+          {
+            "id": "11-03-MCQ-05",
+            "type": "single_choice",
+            "number": 5,
+            "question": "Câu 5: Dùng phương pháp nào sau đây để tách và tinh chế chất rắn?\nA. Phương pháp chưng cất.\t\t\t\tB. Phương pháp chiết\nC. Phương pháp kết tinh.\t\t\t\tD. Sắc kí cột.",
+            "optionsFormat": "embedded_in_question",
+            "correctOption": "C",
+            "explanation": "Kết tinh thường dùng để tách, tinh chế chất rắn dựa trên độ tan khác nhau.",
+            "verification": "verified"
+          },
+          {
+            "id": "11-03-MCQ-06",
+            "type": "single_choice",
+            "number": 6,
+            "question": "Câu 6: Ngâm hoa quả làm siro thuộc loại phản ứng tách biệt và tinh chế nào?\nA. Phương pháp chưng cất.\t\t\t\tB. Phương pháp chiết\nC.Phương pháp kết tinh.\t\t\t\tD. Sắc kí cột.",
+            "optionsFormat": "embedded_in_question",
+            "correctOption": "B",
+            "explanation": "Ngâm hoa quả làm siro là quá trình chiết các chất tan từ quả vào dung dịch.",
+            "verification": "verified"
+          },
+          {
+            "id": "11-03-MCQ-07",
+            "type": "single_choice",
+            "number": 7,
+            "question": "Câu 7: Công thức phân tử cho ta biết\nA. số lượng nguyên tử mỗi nguyên tố trong hợp chất hữu cơ.\nB. tỉ lệ số nguyên tử của các nguyên tố trong hợp chất hữu cơ\nC. thành phần nguyên tố trong phân tử hợp chất hữu cơ.\nD. cả A và C",
+            "optionsFormat": "embedded_in_question",
+            "correctOption": "D",
+            "explanation": "Công thức phân tử cho biết thành phần nguyên tố và số nguyên tử mỗi nguyên tố trong phân tử.",
+            "verification": "verified"
+          },
+          {
+            "id": "11-03-MCQ-08",
+            "type": "single_choice",
+            "number": 8,
+            "question": "Câu 8: Công thức đơn giản nhất (CTĐGN) cho ta biết\nA. cách thức liên kết giữa các nguyên tử trong phân tử hợp chất hữu cơ.\nB. tỉ lệ số nguyên tử của các nguyên tố trong hợp chất hữu cơ\nC. thành phần nguyên tố trong phân tử hợp chất hữu cơ.\nD. thành phần nguyên tố và số lượng nguyên tử mỗi nguyên tố trong hợp chất hữu cơ",
+            "optionsFormat": "embedded_in_question",
+            "correctOption": "B",
+            "explanation": "Công thức đơn giản nhất cho biết tỉ lệ số nguyên tử tối giản giữa các nguyên tố.",
+            "verification": "verified"
+          },
+          {
+            "id": "11-03-MCQ-09",
+            "type": "single_choice",
+            "number": 9,
+            "question": "Câu 9: Glucose là hợp chất hữu cơ có nhiều trong các loại quả chín, đặc biệt là quả nho. Công thức phân tử của glucose là C6H12O6. Công thức đơn giản nhất của glucose là\nA. C1,5H3O1,5.\t\tB. CH2O.\t\tC. C3H4O3.\t\tD. CHO2.",
+            "optionsFormat": "embedded_in_question",
+            "correctOption": "B",
+            "explanation": "C6H12O6 rút gọn tỉ lệ chỉ số cho công thức đơn giản nhất CH2O.",
+            "verification": "verified"
+          },
+          {
+            "id": "11-03-MCQ-10",
+            "type": "single_choice",
+            "number": 10,
+            "question": "Câu 10: Phương pháp phổ khối lượng dùng để\nA. xác định công thức phân tử hợp chất hữu cơ.\nB. xác định thành phần nguyên tố của hợp chất hữu cơ.\nC. xác định khối lượng phân tử hợp chất hữu cơ.\nD. xác định tỉ lệ số nguyên tử trong phân tử hợp chất hữu cơ.",
+            "optionsFormat": "embedded_in_question",
+            "correctOption": "C",
+            "explanation": "Phổ khối lượng thường được dùng để xác định phân tử khối.",
+            "verification": "verified"
+          },
+          {
+            "id": "11-03-MCQ-11",
+            "type": "single_choice",
+            "number": 11,
+            "question": "Câu 11: Từ phổ MS của acetone, người ta xác định được ion phân tử [M+] có giá trị m/z bằng 58. Vậy, phân tử khối của acetone là\nA. 58.\t\t\tB. 57.\t\t\tC. 59.\t\t\t\tD. 56.",
+            "optionsFormat": "embedded_in_question",
+            "correctOption": "A",
+            "explanation": "Ion phân tử [M+] có m/z = 58 nên phân tử khối acetone là 58.",
+            "verification": "verified"
+          },
+          {
+            "id": "11-03-MCQ-12",
+            "type": "single_choice",
+            "number": 12,
+            "question": "Câu 12: Hợp chất hữu cơ X có 80 % khối lượng là carbon, còn lại là hydrogen. Công thức đơn giản nhất của X là\nA. CH3\t\tB. C3H10\t\tC. CH4\t\t\tD. C4H5.",
+            "optionsFormat": "embedded_in_question",
+            "correctOption": "A",
+            "explanation": "Từ 80% C và 20% H: nC:nH = 80/12:20/1 = 1:3, CTĐGN là CH3.",
+            "verification": "verified"
+          },
+          {
+            "id": "11-03-MCQ-13",
+            "type": "single_choice",
+            "number": 13,
+            "question": "Câu 13: Hợp chất X có công thức đơn giản nhất là CH2O. Tỉ khối hơi của X so với hydrogen bằng 30. Công thức phân tử của X là\nA. CH2O\t\t\tB. C2H4O2\t\tC.C3H6O2\t\tD. C4H8O2.",
+            "optionsFormat": "embedded_in_question",
+            "correctOption": "B",
+            "explanation": "dX/H2 = 30 nên MX = 60; khối lượng CH2O là 30, hệ số nhân bằng 2.",
+            "verification": "verified"
+          },
+          {
+            "id": "11-03-MCQ-14",
+            "type": "single_choice",
+            "number": 14,
+            "question": "Câu 14: Phân tích thành phần hợp chất hữu cơ X thu được phần trăm khối lượng các nguyên tố như sau: %C = 40,45; %H = 7,87; %N = 15,73; còn lại là oxygen. Từ phổ MS người ta xác định được phân tử khối của X là 89. Công thức phân tử của X là\nA. C3H6NO.\t\tB. C3H7NO2.\t\tC. C3H8NO.\t\t\tD. C3H9NO.",
+            "optionsFormat": "embedded_in_question",
+            "correctOption": "B",
+            "explanation": "Từ phần trăm nguyên tố và M = 89 suy ra công thức C3H7NO2.",
+            "verification": "verified"
+          },
+          {
+            "id": "11-03-MCQ-15",
+            "type": "single_choice",
+            "number": 15,
+            "question": "Câu 15: Theo thuyết cấu tạo hóa học, trong phân tử các chất hữu cơ, các nguyên tử liên kết với nhau\nA. theo đúng hóa trị.\t\t\tB. theo một thứ tự nhất định.\nC. theo đúng số oxi hóa.\t\tD. theo đúng hóa trị và theo một thứ tự nhất định.",
+            "optionsFormat": "embedded_in_question",
+            "correctOption": "D",
+            "explanation": "Các nguyên tử liên kết theo đúng hóa trị và theo một trật tự nhất định.",
+            "verification": "verified"
+          },
+          {
+            "id": "11-03-MCQ-16",
+            "type": "single_choice",
+            "number": 16,
+            "question": "Câu 16: Đồng phân là\nA. những hợp chất có cùng phân tử khối nhưng có cấu tạo hóa học khác nhau.\nB. những hợp chất có cùng công thức phân tử nhưng có cấu tạo hóa học khác nhau.\nC. những hợp chất có cùng công thức phân tử nhưng có tính chất hóa học khác nhau.\nD. những chất khác nhau nhưng có cùng công thức phân tử.",
+            "optionsFormat": "embedded_in_question",
+            "correctOption": "B",
+            "explanation": "Đồng phân có cùng công thức phân tử nhưng khác cấu tạo hóa học.",
+            "verification": "verified"
+          }
+        ],
+        "trueFalse": [
+          {
+            "id": "11-03-TF-01",
+            "type": "true_false_set",
+            "number": 1,
+            "context": "Câu 1: Để tách và tinh chế các chất trong hỗn hợp người ta dùng các phương pháp tách và tinh chế hợp chất hữu cơ: chưng cất, chiết, kết tinh, sắc kí …",
+            "statements": [
+              {
+                "label": "a",
+                "statement": "Ngâm hoa quả làm siro thuộc phương pháp chiết.",
+                "correct": true,
+                "explanation": "Đáp án Đúng/Sai được giữ theo ký hiệu trong tài liệu nguồn; nên đối chiếu nội dung và dữ kiện thí nghiệm trước khi sử dụng."
+              },
+              {
+                "label": "b",
+                "statement": "Làm đường từ mía thuộc phương pháp kết tinh..",
+                "correct": true,
+                "explanation": "Đáp án Đúng/Sai được giữ theo ký hiệu trong tài liệu nguồn; nên đối chiếu nội dung và dữ kiện thí nghiệm trước khi sử dụng."
+              },
+              {
+                "label": "c",
+                "statement": "Nấu rượu uống thuộc phương pháp kết tinh.",
+                "correct": false,
+                "explanation": "Đáp án Đúng/Sai được giữ theo ký hiệu trong tài liệu nguồn; nên đối chiếu nội dung và dữ kiện thí nghiệm trước khi sử dụng."
+              },
+              {
+                "label": "d",
+                "statement": "Phân tích thổ nhưỡng thuộc phương pháp chiết lỏng - rắn.",
+                "correct": true,
+                "explanation": "Đáp án Đúng/Sai được giữ theo ký hiệu trong tài liệu nguồn; nên đối chiếu nội dung và dữ kiện thí nghiệm trước khi sử dụng."
+              }
+            ],
+            "verification": "source_key_transcribed"
+          },
+          {
+            "id": "11-03-TF-02",
+            "type": "true_false_set",
+            "number": 2,
+            "context": "Câu 2: Cho hợp chất hữu cơ X công thức cấu tạo sau: [Lưu ý: công thức cấu tạo X bị thiếu trong bản trích xuất; cần đối chiếu hình/trang 44.]",
+            "statements": [
+              {
+                "label": "a",
+                "statement": "X có 3 nguyên tử carbon trong  phân tử.",
+                "correct": false,
+                "explanation": "Đáp án Đúng/Sai được giữ theo ký hiệu trong tài liệu nguồn; nên đối chiếu nội dung và dữ kiện thí nghiệm trước khi sử dụng."
+              },
+              {
+                "label": "b",
+                "statement": "Có 3 đồng phân cấu tạo có cùng công thức phân tử với X.",
+                "correct": true,
+                "explanation": "Đáp án Đúng/Sai được giữ theo ký hiệu trong tài liệu nguồn; nên đối chiếu nội dung và dữ kiện thí nghiệm trước khi sử dụng."
+              },
+              {
+                "label": "c",
+                "statement": "Công thức đơn giản nhất của X là C2H5O.",
+                "correct": false,
+                "explanation": "Đáp án Đúng/Sai được giữ theo ký hiệu trong tài liệu nguồn; nên đối chiếu nội dung và dữ kiện thí nghiệm trước khi sử dụng."
+              },
+              {
+                "label": "d",
+                "statement": "Đồng đẳng kế tiếp của X có tỉ khối so với He là 18,5.",
+                "correct": true,
+                "explanation": "Đáp án Đúng/Sai được giữ theo ký hiệu trong tài liệu nguồn; nên đối chiếu nội dung và dữ kiện thí nghiệm trước khi sử dụng."
+              }
+            ],
+            "verification": "needs_teacher_review"
+          },
+          {
+            "id": "11-03-TF-03",
+            "type": "true_false_set",
+            "number": 3,
+            "context": "Câu 3: Phân tích thành phần nguyên tố của hợp chất hữu cơ X thu được kết quả %C và %H (theo khối lượng) lần lượt là  và 15,79%. Phân tử khối của hợp chất X này được xác định thông qua kết quả phổ khối lượng  như hình bên dưới với peak ion phân tử có giá trị m/z lớn nhất. [Lưu ý: %C và phổ MS bị mất dữ liệu khi trích xuất; cần đối chiếu hình/trang 44.]",
+            "statements": [
+              {
+                "label": "a",
+                "statement": "Phân tử khối của chất X bằng 114.",
+                "correct": true,
+                "explanation": "Đáp án Đúng/Sai được giữ theo ký hiệu trong tài liệu nguồn; nên đối chiếu nội dung và dữ kiện thí nghiệm trước khi sử dụng."
+              },
+              {
+                "label": "b",
+                "statement": "Công thức đơn giản nhất của X là C4H9.",
+                "correct": true,
+                "explanation": "Đáp án Đúng/Sai được giữ theo ký hiệu trong tài liệu nguồn; nên đối chiếu nội dung và dữ kiện thí nghiệm trước khi sử dụng."
+              },
+              {
+                "label": "c",
+                "statement": "Công thức phân tử của chất X là C8H18.",
+                "correct": true,
+                "explanation": "Đáp án Đúng/Sai được giữ theo ký hiệu trong tài liệu nguồn; nên đối chiếu nội dung và dữ kiện thí nghiệm trước khi sử dụng."
+              },
+              {
+                "label": "d",
+                "statement": "Chất X có 5 đồng phân cấu tạo.",
+                "correct": false,
+                "explanation": "Đáp án Đúng/Sai được giữ theo ký hiệu trong tài liệu nguồn; nên đối chiếu nội dung và dữ kiện thí nghiệm trước khi sử dụng."
+              }
+            ],
+            "verification": "needs_teacher_review"
+          },
+          {
+            "id": "11-03-TF-04",
+            "type": "true_false_set",
+            "number": 4,
+            "context": "Câu 4: Đốt cháy hoàn toàn một hydrocarbon A thu được 17,6 gam CO2 và 0,6 mol H2O.",
+            "statements": [
+              {
+                "label": "a",
+                "statement": "Số mol CO2 ít hơn số mol H2O.",
+                "correct": true,
+                "explanation": "Đáp án Đúng/Sai được giữ theo ký hiệu trong tài liệu nguồn; nên đối chiếu nội dung và dữ kiện thí nghiệm trước khi sử dụng."
+              },
+              {
+                "label": "b",
+                "statement": "Tỉ lệ mol của các nguyên tố trong A là 1:3.",
+                "correct": true,
+                "explanation": "Đáp án Đúng/Sai được giữ theo ký hiệu trong tài liệu nguồn; nên đối chiếu nội dung và dữ kiện thí nghiệm trước khi sử dụng."
+              },
+              {
+                "label": "c",
+                "statement": "A có thể là C2H4.",
+                "correct": false,
+                "explanation": "Đáp án Đúng/Sai được giữ theo ký hiệu trong tài liệu nguồn; nên đối chiếu nội dung và dữ kiện thí nghiệm trước khi sử dụng."
+              },
+              {
+                "label": "d",
+                "statement": "Công thức cấu tạo của A là CH2=CH2.",
+                "correct": false,
+                "explanation": "Đáp án Đúng/Sai được giữ theo ký hiệu trong tài liệu nguồn; nên đối chiếu nội dung và dữ kiện thí nghiệm trước khi sử dụng."
+              }
+            ],
+            "verification": "source_key_transcribed"
+          }
+        ],
+        "shortAnswer": [
+          {
+            "id": "11-03-SA-01",
+            "type": "short_answer",
+            "number": 1,
+            "question": "Từ phổ MS của ethanol, người ta xác định được ion phân tử [M+] có giá trị m/z bằng 46. Xác định phân tử khối của ethanol.",
+            "answer": "46",
+            "explanation": "Ion phân tử [M+] có m/z=46 nên phân tử khối ethanol bằng 46.",
+            "verification": "verified"
+          },
+          {
+            "id": "11-03-SA-02",
+            "type": "short_answer",
+            "number": 2,
+            "question": "Thành phần phần trăm về khối lượng của nguyên tố C trong C3H8O",
+            "answer": "60%",
+            "explanation": "M(C3H8O)=60; khối lượng carbon =36, nên %C=36/60×100%=60%.",
+            "verification": "verified"
+          },
+          {
+            "id": "11-03-SA-03",
+            "type": "short_answer",
+            "number": 3,
+            "question": "Cho các cặp chất:\n(1) CH3CH2OH và CH3OCH3\n(2) CH3CH2Br và BrCH2CH3\n(3) CH2=CH-CH2OH và CH3CH2CHO\n(4) (CH3)2NH và CH3CH2NH2\nCó bao nhiêu cặp là đồng phân?",
+            "answer": "3",
+            "explanation": "Các cặp (1), (3), (4) có cùng công thức phân tử nhưng cấu tạo khác; cặp (2) là cùng một chất viết ngược.",
+            "verification": "verified"
+          },
+          {
+            "id": "11-03-SA-04",
+            "type": "short_answer",
+            "number": 4,
+            "question": "Khối lượng mol phân tử của chất X được xác định trên phổ khối lượng tương ứng với peak có giá trị m/z lớn nhất. Cho phổ khối lượng của hợp chất hữu cơ X như hình sau:\nPhân tử khối của X là bao nhiêu?",
+            "answer": "88",
+            "explanation": "Phân tử khối được đọc tại peak ion phân tử có m/z lớn nhất trên phổ MS.",
+            "verification": "verified"
+          },
+          {
+            "id": "11-03-SA-05",
+            "type": "short_answer",
+            "number": 5,
+            "question": "Số đồng phân cấu tạo mạch hở có cùng công thức C5H12 là bao nhiêu?",
+            "answer": "3",
+            "explanation": "C5H12 có ba đồng phân mạch hở: pentane, 2-methylbutane và 2,2-dimethylpropane.",
+            "verification": "verified"
+          },
+          {
+            "id": "11-03-SA-06",
+            "type": "short_answer",
+            "number": 6,
+            "question": "Số đồng phân mạch hở ứng với công thức phân tử C3H6O là bao nhiêu?",
+            "answer": "Cần rà soát",
+            "explanation": "Đáp án gốc 3 có thể thiếu các đồng phân chứa nhóm carbonyl/alkenol/ether; cần xác định phạm vi loại hợp chất được tính. Không tự động chốt đáp án.",
+            "verification": "needs_teacher_review"
+          }
+        ]
+      }
+    },
+    {
+      "id": "11-04",
+      "grade": 11,
+      "title": "Hydrocarbon",
+      "sections": {
+        "multipleChoice": [
+          {
+            "id": "11-04-MCQ-01",
+            "type": "single_choice",
+            "number": 1,
+            "question": "Câu 1: Alkane là những hydrocarbon no, mạch hở, có công thức chung là\nA. CnH2n+2 (n ≥1).\t\t\t\t\tB. CnH2n (n ≥2).\nC. CnH2n-2 (n ≥2).\t\t\t\t\tD. CnH2n-6 (n ≥6).",
+            "optionsFormat": "embedded_in_question",
+            "correctOption": "A",
+            "explanation": "Alkane mạch hở có công thức chung CnH2n+2 (n ≥ 1).",
+            "verification": "verified"
+          },
+          {
+            "id": "11-04-MCQ-02",
+            "type": "single_choice",
+            "number": 2,
+            "question": "Câu 2: Công thức phân tử nào sau đây không phải là công thức của một alkane?\nA. C2H6.\t\tB. C3H6.\t\t\tC. C4H10.\t\tD. C5H12.",
+            "optionsFormat": "embedded_in_question",
+            "correctOption": "B",
+            "explanation": "C3H6 không thỏa mãn công thức alkane CnH2n+2.",
+            "verification": "verified"
+          },
+          {
+            "id": "11-04-MCQ-03",
+            "type": "single_choice",
+            "number": 3,
+            "question": "Câu 3: Alkane (CH3)2CH–CH3 có tên theo danh pháp thay thế là\nA. 2-methylpropane.\t\t\t\t\tB. isobutane.\nC. butane.\t\t\t\t\t\tD. 2-methylbutane.",
+            "optionsFormat": "embedded_in_question",
+            "correctOption": "A",
+            "explanation": "(CH3)2CH–CH3 có mạch chính propane và nhóm methyl ở C-2.",
+            "verification": "verified"
+          },
+          {
+            "id": "11-04-MCQ-04",
+            "type": "single_choice",
+            "number": 4,
+            "question": "Câu 4: Phản ứng đặc trưng của hydrocarbon no là\nA. Phản ứng tách.\t\t\t\tB. Phản ứng thế.\nC. Phản ứng cộng.\t\t\t\tD. Phản ứng oxi hóa.",
+            "optionsFormat": "embedded_in_question",
+            "correctOption": "B",
+            "explanation": "Alkane là hydrocarbon no, phản ứng đặc trưng là phản ứng thế.",
+            "verification": "verified"
+          },
+          {
+            "id": "11-04-MCQ-05",
+            "type": "single_choice",
+            "number": 5,
+            "question": "Câu 5: Bậc của nguyên tử carbon đánh dấu (*) trong hợp chất sau là\nA. bậc I.\t\tB. bậc II.\t\tC. bậc III.\t\t\tD. bậc IV.",
+            "optionsFormat": "embedded_in_question",
+            "correctOption": null,
+            "explanation": "Hình cấu tạo có dấu (*) không được trích xuất thành văn bản; cần xem lại hình ở trang 46 của tài liệu gốc để chốt bậc carbon.",
+            "verification": "needs_teacher_review"
+          },
+          {
+            "id": "11-04-MCQ-06",
+            "type": "single_choice",
+            "number": 6,
+            "question": "Câu 6: Số đồng phân cấu tạo tương ứng với công thức phân tử C4H10 là\nA. 1.\t\t\tB. 2.\t\t\tC. 3.\t\t\t\tD. 4.",
+            "optionsFormat": "embedded_in_question",
+            "correctOption": "B",
+            "explanation": "C4H10 có hai đồng phân cấu tạo: butane và 2-methylpropane.",
+            "verification": "verified"
+          },
+          {
+            "id": "11-04-MCQ-07",
+            "type": "single_choice",
+            "number": 7,
+            "question": "Câu 7: Alkene là những hydrocarbon có đặc điểm\nA. không no, mạch hở, có một liên kết ba C≡C.\nB. không no, mạch vòng, có một liên kết đôi C=C.\nC. không no, mạch hở, có một liên kết đôi C=C.\nD. no, mạch vòng.",
+            "optionsFormat": "embedded_in_question",
+            "correctOption": "C",
+            "explanation": "Alkene mạch hở có một liên kết đôi C=C.",
+            "verification": "verified"
+          },
+          {
+            "id": "11-04-MCQ-08",
+            "type": "single_choice",
+            "number": 8,
+            "question": "Câu 8: Alkyne là những hydrocarbon có đặc điểm\nA. không no, mạch hở, có một liên kết ba C≡C.\nB. không no, mạch vòng, có một liên kết đôi C=C.\nC. không no, mạch hở, có một liên kết đôi C=C.\nD. không no, mạch hở, có hai liên kết ba C≡C.",
+            "optionsFormat": "embedded_in_question",
+            "correctOption": "A",
+            "explanation": "Alkyne mạch hở có một liên kết ba C≡C.",
+            "verification": "verified"
+          },
+          {
+            "id": "11-04-MCQ-09",
+            "type": "single_choice",
+            "number": 9,
+            "question": "Câu 9: Hợp chất nào sau đây là một alkyne?\nA. CH3-CH2-CH2-CH3.\t\t\t\tB. CH3-CH=CH2.\nC. CH3-CH2-C≡CH.\t\t\t\t\tD. CH2=CH-CH=CH2.",
+            "optionsFormat": "embedded_in_question",
+            "correctOption": "C",
+            "explanation": "CH3CH2C≡CH chứa liên kết ba đầu mạch.",
+            "verification": "verified"
+          },
+          {
+            "id": "11-04-MCQ-10",
+            "type": "single_choice",
+            "number": 10,
+            "question": "Câu 10: Alkene CH3-CH=CH-CH3 có tên là\nA. 2-methylprop-2-ene.\t\t\t\t\tB. but-2-ene.\nC. but-1-ene.\t\t\t\t\t\t\tD. but-3-ene.",
+            "optionsFormat": "embedded_in_question",
+            "correctOption": "B",
+            "explanation": "Liên kết đôi nằm ở carbon số 2 nên tên là but-2-ene.",
+            "verification": "verified"
+          },
+          {
+            "id": "11-04-MCQ-11",
+            "type": "single_choice",
+            "number": 11,
+            "question": "Câu 11: Khi có mặt chất xúc tác Ni ở nhiệt độ thích hợp, alkene cộng hydrogen vào liên kết đôi tạo thành hợp chất nào dưới đây?\nA. alkane.\t\t\t\t\tB. xycloalkane.\nC. alkyne.\t\t\t\t\tD. alkene lớn hơn.",
+            "optionsFormat": "embedded_in_question",
+            "correctOption": "A",
+            "explanation": "Hydrogen cộng vào liên kết đôi tạo hydrocarbon no tương ứng (alkane).",
+            "verification": "verified"
+          },
+          {
+            "id": "11-04-MCQ-12",
+            "type": "single_choice",
+            "number": 12,
+            "question": "Câu 12: Chất nào sau đây có khả năng làm mất màu dung dịch bromine?\nA. ethane.\t\tB. propane.\t\t\tC. butane.\t\tD. ethylene.",
+            "optionsFormat": "embedded_in_question",
+            "correctOption": "D",
+            "explanation": "Ethylene có liên kết đôi nên cộng Br2 làm mất màu dung dịch bromine.",
+            "verification": "verified"
+          },
+          {
+            "id": "11-04-MCQ-13",
+            "type": "single_choice",
+            "number": 13,
+            "question": "Câu 13: Các ankylbenzene hợp thành dãy đồng đẳng của benzene có công thức chung là\nA. CnH2n-6 (n ≥ 2).\t\t\t\t\tB. CnH2n+2 (n ≥ 6).\nC. CnH2n-2 (n ≥ 2).\t\t\t\t\tD. CnH2n-6 (n ≥ 6).",
+            "optionsFormat": "embedded_in_question",
+            "correctOption": "D",
+            "explanation": "Dãy đồng đẳng benzene (alkylbenzene đơn vòng) có công thức CnH2n−6, n ≥ 6.",
+            "verification": "verified"
+          },
+          {
+            "id": "11-04-MCQ-14",
+            "type": "single_choice",
+            "number": 14,
+            "question": "Câu 14: Công thức cấu tạo thu gọn của toluene là\nA. C6H5-CH3.\t\t\t\t\tB. C6H5-CH2CH3.\nC. C6H5-CH=CH2.\t\t\t\t\tD. C6H5-CH(CH3)2.",
+            "optionsFormat": "embedded_in_question",
+            "correctOption": "A",
+            "explanation": "Toluene là methylbenzene, công thức C6H5CH3.",
+            "verification": "verified"
+          },
+          {
+            "id": "11-04-MCQ-15",
+            "type": "single_choice",
+            "number": 15,
+            "question": "Câu 15: Tính chất nào không phải của benzene?\nA. Tác dụng với Br2 (to, FeBr3).\t\t\tB. Tác dụng với HNO3 (đ) /H2SO4(đ).\nC. Tác dụng với dung dịch KMnO4.\t\tD. Tác dụng với Cl2, as.",
+            "optionsFormat": "embedded_in_question",
+            "correctOption": "C",
+            "explanation": "Benzene không làm mất màu dung dịch KMnO4 ở điều kiện thường.",
+            "verification": "verified"
+          },
+          {
+            "id": "11-04-MCQ-16",
+            "type": "single_choice",
+            "number": 16,
+            "question": "Câu 16: Số đồng phân hydrocarbon thơm ứng với công thức phân tử C8H10 là\nA. 2.\t\t\tB. 4.\t\t\tC. 3.\t\t\tD. 5.",
+            "optionsFormat": "embedded_in_question",
+            "correctOption": "B",
+            "explanation": "C8H10 có 4 đồng phân thơm: ethylbenzene và ba xylene.",
+            "verification": "verified"
+          }
+        ],
+        "trueFalse": [
+          {
+            "id": "11-04-TF-01",
+            "type": "true_false_set",
+            "number": 1,
+            "context": "Câu 1: Tiến hành thí nghiệm điều chế và thử tính chất của chất X theo các bước sau đây:",
+            "statements": [
+              {
+                "label": "a",
+                "statement": "Khi thay calcium carbide bằng aluminium carbide thì sản phẩm thu được giống nhau.",
+                "correct": true,
+                "explanation": "Đáp án Đúng/Sai được giữ theo ký hiệu trong tài liệu nguồn; nên đối chiếu nội dung và dữ kiện thí nghiệm trước khi sử dụng."
+              },
+              {
+                "label": "b",
+                "statement": "Khí X có thể làm cho trái cây tươi lâu hơn.",
+                "correct": false,
+                "explanation": "Đáp án Đúng/Sai được giữ theo ký hiệu trong tài liệu nguồn; nên đối chiếu nội dung và dữ kiện thí nghiệm trước khi sử dụng."
+              },
+              {
+                "label": "c",
+                "statement": "Khí X có thể làm nhạt màu dung dịch KMnO4 hoặc dung dịch bromine.",
+                "correct": true,
+                "explanation": "Đáp án Đúng/Sai được giữ theo ký hiệu trong tài liệu nguồn; nên đối chiếu nội dung và dữ kiện thí nghiệm trước khi sử dụng."
+              },
+              {
+                "label": "d",
+                "statement": "Trong công nghiệp có thể điều chế khí X từ methane.",
+                "correct": true,
+                "explanation": "Đáp án Đúng/Sai được giữ theo ký hiệu trong tài liệu nguồn; nên đối chiếu nội dung và dữ kiện thí nghiệm trước khi sử dụng."
+              }
+            ],
+            "verification": "source_key_transcribed"
+          },
+          {
+            "id": "11-04-TF-02",
+            "type": "true_false_set",
+            "number": 2,
+            "context": "Câu 2: Ở điều kiện thường: benzene, toluene, xylene là chất lỏng không màu, trong suốt, dễ cháy, có mùi đặc trưng; naphthalene là chất rắn màu trắng, có mùi đặc trưng.",
+            "statements": [
+              {
+                "label": "a",
+                "statement": "Toluene (C6H5CH3) không tác dụng được với nước bromine, dung dịch thuốc tím ở điều kiện thường.",
+                "correct": true,
+                "explanation": "Đáp án Đúng/Sai được giữ theo ký hiệu trong tài liệu nguồn; nên đối chiếu nội dung và dữ kiện thí nghiệm trước khi sử dụng."
+              },
+              {
+                "label": "b",
+                "statement": "Styrene (C6H5CH=CH2) tác dụng được với nước bromine, làm mất màu dung dịch thuốc tím ở điều kiện thường.",
+                "correct": true,
+                "explanation": "Đáp án Đúng/Sai được giữ theo ký hiệu trong tài liệu nguồn; nên đối chiếu nội dung và dữ kiện thí nghiệm trước khi sử dụng."
+              },
+              {
+                "label": "c",
+                "statement": "Naphthalene (C10H8) tác dụng được với nước bromine, làm mất màu dung dịch thuốc tím ở điều kiện thường.",
+                "correct": false,
+                "explanation": "Đáp án Đúng/Sai được giữ theo ký hiệu trong tài liệu nguồn; nên đối chiếu nội dung và dữ kiện thí nghiệm trước khi sử dụng."
+              },
+              {
+                "label": "d",
+                "statement": "Nitro hoá toluene tạo thành hỗn hợp hai sản phẩm chính là ortho và meta – nitrotoluene.",
+                "correct": false,
+                "explanation": "Đáp án Đúng/Sai được giữ theo ký hiệu trong tài liệu nguồn; nên đối chiếu nội dung và dữ kiện thí nghiệm trước khi sử dụng."
+              }
+            ],
+            "verification": "source_key_transcribed"
+          },
+          {
+            "id": "11-04-TF-03",
+            "type": "true_false_set",
+            "number": 3,
+            "context": "Câu 3: Cho các chất sau: neopentane, propene, acetylene.",
+            "statements": [
+              {
+                "label": "a",
+                "statement": "Cả 3 chất đều là chất khí ở điều kiện thường.",
+                "correct": true,
+                "explanation": "Đáp án Đúng/Sai được giữ theo ký hiệu trong tài liệu nguồn; nên đối chiếu nội dung và dữ kiện thí nghiệm trước khi sử dụng."
+              },
+              {
+                "label": "b",
+                "statement": "Để phân biệt 3 chất trên ta dùng dung dịch brom.",
+                "correct": false,
+                "explanation": "Đáp án Đúng/Sai được giữ theo ký hiệu trong tài liệu nguồn; nên đối chiếu nội dung và dữ kiện thí nghiệm trước khi sử dụng."
+              },
+              {
+                "label": "c",
+                "statement": "Có 1 chất tác dụng với dung dịch AgNO3 trong NH3 tạo kết tủa màu vàng nhạt.",
+                "correct": true,
+                "explanation": "Đáp án Đúng/Sai được giữ theo ký hiệu trong tài liệu nguồn; nên đối chiếu nội dung và dữ kiện thí nghiệm trước khi sử dụng."
+              },
+              {
+                "label": "d",
+                "statement": "Có 1 chất có đồng phân hình học.",
+                "correct": false,
+                "explanation": "Đáp án Đúng/Sai được giữ theo ký hiệu trong tài liệu nguồn; nên đối chiếu nội dung và dữ kiện thí nghiệm trước khi sử dụng."
+              }
+            ],
+            "verification": "source_key_transcribed"
+          },
+          {
+            "id": "11-04-TF-04",
+            "type": "true_false_set",
+            "number": 4,
+            "context": "Câu 4: Da nhân tạo (PVC) được điều chế từ khí thiên nhiên theo sơ đồ:",
+            "statements": [
+              {
+                "label": "a",
+                "statement": "Công thức phân tử của B là C2H3Cl.",
+                "correct": true,
+                "explanation": "Đáp án Đúng/Sai được giữ theo ký hiệu trong tài liệu nguồn; nên đối chiếu nội dung và dữ kiện thí nghiệm trước khi sử dụng."
+              },
+              {
+                "label": "b",
+                "statement": "Tỉ lệ số mol CH4 và số mol -(CH2-CHCl)-n  là 2:1.",
+                "correct": false,
+                "explanation": "Đáp án Đúng/Sai được giữ theo ký hiệu trong tài liệu nguồn; nên đối chiếu nội dung và dữ kiện thí nghiệm trước khi sử dụng."
+              },
+              {
+                "label": "c",
+                "statement": "Nhựa PVC được điều chế từ phản ứng trùng hợp vinyl chloride.",
+                "correct": true,
+                "explanation": "Đáp án Đúng/Sai được giữ theo ký hiệu trong tài liệu nguồn; nên đối chiếu nội dung và dữ kiện thí nghiệm trước khi sử dụng."
+              },
+              {
+                "label": "d",
+                "statement": "Giá trị của V < 4000 m3.",
+                "correct": false,
+                "explanation": "Đáp án Đúng/Sai được giữ theo ký hiệu trong tài liệu nguồn; nên đối chiếu nội dung và dữ kiện thí nghiệm trước khi sử dụng."
+              }
+            ],
+            "verification": "source_key_transcribed"
+          }
+        ],
+        "shortAnswer": [
+          {
+            "id": "11-04-SA-01",
+            "type": "short_answer",
+            "number": 1,
+            "question": "Cho các công thức: CH4, C2H4, C2H2, C2H6, C3H8, C4H6, C5H12, C6H10, C6H6. Có bao nhiêu công thức là alkane?",
+            "answer": "4",
+            "explanation": "Các alkane trong danh sách là CH4, C2H6, C3H8 và C5H12.",
+            "verification": "verified"
+          },
+          {
+            "id": "11-04-SA-02",
+            "type": "short_answer",
+            "number": 2,
+            "question": "Trong số các alkene có đồng phân cấu tạo C5H10, có bao nhiêu chất có đồng phân hình học?",
+            "answer": "1",
+            "explanation": "Trong các alkene C5H10, chỉ pent-2-ene có hai nhóm thế khác nhau trên mỗi carbon của liên kết đôi nên có đồng phân hình học.",
+            "verification": "verified"
+          },
+          {
+            "id": "11-04-SA-03",
+            "type": "short_answer",
+            "number": 3,
+            "question": "Dẫn từ từ 8,4 gam hỗn hợp X gồm but-1-ene và but-2-ene lội chậm qua bình đựng dung dịch Br2, khi kết thúc phản ứng thấy có m gam brom phản ứng. Tính giá trị của m.",
+            "answer": "24 g",
+            "explanation": "n alkene=8,4/56=0,15 mol; tỉ lệ cộng Br2 là 1:1 nên mBr2=0,15×160=24 g.",
+            "verification": "verified"
+          },
+          {
+            "id": "11-04-SA-04",
+            "type": "short_answer",
+            "number": 4,
+            "question": "Cho các hydrocarbon: (1) CH2=C(CH3)CH2CH3; (2) (CH3)2C=CHCH3; (3) CH2=C(CH3)CH=CH2; (4) (CH3)2CHC≡CH. Có bao nhiêu hydrocarbon phản ứng với HBr sinh ra sản phẩm chính là 2-bromo-2-methylbutane?",
+            "answer": "2",
+            "explanation": "Xét quy tắc Markovnikov và cấu tạo từng hydrocarbon; có hai chất cho sản phẩm chính 2-bromo-2-methylbutane.",
+            "verification": "verified"
+          },
+          {
+            "id": "11-04-SA-05",
+            "type": "short_answer",
+            "number": 5,
+            "question": "Ứng với công thức phân tử C8H10 có bao nhiêu cấu tạo chứa vòng benzene?",
+            "answer": "4",
+            "explanation": "C8H10 có bốn cấu tạo chứa vòng benzene: ethylbenzene và ba đồng phân xylene.",
+            "verification": "verified"
+          },
+          {
+            "id": "11-04-SA-06",
+            "type": "short_answer",
+            "number": 6,
+            "question": "Một trong những ứng dụng quan trọng của acetylene là để hàn, cắt kim loại. Muốn điều chế 33,6 lít khí acetylene (đktc) để hàn cắt kim loại, cần m gam đất đèn (chứa 80% calcium carbide). Giả sử các phản ứng xảy ra hoàn toàn. Tính giá trị của m?",
+            "answer": "120 g",
+            "explanation": "n(C2H2)=33,6/22,4=1,5 mol; cần 1,5 mol CaC2 =96 g tinh khiết; đất đèn 80% nên m=96/0,8=120 g.",
+            "verification": "verified"
+          }
+        ]
+      }
+    },
+    {
+      "id": "11-05",
+      "grade": 11,
+      "title": "Dẫn xuất halogen – Alcohol – Phenol",
+      "sections": {
+        "multipleChoice": [
+          {
+            "id": "11-05-MCQ-01",
+            "type": "single_choice",
+            "number": 1,
+            "question": "Câu 1: Dẫn xuất halogen được tạo thành khi nào?\nA. Khi thay thế nguyên tử hydrogen trong phân tử hydrocarbon bằng nguyên tử halogen.\nB. Khi thay thế nguyên tử carbon trong phân tử hydrocarbon bằng nguyên tử halogen.\nC. Khi thay thế nguyên tử sulfur trong phân tử dẫn xuất hydrocarbon bằng nguyên tử halogen.\nD. Khi thay thế nguyên tử oxygen trong phân tử dẫn xuất hydrocarbon bằng nguyên tử halogen.",
+            "optionsFormat": "embedded_in_question",
+            "correctOption": "A",
+            "explanation": "Dẫn xuất halogen hình thành khi thay thế H trong hydrocarbon bằng halogen.",
+            "verification": "verified"
+          },
+          {
+            "id": "11-05-MCQ-02",
+            "type": "single_choice",
+            "number": 2,
+            "question": "Câu 2: Chất nào dưới đây là dẫn xuất halogen của hydrocarbon?\nA. Cl – CH2– COOH.\t\t\t\tB. C6H5– CH2– Cl.\nC. CH3– CH2– Mg – Br.\t\t\t\tD. CH3– CO – Cl.",
+            "optionsFormat": "embedded_in_question",
+            "correctOption": "B",
+            "explanation": "C6H5CH2Cl là dẫn xuất halogen của hydrocarbon.",
+            "verification": "verified"
+          },
+          {
+            "id": "11-05-MCQ-03",
+            "type": "single_choice",
+            "number": 3,
+            "question": "Câu 3: Số công thức cấu tạo có thể có ứng với các công thức phân tử C4H9Cl là\nA. 5.\t\t\tB. 2.\t\t\tC. 3.\t\t\t\tD. 4.",
+            "optionsFormat": "embedded_in_question",
+            "correctOption": "D",
+            "explanation": "C4H9Cl có bốn đồng phân cấu tạo.",
+            "verification": "verified"
+          },
+          {
+            "id": "11-05-MCQ-04",
+            "type": "single_choice",
+            "number": 4,
+            "question": "Câu 4: Công thức tổng quát của alcohol no, đơn chức, mạch hở là\nA. CnH2n+2O (n ≥ 1).\t\t\t\t\tB. CnH2nO2 (n ≥ 1).\nC. CnH2n-1O (n ≥ 1).\t\t\t\t\tD. CnH2n+1O2 (n ≥ 1).",
+            "optionsFormat": "embedded_in_question",
+            "correctOption": "A",
+            "explanation": "Alcohol no, đơn chức, mạch hở có công thức CnH2n+2O.",
+            "verification": "verified"
+          },
+          {
+            "id": "11-05-MCQ-05",
+            "type": "single_choice",
+            "number": 5,
+            "question": "Câu 5: Bậc của alcohol được tính bằng\nA. Số nhóm –OH có trong phân tử.\t\tB. Bậc C lớn nhất có trong phân tử.\nC. Bậc của C liên kết với nhóm –OH.\t\tD. Số C có trong phân tử alcohol.",
+            "optionsFormat": "embedded_in_question",
+            "correctOption": "C",
+            "explanation": "Bậc alcohol được xác định theo bậc của carbon gắn trực tiếp với nhóm –OH.",
+            "verification": "verified"
+          },
+          {
+            "id": "11-05-MCQ-06",
+            "type": "single_choice",
+            "number": 6,
+            "question": "Câu 6: Alcohol bị oxi hóa tạo ketone là\nA. propan-2-ol.\t\t\t\t\t\tB. butan-1-ol.\nC. 2-methyl propan-1-ol.\t\t\t\t\tD. propan-1-ol.",
+            "optionsFormat": "embedded_in_question",
+            "correctOption": "A",
+            "explanation": "Alcohol bậc II như propan-2-ol bị oxi hóa thành ketone.",
+            "verification": "verified"
+          },
+          {
+            "id": "11-05-MCQ-07",
+            "type": "single_choice",
+            "number": 7,
+            "question": "Câu 7: Oxi hóa alcohol nào sau đây không tạo aldehyde?\nA. CH3OH.\t\t\t\t\t\tB. (CH3)2CHCH2OH.\nC. C2H5CH2OH.\t\t\t\t\tD. CH3CH(OH)CH3.",
+            "optionsFormat": "embedded_in_question",
+            "correctOption": "D",
+            "explanation": "Alcohol bậc II bị oxi hóa thành ketone, không tạo aldehyde.",
+            "verification": "verified"
+          },
+          {
+            "id": "11-05-MCQ-08",
+            "type": "single_choice",
+            "number": 8,
+            "question": "Câu 8: Sản phẩm chính thu được khi tách nước từ 3-methylbutan-2-ol là\nA. 3-methylbut-1-ene.\t\t\t\tB. 2-methylbut-2-ene.\nC. 3-methylbut-2-ene.\t\t\t\tD. 2-methylbut-3-ene.",
+            "optionsFormat": "embedded_in_question",
+            "correctOption": "B",
+            "explanation": "Tách nước theo quy tắc ưu tiên tạo alkene bền hơn, sản phẩm chính là 2-methylbut-2-ene.",
+            "verification": "verified"
+          },
+          {
+            "id": "11-05-MCQ-09",
+            "type": "single_choice",
+            "number": 9,
+            "question": "Câu 9: Cho các alcohol CH3OH, C2H5OH, HOCH2-CH2OH, HOCH2-CH2-CH2OH, CH3-CH(OH)-CH2OH. Số alcohol phản ứng được với Cu(OH)2 ở nhiệt độ thường là\nA. 2.\t\tB. 3.\t\t\tC. 4.\t\t\t\tD. 5.",
+            "optionsFormat": "embedded_in_question",
+            "correctOption": "B",
+            "explanation": "Các alcohol có ít nhất hai nhóm –OH kề nhau tạo phức xanh lam với Cu(OH)2; có ba chất thỏa mãn.",
+            "verification": "verified"
+          },
+          {
+            "id": "11-05-MCQ-10",
+            "type": "single_choice",
+            "number": 10,
+            "question": "Câu 10: Cho Na tác dụng vừa đủ với 1,24 gam hỗn hợp 3 alcohol đơn chức X, Y, Z thấy thoát ra 0,37185 lít khí H2 (đkc). Khối lượng muối sodium alcoholate thu được là\nA. 2,4 gam.\t\t\tB. 1,9 gam.\t\tC. 2,85 gam.\t\tD. 3,8 gam",
+            "optionsFormat": "embedded_in_question",
+            "correctOption": "B",
+            "explanation": "n(H2)=0,37185/24,79=0,015 mol; n alcohol=0,030 mol. Muối tăng khối lượng 22 g/mol so với alcohol.",
+            "verification": "verified"
+          },
+          {
+            "id": "11-05-MCQ-11",
+            "type": "single_choice",
+            "number": 11,
+            "question": "Câu 11: Phản ứng nào sau đây đúng ?\nA. C2H5OH  + HBr  C2H5Br  + H2O.\tB. C2H5OH  + HBr  C2H5OBr  + H2.\nC. C2H5OH  + NaOH  C2H5ONa  + H2O.\tD. C2H5OH  + Na  C2H5Na  + H2O.",
+            "optionsFormat": "embedded_in_question",
+            "correctOption": "A",
+            "explanation": "Ethanol phản ứng với HBr theo phản ứng thế tạo bromoethane và nước.",
+            "verification": "verified"
+          },
+          {
+            "id": "11-05-MCQ-12",
+            "type": "single_choice",
+            "number": 12,
+            "question": "Câu 12: Kết quả thí nghiệm trong bài thực hành về alcohol – phenol của hai chất X và Y với thuốc thử được ghi ở bảng sau:\nPhát biểu đúng là\nA. X là phenol và Y là glycerol.\t\t\t\tB. X là ethanol và Y là glycerol.\nC. X là phenol và Y là ethanol.\t\t\t\tD. X là glycerol và Y là ethanol.",
+            "optionsFormat": "embedded_in_question",
+            "correctOption": "A",
+            "explanation": "Phenol tạo kết tủa trắng với nước bromine; glycerol tạo dung dịch xanh lam với Cu(OH)2.",
+            "verification": "verified"
+          },
+          {
+            "id": "11-05-MCQ-13",
+            "type": "single_choice",
+            "number": 13,
+            "question": "Câu 13: Phenol là những hợp chất hữu cơ trong phân tử có nhóm -OH\nA. liên kết trực tiếp với nguyên tử carbon của vòng benzene.\nB. liên kết trực tiếp với nguyên tử carbon bậc III.\nC. liên kết trực tiếp với nguyên tử carbon bậc II.\nD. liên kết trực tiếp với nguyên tử carbon bậc I.",
+            "optionsFormat": "embedded_in_question",
+            "correctOption": "A",
+            "explanation": "Phenol có nhóm –OH liên kết trực tiếp với carbon của vòng benzene.",
+            "verification": "verified"
+          },
+          {
+            "id": "11-05-MCQ-14",
+            "type": "single_choice",
+            "number": 14,
+            "question": "Câu 14: Dãy gồm với các chất đều tác dụng với phenol là\nA. dung dịch NaCl, dung dịch NaOH, kim loại Na.\nB. ethyl alcohol, dung dịch bromine, kim loại Na.\nC. dung dịch bromine, kim loại Na, dung dịch NaOH.\nD. dung dịch NaOH, khí methane, ethyl alcohol.",
+            "optionsFormat": "embedded_in_question",
+            "correctOption": "C",
+            "explanation": "Phenol phản ứng với bromine, Na và NaOH.",
+            "verification": "verified"
+          },
+          {
+            "id": "11-05-MCQ-15",
+            "type": "single_choice",
+            "number": 15,
+            "question": "Câu 15: Nhỏ từ từ từng giọt bromine vào ống nghiệm chứa dung dịch phenol hiện tượng quan sát được là\nA. nước bromine bị mất màu.\nB. xuất hiện kết tủa trắng.\nC. xuất hiện kết tủa trắng sau tan dần.\nD. xuất hiện kết tủa trắng và nước bromine bị mất màu.",
+            "optionsFormat": "embedded_in_question",
+            "correctOption": "D",
+            "explanation": "Phản ứng brom hóa phenol tạo 2,4,6-tribromophenol kết tủa trắng và làm mất màu bromine.",
+            "verification": "verified"
+          },
+          {
+            "id": "11-05-MCQ-16",
+            "type": "single_choice",
+            "number": 16,
+            "question": "Câu 16: Cho dung dịch bromine dư vào a gam dung dịch phenol (C6H5OH), thu được 33,1 gam kết tủa. Giá trị của a là\nA. 4,7 gam.\t\tB. 47 gam.\t\t\tC. 9,4 gam.\t\t\tD. 94 gam.",
+            "optionsFormat": "embedded_in_question",
+            "correctOption": "C",
+            "explanation": "Tính từ 33,1 g 2,4,6-tribromophenol thu được 9,4 g phenol. Tuy nhiên đề hỏi khối lượng dung dịch phenol nhưng không nêu nồng độ, nên phương án C chỉ đúng nếu hỏi khối lượng phenol nguyên chất.",
+            "verification": "needs_teacher_review"
+          }
+        ],
+        "trueFalse": [
+          {
+            "id": "11-05-TF-01",
+            "type": "true_false_set",
+            "number": 1,
+            "context": "Câu 1: X có công thức CH3CH2Cl, được sử dụng để ngăn chặn cơn đau do tiêm và tiểu phẫu hoặc dùng để làm giảm đau tạm thời các chấn thương nhỏ khi chơi thể thao. Ethyl chloride cũng giúp giảm đau cơ bắp sau khi tập luyện kéo dài.",
+            "statements": [
+              {
+                "label": "a",
+                "statement": "Tên của dẫn xuất trên là ethyl chloro.",
+                "correct": false,
+                "explanation": "Đáp án Đúng/Sai được giữ theo ký hiệu trong tài liệu nguồn; nên đối chiếu nội dung và dữ kiện thí nghiệm trước khi sử dụng."
+              },
+              {
+                "label": "b",
+                "statement": "X phản ứng với dung dịch NaOH ở điều kiện thích hợp tạo ethanol.",
+                "correct": true,
+                "explanation": "Đáp án Đúng/Sai được giữ theo ký hiệu trong tài liệu nguồn; nên đối chiếu nội dung và dữ kiện thí nghiệm trước khi sử dụng."
+              },
+              {
+                "label": "c",
+                "statement": "Trong môi trường acid, X có thể tách HCl tạo thành ethene.",
+                "correct": false,
+                "explanation": "Đáp án Đúng/Sai được giữ theo ký hiệu trong tài liệu nguồn; nên đối chiếu nội dung và dữ kiện thí nghiệm trước khi sử dụng."
+              },
+              {
+                "label": "d",
+                "statement": "X có nhiệt độ sôi cao hơn ethane.",
+                "correct": true,
+                "explanation": "Đáp án Đúng/Sai được giữ theo ký hiệu trong tài liệu nguồn; nên đối chiếu nội dung và dữ kiện thí nghiệm trước khi sử dụng."
+              }
+            ],
+            "verification": "source_key_transcribed"
+          },
+          {
+            "id": "11-05-TF-02",
+            "type": "true_false_set",
+            "number": 2,
+            "context": "Câu 2: Thực hiện thí nghiệm Copper(II) hydroxide tác dụng với alcohol đa chức",
+            "statements": [
+              {
+                "label": "a",
+                "statement": "Thí nghiệm chứng tỏ glycerol có các nhóm OH liền kề.",
+                "correct": true,
+                "explanation": "Đáp án Đúng/Sai được giữ theo ký hiệu trong tài liệu nguồn; nên đối chiếu nội dung và dữ kiện thí nghiệm trước khi sử dụng."
+              },
+              {
+                "label": "b",
+                "statement": "Nếu thay glycerol bằng ethanol, hiện tượng vẫn tương tự.",
+                "correct": false,
+                "explanation": "Đáp án Đúng/Sai được giữ theo ký hiệu trong tài liệu nguồn; nên đối chiếu nội dung và dữ kiện thí nghiệm trước khi sử dụng."
+              },
+              {
+                "label": "c",
+                "statement": "Có thể dùng thí nghiệm này để nhận biết glycerol và ethanol.",
+                "correct": true,
+                "explanation": "Đáp án Đúng/Sai được giữ theo ký hiệu trong tài liệu nguồn; nên đối chiếu nội dung và dữ kiện thí nghiệm trước khi sử dụng."
+              },
+              {
+                "label": "d",
+                "statement": "Có thể dùng Cu(OH)2 để nhận biết methanol và ethylene glycol.",
+                "correct": true,
+                "explanation": "Đáp án Đúng/Sai được giữ theo ký hiệu trong tài liệu nguồn; nên đối chiếu nội dung và dữ kiện thí nghiệm trước khi sử dụng."
+              }
+            ],
+            "verification": "source_key_transcribed"
+          },
+          {
+            "id": "11-05-TF-03",
+            "type": "true_false_set",
+            "number": 3,
+            "context": "Câu 3: Geraniol có mùi thơm của hoa hồng và thường được sử dụng trong sản xuất nước hoa. Công thức của geraniol như hình dưới:",
+            "statements": [
+              {
+                "label": "a",
+                "statement": "Geraniol là alcohol thơm, đơn chức.",
+                "correct": false,
+                "explanation": "Đáp án Đúng/Sai được giữ theo ký hiệu trong tài liệu nguồn; nên đối chiếu nội dung và dữ kiện thí nghiệm trước khi sử dụng."
+              },
+              {
+                "label": "b",
+                "statement": "Tên của geraniol là 3,7-dimethylocta-2,6-dien-1-ol.",
+                "correct": true,
+                "explanation": "Đáp án Đúng/Sai được giữ theo ký hiệu trong tài liệu nguồn; nên đối chiếu nội dung và dữ kiện thí nghiệm trước khi sử dụng."
+              },
+              {
+                "label": "c",
+                "statement": "Công thức phân tử có dạng CnH2n-3OH.",
+                "correct": true,
+                "explanation": "Đáp án Đúng/Sai được giữ theo ký hiệu trong tài liệu nguồn; nên đối chiếu nội dung và dữ kiện thí nghiệm trước khi sử dụng."
+              },
+              {
+                "label": "d",
+                "statement": "Oxi hoá 1 mol geraniol bằng CuO dư, đun nóng thu được 1 mol aldehyde.",
+                "correct": true,
+                "explanation": "Đáp án Đúng/Sai được giữ theo ký hiệu trong tài liệu nguồn; nên đối chiếu nội dung và dữ kiện thí nghiệm trước khi sử dụng."
+              }
+            ],
+            "verification": "source_key_transcribed"
+          },
+          {
+            "id": "11-05-TF-04",
+            "type": "true_false_set",
+            "number": 4,
+            "context": "Câu 4: Xylitol là một hợp chất hữu cơ được sử dụng như một chất tạo ngọt tự nhiên, có vị ngọt như đường nhưng có hàm lượng calo thấp nên được đưa thêm vào các sản phẩm chăm sóc răng miệng như kẹo cao su, kẹo bạc hà, thực phẩm ăn kiêng cho người bị bệnh tiểu đường. Xylitol có công thức cấu tạo như sau:",
+            "statements": [
+              {
+                "label": "a",
+                "statement": "Xylitol thuộc loại hợp chất alcohol đa chức.",
+                "correct": true,
+                "explanation": "Đáp án Đúng/Sai được giữ theo ký hiệu trong tài liệu nguồn; nên đối chiếu nội dung và dữ kiện thí nghiệm trước khi sử dụng."
+              },
+              {
+                "label": "b",
+                "statement": "Xylitol có tan tốt trong nước do không tạo được liên kết hydrogen với nước.",
+                "correct": false,
+                "explanation": "Đáp án Đúng/Sai được giữ theo ký hiệu trong tài liệu nguồn; nên đối chiếu nội dung và dữ kiện thí nghiệm trước khi sử dụng."
+              },
+              {
+                "label": "c",
+                "statement": "Công thức phân tử của xylitol là C5H12O5.",
+                "correct": true,
+                "explanation": "Đáp án Đúng/Sai được giữ theo ký hiệu trong tài liệu nguồn; nên đối chiếu nội dung và dữ kiện thí nghiệm trước khi sử dụng."
+              },
+              {
+                "label": "d",
+                "statement": "Xylitol có 3 đồng phân alcohol.",
+                "correct": false,
+                "explanation": "Đáp án Đúng/Sai được giữ theo ký hiệu trong tài liệu nguồn; nên đối chiếu nội dung và dữ kiện thí nghiệm trước khi sử dụng."
+              }
+            ],
+            "verification": "source_key_transcribed"
+          }
+        ],
+        "shortAnswer": [
+          {
+            "id": "11-05-SA-01",
+            "type": "short_answer",
+            "number": 1,
+            "question": "Số đồng phân alcohol có công thức phân tử C3H8O là bao nhiêu ?",
+            "answer": "2",
+            "explanation": "C3H8O có hai alcohol cấu tạo: propan-1-ol và propan-2-ol.",
+            "verification": "verified"
+          },
+          {
+            "id": "11-05-SA-02",
+            "type": "short_answer",
+            "number": 2,
+            "question": "Cho các alcohol sau: CH3OH; C2H5OH; CH2OH-CH2OH; CH2OH-CHOH-CH2OH; CH2OH-CH2-CH2OH; C6H5CH2OH. Có bao nhiêu alcohol không hoà tan được Cu(OH)2",
+            "answer": "4",
+            "explanation": "Chỉ ethylene glycol và glycerol có –OH kề nhau; 1,3-propanediol, methanol, ethanol và benzyl alcohol không hòa tan Cu(OH)2 theo phản ứng tạo phức.",
+            "verification": "verified"
+          },
+          {
+            "id": "11-05-SA-03",
+            "type": "short_answer",
+            "number": 3,
+            "question": "Xăng E5 chứa 5% thể tích ethanol hiện đang được sử dụng phổ biến ở nước ta để thay thế một phần xăng thông thường. Một người đi xe máy mua 2 lít xăng E5 để đổ vào bình chứa nhiên liệu. Tính thể tích (lít) ethanol có trong lượng xăng trên.",
+            "answer": "0,1 L?",
+            "explanation": "Xăng E5 chứa 5% ethanol theo thể tích; 2 L xăng E5 chứa 0,10 L ethanol. Đáp án gốc ghi 1, sai một bậc thập phân.",
+            "verification": "corrected_from_source"
+          },
+          {
+            "id": "11-05-SA-04",
+            "type": "short_answer",
+            "number": 4,
+            "question": "Cho dãy các dung dịch sau: NaOH, NaHCO3, HCl, NaNO3, Br2. Có bao nhiêu dung dịch dung dịch trong dãy phản ứng được với phenol",
+            "answer": "2",
+            "explanation": "Phenol phản ứng với NaOH và nước bromine; không phản ứng với NaHCO3, HCl hay NaNO3.",
+            "verification": "verified"
+          },
+          {
+            "id": "11-05-SA-05",
+            "type": "short_answer",
+            "number": 5,
+            "question": "Picric acid (2,4,6 - trinitrophenol) trước đây được sử dụng làm thuốc nổ. Để tổng hợp 114,5 g picric acid với hiệu suất 60%, người ta cần dùng bao nhiêu gam phenol phản ứng với hỗn hợp HNO3 đặc/H2SO4 đặc, dư.  (Kết quả làm tròn đến phần mười)",
+            "answer": "78,3 g",
+            "explanation": "n(picric acid)=114,5/229=0,5 mol; hiệu suất 60% nên n phenol cần=0,5/0,60=0,8333 mol; m≈78,3 g.",
+            "verification": "verified"
+          },
+          {
+            "id": "11-05-SA-06",
+            "type": "short_answer",
+            "number": 6,
+            "question": "Tính thể tích khí hydrogen (ở đkc) thu được khi cho 9,2 gam ethanol tác dụng với lượng Na dư (Kết quả làm tròn đến phần mười)",
+            "answer": "2,5 L",
+            "explanation": "n ethanol=9,2/46=0,2 mol; nH2=0,1 mol; V=0,1×24,79≈2,5 L ở điều kiện chuẩn.",
+            "verification": "verified"
+          }
+        ]
+      }
+    },
+    {
+      "id": "11-06",
+      "grade": 11,
+      "title": "Hợp chất carbonyl – Carboxylic acid",
+      "sections": {
+        "multipleChoice": [
+          {
+            "id": "11-06-MCQ-01",
+            "type": "single_choice",
+            "number": 1,
+            "question": "Câu 1: Aldehyde là hợp chất hữu cơ có\nA. nhóm -CHO liên kết trực tiếp với nguyên tử carbon hoặc nguyên tử hydrogen.\nB. nhóm -CHO chỉ liên kết trực tiếp với nguyên tử carbon.\nC. nhóm -CO liên kết trực tiếp với nguyên tử carbon hoặc nguyên tử hydrogen.\nD. nhóm -CO chỉ liên kết trực tiếp với nguyên tử carbon.",
+            "optionsFormat": "embedded_in_question",
+            "correctOption": "A",
+            "explanation": "Aldehyde có nhóm –CHO liên kết với carbon hoặc hydrogen (trường hợp HCHO).",
+            "verification": "verified"
+          },
+          {
+            "id": "11-06-MCQ-02",
+            "type": "single_choice",
+            "number": 2,
+            "question": "Câu 2: Ketone là hợp chất hữu cơ có\nA. nhóm -CHO liên kết trực tiếp với nguyên tử carbon hoặc nguyên tử hydrogen.\nB. nhóm -CHO chỉ liên kết trực tiếp với nguyên tử carbon.\nC. nhóm -CO liên kết với hai gốc hydrocarbon.\nD. nhóm -CO chỉ liên kết với một gốc hydrocarbon.",
+            "optionsFormat": "embedded_in_question",
+            "correctOption": "C",
+            "explanation": "Ketone có nhóm carbonyl >C=O liên kết với hai gốc hydrocarbon.",
+            "verification": "verified"
+          },
+          {
+            "id": "11-06-MCQ-03",
+            "type": "single_choice",
+            "number": 3,
+            "question": "Câu 3: CH3CHO khi phản ứng với dd AgNO3/NH3 thu được muối B là\nA. (NH4)2CO3.\t\t\tB. CH3COONH4.\nC. CH3COOAg.\t\t\tD. NH4NO3.",
+            "optionsFormat": "embedded_in_question",
+            "correctOption": "B",
+            "explanation": "Phản ứng tráng bạc của CH3CHO tạo muối ammonium acetate trong môi trường ammonia.",
+            "verification": "verified"
+          },
+          {
+            "id": "11-06-MCQ-04",
+            "type": "single_choice",
+            "number": 4,
+            "question": "Câu 4: C4H8O có bao nhiêu đồng phân là aldehyde mạch hở?\nA. 3.\t\t\tB. 2.\t\t\tC. 1.\t\t\t\tD. 4.",
+            "optionsFormat": "embedded_in_question",
+            "correctOption": "B",
+            "explanation": "Aldehyde mạch hở C4H8O có butanal và 2-methylpropanal.",
+            "verification": "verified"
+          },
+          {
+            "id": "11-06-MCQ-05",
+            "type": "single_choice",
+            "number": 5,
+            "question": "Câu 5: Hợp chất nào sau đây là aldehyde?\nA. CH2=CH−CH2OH.\t\tB. CH2=CH−CHO.\nC. CH2=CH−COOH.\t\tD. CH2=CH−COOCH3.",
+            "optionsFormat": "embedded_in_question",
+            "correctOption": "B",
+            "explanation": "CH2=CH–CHO chứa nhóm aldehyde –CHO.",
+            "verification": "verified"
+          },
+          {
+            "id": "11-06-MCQ-06",
+            "type": "single_choice",
+            "number": 6,
+            "question": "Câu 6: Aldehyde bị khử khi tác dụng với\nA. H2/Ni, to.\t\tB. AgNO3/NH3.\t\tC. Br2.\t\t\tD. Cu(OH)2.",
+            "optionsFormat": "embedded_in_question",
+            "correctOption": "A",
+            "explanation": "Hydrogen hóa aldehyde bằng H2/Ni tạo alcohol, tức aldehyde bị khử.",
+            "verification": "verified"
+          },
+          {
+            "id": "11-06-MCQ-07",
+            "type": "single_choice",
+            "number": 7,
+            "question": "Câu 7: Carboxylic acid là\nA. các hợp chất hữu cơ trong phân tử có nhóm -COOH liên kết với nguyên tử carbon hoặc nguyên tử hydrogen.\nB. các hợp chất hữu cơ trong phân tử có nhóm -COOH chỉ liên kết với nguyên tử carbon.\nC. các hợp chất vô cơ trong phân tử có nhóm -COOH liên kết với nguyên tử carbon hoặc nguyên tử hydrogen.\nD. các hợp chất vô cơ trong phân tử có nhóm -COOH chỉ liên kết với nguyên tử carbon.",
+            "optionsFormat": "embedded_in_question",
+            "correctOption": "A",
+            "explanation": "Carboxylic acid là hợp chất hữu cơ có nhóm –COOH gắn với carbon hoặc hydrogen.",
+            "verification": "verified"
+          },
+          {
+            "id": "11-06-MCQ-08",
+            "type": "single_choice",
+            "number": 8,
+            "question": "Câu 8: Acid có trong nọc kiến là\nA. Acetic acid.\t\t\t\t\tB. Formic acid.\nC. Butyric acid.\t\t\t\t\tD. Oxalic acid.",
+            "optionsFormat": "embedded_in_question",
+            "correctOption": "B",
+            "explanation": "Acid formic (methanoic acid) có trong nọc kiến.",
+            "verification": "verified"
+          },
+          {
+            "id": "11-06-MCQ-09",
+            "type": "single_choice",
+            "number": 9,
+            "question": "Câu 9: Acid có trong giấm ăn là\nA. Acetic acid.\t\t\t\tB. Formic acid.\nC. Butyric acid.\t\t\t\tD. Oxalic acid.",
+            "optionsFormat": "embedded_in_question",
+            "correctOption": "A",
+            "explanation": "Acid acetic (ethanoic acid) là acid chính trong giấm ăn.",
+            "verification": "verified"
+          },
+          {
+            "id": "11-06-MCQ-10",
+            "type": "single_choice",
+            "number": 10,
+            "question": "Câu 10: Công thức chung của carboxylic acid đơn chức là\nA. R-COOH.\t\tB. R-OH.\t\tC. R-CHO.\t\t\tD. R-CO.",
+            "optionsFormat": "embedded_in_question",
+            "correctOption": "A",
+            "explanation": "Carboxylic acid đơn chức có dạng R–COOH.",
+            "verification": "verified"
+          },
+          {
+            "id": "11-06-MCQ-11",
+            "type": "single_choice",
+            "number": 11,
+            "question": "Câu 11: Liên kết O-H trong carboxylic acid phân cực hơn so với alcohol, phenol do\nA. nhóm -C=O là nhóm đẩy electron.\t\tB. nhóm -C=O là nhóm hút electron.\nC. nhóm -OH là nhóm hút electron.\t\tD. nhóm -OH là nhóm đẩy electron.",
+            "optionsFormat": "embedded_in_question",
+            "correctOption": "B",
+            "explanation": "Nhóm carbonyl hút electron làm liên kết O–H phân cực hơn.",
+            "verification": "verified"
+          },
+          {
+            "id": "11-06-MCQ-12",
+            "type": "single_choice",
+            "number": 12,
+            "question": "Câu 12: Số đồng phân acid ứng với công thức C4H8O2 là\nA. 2.\t\t\tB. 3.\t\t\t\tC. 4.\t\t\tD. 6.",
+            "optionsFormat": "embedded_in_question",
+            "correctOption": "A",
+            "explanation": "C4H8O2 có hai acid đơn chức mạch hở: butanoic acid và 2-methylpropanoic acid.",
+            "verification": "verified"
+          },
+          {
+            "id": "11-06-MCQ-13",
+            "type": "single_choice",
+            "number": 13,
+            "question": "Câu 13: Dung dịch acetic acid phản ứng được với tất cả các chất trong dãy nào sau đây?\nA. Cu, CuO, HCl.\t\t\t\tB. NaOH, Cu, NaCl.\nC. Na, NaCl, CuO.\t\t\t\tD. NaOH, Na, CaCO3.",
+            "optionsFormat": "embedded_in_question",
+            "correctOption": "D",
+            "explanation": "Acetic acid phản ứng với NaOH, Na và CaCO3.",
+            "verification": "verified"
+          },
+          {
+            "id": "11-06-MCQ-14",
+            "type": "single_choice",
+            "number": 14,
+            "question": "Câu 14: Trung hòa 400 ml dung dịch acetic acid 0,5M bằng dung dịch NaOH 0,5M. Thể tích dung dịch NaOH cần dùng là\nA. 100 ml.\t\t\tB. 200 ml.\t\tC. 300 ml.\t\tD. 400 ml.",
+            "optionsFormat": "embedded_in_question",
+            "correctOption": "D",
+            "explanation": "n acid = 0,4×0,5 = 0,2 mol; cần 0,2 mol NaOH, tương ứng 0,4 L dung dịch 0,5 M.",
+            "verification": "verified"
+          },
+          {
+            "id": "11-06-MCQ-15",
+            "type": "single_choice",
+            "number": 15,
+            "question": "Câu 15: Phương pháp nào sau đây được dùng để sản xuất giấm ăn?\nA. 2CH3CHO + O2  2CH3COOH\nB. CH3COOCH3 + H2O CH3COOH + CH3OH\nC. C2H2 + H2O  CH3COOH + CH3OH\nD. C2H5OH + O2  CH3COOH + H2O",
+            "optionsFormat": "embedded_in_question",
+            "correctOption": "D",
+            "explanation": "Giấm ăn được sản xuất bằng lên men/oxi hóa ethanol thành acetic acid.",
+            "verification": "verified"
+          },
+          {
+            "id": "11-06-MCQ-16",
+            "type": "single_choice",
+            "number": 16,
+            "question": "Câu 16: Hydro hóa hoàn toàn 3,0 gam một aldehyde A được 3,2 gam alcohol. A có công thức phân tử là\nA. CH2O.\t\tB. C2H4O.\t\tC. C3H6O.\t\t\tD. C2H2O2.",
+            "optionsFormat": "embedded_in_question",
+            "correctOption": "A",
+            "explanation": "Khối lượng tăng 0,2 g là do cộng H2; n aldehyde = 0,1 mol nên M = 30 g/mol, là HCHO.",
+            "verification": "verified"
+          }
+        ],
+        "trueFalse": [
+          {
+            "id": "11-06-TF-01",
+            "type": "true_false_set",
+            "number": 1,
+            "context": "Câu 1: Giấm ăn được dùng phồ biến trong chế biến thực phẩm, có chứa acetic acid với hàm lượng 4-8% về thể tích.",
+            "statements": [
+              {
+                "label": "a",
+                "statement": "acetic acid có công thức phân tử là C2H4O2.",
+                "correct": true,
+                "explanation": "Đáp án Đúng/Sai được giữ theo ký hiệu trong tài liệu nguồn; nên đối chiếu nội dung và dữ kiện thí nghiệm trước khi sử dụng."
+              },
+              {
+                "label": "b",
+                "statement": "acetic acid phản ứng được với các chất : Zn, CuO, NaCl.",
+                "correct": false,
+                "explanation": "Đáp án Đúng/Sai được giữ theo ký hiệu trong tài liệu nguồn; nên đối chiếu nội dung và dữ kiện thí nghiệm trước khi sử dụng."
+              },
+              {
+                "label": "c",
+                "statement": "Acetic acid là acid yếu nên không phản ứng được với đá vôi.",
+                "correct": false,
+                "explanation": "Đáp án Đúng/Sai được giữ theo ký hiệu trong tài liệu nguồn; nên đối chiếu nội dung và dữ kiện thí nghiệm trước khi sử dụng."
+              },
+              {
+                "label": "d",
+                "statement": "Nhiệt độ sô của các chất giảm dần theo dãy sau : acetic acid > ethanol > ethanal.",
+                "correct": true,
+                "explanation": "Đáp án Đúng/Sai được giữ theo ký hiệu trong tài liệu nguồn; nên đối chiếu nội dung và dữ kiện thí nghiệm trước khi sử dụng."
+              }
+            ],
+            "verification": "source_key_transcribed"
+          },
+          {
+            "id": "11-06-TF-02",
+            "type": "true_false_set",
+            "number": 2,
+            "context": "Câu 2: Phổ hồng ngoại (IR) của hợp chất hữu cơ (Y) có công thức phân tử là C2H4O2 như hình bên dưới. Chất (Y) này được sử dụng trong nhiều ngành công nghiệp khác nhau như tạo ra polymer trong công nghiệp sản xuất sơn, chất kết dính, là dung môi hoà tan các chất hoá học, sản xuất và bảo quản thực phẩm, đặc biệt dùng để sản xuất giấm ăn. Hình bên dưới là phổ hồng ngoại (IR) của chất Y: [Phổ IR không được trích xuất; cần đối chiếu hình trang 54.]",
+            "statements": [
+              {
+                "label": "a",
+                "statement": "Pick A ứng với dao động đặc trưng cho nhóm O-H trong phân tử Y.",
+                "correct": true,
+                "explanation": "Đáp án Đúng/Sai được giữ theo ký hiệu trong tài liệu nguồn; nên đối chiếu nội dung và dữ kiện thí nghiệm trước khi sử dụng."
+              },
+              {
+                "label": "b",
+                "statement": "Pick D ứng với dao động đặc trưng cho nhóm C=O trong phân tử Y.",
+                "correct": true,
+                "explanation": "Đáp án Đúng/Sai được giữ theo ký hiệu trong tài liệu nguồn; nên đối chiếu nội dung và dữ kiện thí nghiệm trước khi sử dụng."
+              },
+              {
+                "label": "c",
+                "statement": "Hợp chất Y có chứa một loại nhóm chức.",
+                "correct": false,
+                "explanation": "Đáp án Đúng/Sai được giữ theo ký hiệu trong tài liệu nguồn; nên đối chiếu nội dung và dữ kiện thí nghiệm trước khi sử dụng."
+              },
+              {
+                "label": "d",
+                "statement": "Chất Y là hợp chất hữu cơ mạch hở.",
+                "correct": true,
+                "explanation": "Đáp án Đúng/Sai được giữ theo ký hiệu trong tài liệu nguồn; nên đối chiếu nội dung và dữ kiện thí nghiệm trước khi sử dụng."
+              }
+            ],
+            "verification": "needs_teacher_review"
+          },
+          {
+            "id": "11-06-TF-03",
+            "type": "true_false_set",
+            "number": 3,
+            "context": "Câu 3: Hợp chất hữu cơ (X) có công thức phân tử là C3H4O2. (X) tác dụng được với dung dịch sodium carbonate và dung dịch bromine.",
+            "statements": [
+              {
+                "label": "a",
+                "statement": "X  là một alcohol – OH.",
+                "correct": false,
+                "explanation": "Đáp án Đúng/Sai được giữ theo ký hiệu trong tài liệu nguồn; nên đối chiếu nội dung và dữ kiện thí nghiệm trước khi sử dụng."
+              },
+              {
+                "label": "b",
+                "statement": "X có công thức cấu tạo thu gọn CH2 = CH - COOH.",
+                "correct": true,
+                "explanation": "Đáp án Đúng/Sai được giữ theo ký hiệu trong tài liệu nguồn; nên đối chiếu nội dung và dữ kiện thí nghiệm trước khi sử dụng."
+              },
+              {
+                "label": "c",
+                "statement": "X phản ứng được với dung dịch NaOH và kim loại Cu.",
+                "correct": false,
+                "explanation": "Đáp án Đúng/Sai được giữ theo ký hiệu trong tài liệu nguồn; nên đối chiếu nội dung và dữ kiện thí nghiệm trước khi sử dụng."
+              },
+              {
+                "label": "d",
+                "statement": "Dung dịch X làm quỳ tím hóa đỏ.",
+                "correct": true,
+                "explanation": "Đáp án Đúng/Sai được giữ theo ký hiệu trong tài liệu nguồn; nên đối chiếu nội dung và dữ kiện thí nghiệm trước khi sử dụng."
+              }
+            ],
+            "verification": "source_key_transcribed"
+          },
+          {
+            "id": "11-06-TF-04",
+            "type": "true_false_set",
+            "number": 4,
+            "context": "Câu 4: Cho X, Y, Z, T là các chất khác nhau trong số 4 chất: HCOOH; CH3COOH; HCl; C6H5OH. Giá trị pH của các dung dịch trên cùng nồng độ 0,01M, ở 25oC đo được như sau: [Bảng pH bị mất khi trích xuất; các ký hiệu X/Y/Z/T cần đối chiếu trang 54.]",
+            "statements": [
+              {
+                "label": "a",
+                "statement": "X tạo kết tủa trắng với nước bromine.",
+                "correct": true,
+                "explanation": "Đáp án Đúng/Sai được giữ theo ký hiệu trong tài liệu nguồn; nên đối chiếu nội dung và dữ kiện thí nghiệm trước khi sử dụng."
+              },
+              {
+                "label": "b",
+                "statement": "Y được điều chế trực tiếp từ ethyl alcohol.",
+                "correct": false,
+                "explanation": "Đáp án Đúng/Sai được giữ theo ký hiệu trong tài liệu nguồn; nên đối chiếu nội dung và dữ kiện thí nghiệm trước khi sử dụng."
+              },
+              {
+                "label": "c",
+                "statement": "T có thể cho phản ứng tráng bạc.",
+                "correct": false,
+                "explanation": "Đáp án Đúng/Sai được giữ theo ký hiệu trong tài liệu nguồn; nên đối chiếu nội dung và dữ kiện thí nghiệm trước khi sử dụng."
+              },
+              {
+                "label": "d",
+                "statement": "Z tạo kết tủa trắng với dung dịch AgNO3.",
+                "correct": true,
+                "explanation": "Đáp án Đúng/Sai được giữ theo ký hiệu trong tài liệu nguồn; nên đối chiếu nội dung và dữ kiện thí nghiệm trước khi sử dụng."
+              }
+            ],
+            "verification": "needs_teacher_review"
+          }
+        ],
+        "shortAnswer": [
+          {
+            "id": "11-06-SA-01",
+            "type": "short_answer",
+            "number": 1,
+            "question": "Cho các phản ứng sau:\nCó bao nhiêu phản ứng sản phẩm tạo thành aldehyde",
+            "answer": "2",
+            "explanation": "Đếm các phương trình trong danh sách tạo aldehyde; đáp án gốc là 2, nhưng sơ đồ phản ứng trong bản trích xuất bị thiếu nên cần kiểm tra hình gốc.",
+            "verification": "needs_teacher_review"
+          },
+          {
+            "id": "11-06-SA-02",
+            "type": "short_answer",
+            "number": 2,
+            "question": "Cho 30 gam hỗn hợp 3 acid gồm HCOOH, CH3COOH, CH2=CH-COOH tác dụng vừa hết với dung dịch NaHCO3 thu được 14,874 lít CO2 (đkc ở 25°C, 1 bar), khối lượng muối khan có trong dung dịch sau phản ứng là bao nhiêu? (Kết quả làm tròn đến phần mười)",
+            "answer": "43,2 g",
+            "explanation": "Mỗi mol acid đơn chức tạo một mol muối sodium, tăng khối lượng 22 g/mol; n acid=nCO2=14,874/24,79=0,6 mol; m muối=30+0,6×22=43,2 g.",
+            "verification": "verified"
+          },
+          {
+            "id": "11-06-SA-03",
+            "type": "short_answer",
+            "number": 3,
+            "question": "Để trung hòa 40 ml giấm ăn cần 25 ml dung dịch NaOH 1M. Biết khối lượng riêng của giấm là 1 g/ml. Tính nồng độ % của mẫu giấm ăn này. (Kết quả làm tròn đến phần trăm)",
+            "answer": "3,75%",
+            "explanation": "n acid=0,025 mol; m CH3COOH=1,5 g; khối lượng mẫu=40 g nên C%=3,75%.",
+            "verification": "verified"
+          },
+          {
+            "id": "11-06-SA-04",
+            "type": "short_answer",
+            "number": 4,
+            "question": "Cho 4,5 gam một aldehyde HCHO đơn chức phản ứng hoàn toàn với lượng dư AgNO3/NH3 thu được m gam Ag. Giá trị m là bao nhiêu? (Kết quả làm tròn đến phần mười)",
+            "answer": "64,8 g",
+            "explanation": "n HCHO=4,5/30=0,15 mol; 1 mol HCHO tạo 4 mol Ag, nên mAg=0,60×108=64,8 g.",
+            "verification": "verified"
+          },
+          {
+            "id": "11-06-SA-05",
+            "type": "short_answer",
+            "number": 5,
+            "question": "Để trung hòa 6,72 gam một carboxylic acid no, đơn chức, mạch hở X cần dùng 200 gam dung dịch sodium hydroxide 2,24 %. Tính phân tử khối của carboxylic acid (X).",
+            "answer": "60",
+            "explanation": "m NaOH=4,48 g, n=0,112 mol; acid đơn chức có n=0,112 mol, M=6,72/0,112=60.",
+            "verification": "verified"
+          },
+          {
+            "id": "11-06-SA-06",
+            "type": "short_answer",
+            "number": 6,
+            "question": "Citric acid được tìm thấy trong quả chanh có công thức cấu tạo như sau:\nThể tích của dung dịch sodium hydroxide (NaOH) 0,4 mol/l cần dùng để trung hòa 0,005 mol citric acid là bao nhiêu ml? (Kết quả làm tròn đến phần mười)",
+            "answer": "37,5 mL",
+            "explanation": "Citric acid có ba nhóm –COOH; nNaOH=3×0,005=0,015 mol; V=0,015/0,4=0,0375 L.",
+            "verification": "verified"
+          }
+        ]
+      }
+    }
+  ],
+  "reviewNotes": [
+    {
+      "chapterId": "11-01",
+      "questionId": "11-01-MCQ-14",
+      "issue": "Câu đếm chất điện li có cách phân loại SO2 cần thống nhất theo quy ước sách/đáp án của tổ chuyên môn; đáp án nguồn đánh dấu B (7).",
+      "action": "Đang giữ đáp án B theo tài liệu nguồn, gắn cờ rà soát."
+    },
+    {
+      "chapterId": "11-01",
+      "questionId": "11-01-SA-06",
+      "issue": "Đáp án nguồn ghi 0,16 M nhưng đây là độ chuyển hóa x; câu hỏi yêu cầu nồng độ H2 tại cân bằng.",
+      "action": "Đã sửa thành 0,64 M và giải thích phép tính."
+    },
+    {
+      "chapterId": "11-02",
+      "questionId": "11-02-TF-02",
+      "issue": "Phương trình cân bằng được chèn dạng hình, không có trong phần văn bản trích xuất.",
+      "action": "Giữ đáp án Đ/S được in trong tài liệu; cần kiểm tra hình trang 41."
+    },
+    {
+      "chapterId": "11-03",
+      "questionId": "11-03-TF-02",
+      "issue": "Công thức cấu tạo X trong câu đúng-sai bị mất khi trích xuất.",
+      "action": "Giữ các mệnh đề và đáp án nguồn, yêu cầu kiểm tra hình trang 44."
+    },
+    {
+      "chapterId": "11-03",
+      "questionId": "11-03-TF-03",
+      "issue": "Phần trăm carbon và phổ MS bị mất dữ liệu trong bản trích xuất.",
+      "action": "Giữ đáp án nguồn, cần kiểm tra hình trang 44."
+    },
+    {
+      "chapterId": "11-03",
+      "questionId": "11-03-SA-06",
+      "issue": "Đáp án nguồn là 3 nhưng câu hỏi đếm đồng phân mạch hở C3H6O chưa nêu rõ phạm vi nhóm chức; có thể có nhiều cấu tạo hơn nếu xét mọi nhóm chức.",
+      "action": "Đánh dấu rà soát, không tự động dùng để chấm."
+    },
+    {
+      "chapterId": "11-04",
+      "questionId": "11-04-MCQ-05",
+      "issue": "Hình cấu tạo có dấu (*) không trích xuất được.",
+      "action": "Chưa gán đáp án; cần xem hình trang 46."
+    },
+    {
+      "chapterId": "11-05",
+      "questionId": "11-05-SA-03",
+      "issue": "Đáp án nguồn ghi 1 L nhưng 5% thể tích của 2 L xăng E5 bằng 0,1 L ethanol.",
+      "action": "Đã sửa đáp án thành 0,1 L."
+    },
+    {
+      "chapterId": "11-05",
+      "questionId": "11-05-MCQ-16",
+      "issue": "Đề hỏi khối lượng dung dịch phenol nhưng không cho nồng độ; phép tính cho khối lượng phenol nguyên chất là 9,4 g.",
+      "action": "Giữ phương án C có điều kiện, yêu cầu sửa cách diễn đạt trước khi sử dụng."
+    },
+    {
+      "chapterId": "11-06",
+      "questionId": "11-06-TF-02",
+      "issue": "Phổ IR trong câu hỏi bị mất khi trích xuất.",
+      "action": "Giữ đáp án nguồn, cần kiểm tra hình trang 54."
+    },
+    {
+      "chapterId": "11-06",
+      "questionId": "11-06-TF-04",
+      "issue": "Bảng pH bị mất khi trích xuất nên chưa thể kiểm chứng việc gán X/Y/Z/T.",
+      "action": "Giữ đáp án nguồn, cần kiểm tra bảng trang 54."
+    },
+    {
+      "chapterId": "11-06",
+      "questionId": "11-06-SA-01",
+      "issue": "Sơ đồ phản ứng nằm trong hình và không trích xuất được.",
+      "action": "Giữ đáp án nguồn 2 nhưng cần kiểm tra hình trang 55."
+    }
+  ],
+  "importGuidance": {
+    "recommendedUse": "Import chapters as question-bank resources; filter by grade=11 and chapterId.",
+    "fieldMapping": {
+      "single_choice": "question + correctOption + explanation",
+      "true_false_set": "context + statements[].correct + statements[].explanation",
+      "short_answer": "question + answer + explanation"
+    },
+    "warning": "Các câu có verification=needs_teacher_review không nên dùng làm câu chấm điểm tự động trước khi giáo viên duyệt."
+  }
+}
