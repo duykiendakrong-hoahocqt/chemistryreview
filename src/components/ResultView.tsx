@@ -24,9 +24,15 @@ export const ResultView: React.FC<ResultViewProps> = ({
   onBackToHome,
   onAskAI
 }) => {
+  const p1Len = examData.part1.length;
+  const p2Len = examData.part2.length;
+  const p1Total = submission.p1Total ?? p1Len;
+  const p2Total = submission.p2Total ?? examData.part2.reduce((sum, q) => sum + q.items.length, 0);
+  const p3Total = submission.p3Total ?? examData.part3.length;
+
   return (
     <div className="space-y-6 animate-fadeIn pb-12">
-      
+
       {/* Score Summary Card */}
       <div className="bg-white rounded-2xl p-6 sm:p-8 shadow-sm border border-slate-200 space-y-6">
         <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-4 border-b border-slate-200 pb-6">
@@ -57,23 +63,23 @@ export const ResultView: React.FC<ResultViewProps> = ({
           <div className="p-4 rounded-xl bg-slate-50 border border-slate-200 text-center">
             <span className="text-xs font-bold text-slate-600 uppercase">Phần I (MCQ)</span>
             <div className="text-xl sm:text-2xl font-bold text-slate-800 mt-1 font-mono">
-              {(submission.p1Correct * 0.25).toFixed(2)} / 4.5
+              {submission.p1Correct}/{p1Total}
             </div>
-            <span className="text-[11px] text-slate-500 font-medium">{submission.p1Correct}/18 câu đúng</span>
+            <span className="text-[11px] text-slate-500 font-medium">câu trả lời đúng</span>
           </div>
           <div className="p-4 rounded-xl bg-slate-50 border border-slate-200 text-center">
             <span className="text-xs font-bold text-slate-600 uppercase">Phần II (Đ/S)</span>
             <div className="text-xl sm:text-2xl font-bold text-slate-800 mt-1 font-mono">
-              {(submission.p2Correct * 0.25).toFixed(2)} / 4.0
+              {submission.p2Correct}/{p2Total}
             </div>
-            <span className="text-[11px] text-slate-500 font-medium">{submission.p2Correct}/16 ý đúng</span>
+            <span className="text-[11px] text-slate-500 font-medium">ý trả lời đúng</span>
           </div>
           <div className="p-4 rounded-xl bg-slate-50 border border-slate-200 text-center">
             <span className="text-xs font-bold text-slate-600 uppercase">Phần III (Ngắn)</span>
             <div className="text-xl sm:text-2xl font-bold text-slate-800 mt-1 font-mono">
-              {(submission.p3Correct * 0.25).toFixed(2)} / 1.5
+              {submission.p3Correct}/{p3Total}
             </div>
-            <span className="text-[11px] text-slate-500 font-medium">{submission.p3Correct}/6 câu đúng</span>
+            <span className="text-[11px] text-slate-500 font-medium">câu trả lời đúng</span>
           </div>
         </div>
 
@@ -122,155 +128,161 @@ export const ResultView: React.FC<ResultViewProps> = ({
         </h4>
 
         {/* Review Part 1 */}
-        <div className="space-y-4">
-          {examData.part1.map((q, idx) => {
-            const userChoice = userAnswers.part1[idx];
-            const isCorrect = userChoice === q.ans;
-            return (
-              <div
-                key={idx}
-                className={`p-4 rounded-xl border ${
-                  isCorrect ? 'border-emerald-200 bg-emerald-50/20' : 'border-rose-200 bg-rose-50/20'
-                } space-y-3 bg-white`}
-              >
+        {examData.part1.length > 0 && (
+          <div className="space-y-4">
+            {examData.part1.map((q, idx) => {
+              const userChoice = userAnswers.part1[idx];
+              const isCorrect = userChoice === q.ans;
+              return (
+                <div
+                  key={idx}
+                  className={`p-4 rounded-xl border ${
+                    isCorrect ? 'border-emerald-200 bg-emerald-50/20' : 'border-rose-200 bg-rose-50/20'
+                  } space-y-3 bg-white`}
+                >
+                  <div className="flex items-start justify-between gap-2">
+                    <p className="text-xs sm:text-sm font-bold text-slate-900 leading-snug whitespace-pre-line">
+                      <span className={isCorrect ? 'text-emerald-700' : 'text-rose-700'}>
+                        Câu {idx + 1} ({isCorrect ? 'ĐÚNG' : 'SAI'}):
+                      </span>{' '}
+                      {q.q}
+                    </p>
+                    <button
+                      onClick={() => onAskAI(`Câu ${idx + 1}: ${q.q}`, q.exp)}
+                      className="px-2.5 py-1 rounded bg-teal-100 hover:bg-teal-200 text-teal-800 text-[11px] font-semibold flex items-center gap-1 shrink-0 transition"
+                    >
+                      <i className="fa-solid fa-brain"></i> Hỏi Gia sư AI
+                    </button>
+                  </div>
+
+                  <div className="grid grid-cols-1 sm:grid-cols-2 gap-2 text-xs">
+                    {q.opts.map((opt, oIdx) => {
+                      let badgeClass = 'border-slate-200 bg-white text-slate-800';
+                      if (oIdx === q.ans) badgeClass = 'border-emerald-400 bg-emerald-100 text-emerald-950 font-bold';
+                      else if (oIdx === userChoice && !isCorrect) badgeClass = 'border-rose-400 bg-rose-100 text-rose-950 line-through';
+
+                      return (
+                        <div key={oIdx} className={`p-2 rounded-lg border ${badgeClass} flex items-center gap-2`}>
+                          <span className="font-bold">{String.fromCharCode(65 + oIdx)}.</span>
+                          <span>{opt}</span>
+                          {oIdx === q.ans && <i className="fa-solid fa-check text-emerald-600 ml-auto"></i>}
+                          {oIdx === userChoice && !isCorrect && <i className="fa-solid fa-xmark text-rose-600 ml-auto"></i>}
+                        </div>
+                      );
+                    })}
+                  </div>
+
+                  <div className="p-2.5 rounded-lg bg-slate-50 border border-slate-200 text-xs text-slate-700 whitespace-pre-line">
+                    <strong className="text-teal-800">Giải thích đáp án:</strong> {q.exp}
+                  </div>
+                </div>
+              );
+            })}
+          </div>
+        )}
+
+        {/* Review Part 2 */}
+        {examData.part2.length > 0 && (
+          <div className="space-y-4">
+            {examData.part2.map((q, idx) => (
+              <div key={idx} className="p-4 rounded-xl border border-slate-200 bg-white space-y-3">
                 <div className="flex items-start justify-between gap-2">
-                  <p className="text-xs sm:text-sm font-bold text-slate-900 leading-snug">
-                    <span className={isCorrect ? 'text-emerald-700' : 'text-rose-700'}>
-                      Câu {idx + 1} ({isCorrect ? 'ĐÚNG +0.25đ' : 'SAI 0đ'}):
-                    </span>{' '}
-                    {q.q}
+                  <p className="text-xs sm:text-sm font-bold text-slate-900 leading-snug whitespace-pre-line">
+                    <span className="text-emerald-700">Câu {p1Len + 1 + idx}:</span> {q.q}
                   </p>
                   <button
-                    onClick={() => onAskAI(`Câu ${idx + 1}: ${q.q}`, q.exp)}
+                    onClick={() => onAskAI(`Câu ${p1Len + 1 + idx}: ${q.q}`, q.exp)}
                     className="px-2.5 py-1 rounded bg-teal-100 hover:bg-teal-200 text-teal-800 text-[11px] font-semibold flex items-center gap-1 shrink-0 transition"
                   >
                     <i className="fa-solid fa-brain"></i> Hỏi Gia sư AI
                   </button>
                 </div>
 
-                <div className="grid grid-cols-1 sm:grid-cols-2 gap-2 text-xs">
-                  {q.opts.map((opt, oIdx) => {
-                    let badgeClass = 'border-slate-200 bg-white text-slate-800';
-                    if (oIdx === q.ans) badgeClass = 'border-emerald-400 bg-emerald-100 text-emerald-950 font-bold';
-                    else if (oIdx === userChoice && !isCorrect) badgeClass = 'border-rose-400 bg-rose-100 text-rose-950 line-through';
+                <div className="space-y-1.5 text-xs">
+                  {q.items.map((it, itIdx) => {
+                    const key = `${idx}_${itIdx}`;
+                    const userChoice = userAnswers.part2[key];
+                    const isItemCorrect = userChoice === it.ans;
 
                     return (
-                      <div key={oIdx} className={`p-2 rounded-lg border ${badgeClass} flex items-center gap-2`}>
-                        <span className="font-bold">{String.fromCharCode(65 + oIdx)}.</span>
-                        <span>{opt}</span>
-                        {oIdx === q.ans && <i className="fa-solid fa-check text-emerald-600 ml-auto"></i>}
-                        {oIdx === userChoice && !isCorrect && <i className="fa-solid fa-xmark text-rose-600 ml-auto"></i>}
+                      <div
+                        key={itIdx}
+                        className={`p-2.5 rounded-lg border ${
+                          isItemCorrect ? 'border-emerald-200 bg-emerald-50/30' : 'border-rose-200 bg-rose-50/30'
+                        } flex flex-col sm:flex-row sm:items-center justify-between gap-2`}
+                      >
+                        <span className="font-medium text-slate-800 whitespace-pre-line">{it.t}</span>
+                        <div className="flex items-center gap-2 text-[11px] font-bold shrink-0">
+                          <span className="text-slate-500">
+                            Em chọn: {userChoice === true ? 'Đúng' : (userChoice === false ? 'Sai' : 'Chưa chọn')}
+                          </span>
+                          <span className={it.ans ? 'text-emerald-700' : 'text-rose-700'}>
+                            · Đáp án: {it.ans ? 'Đúng' : 'Sai'}
+                          </span>
+                        </div>
                       </div>
                     );
                   })}
                 </div>
 
-                <div className="p-2.5 rounded-lg bg-slate-50 border border-slate-200 text-xs text-slate-700">
-                  <strong className="text-teal-800">Giải thích đáp án:</strong> {q.exp}
+                <div className="p-2.5 rounded-lg bg-slate-50 border border-slate-200 text-xs text-slate-700 whitespace-pre-line">
+                  <strong className="text-teal-800">Giải thích:</strong> {q.exp}
                 </div>
               </div>
-            );
-          })}
-        </div>
-
-        {/* Review Part 2 */}
-        <div className="space-y-4">
-          {examData.part2.map((q, idx) => (
-            <div key={idx} className="p-4 rounded-xl border border-slate-200 bg-white space-y-3">
-              <div className="flex items-start justify-between gap-2">
-                <p className="text-xs sm:text-sm font-bold text-slate-900 leading-snug">
-                  <span className="text-emerald-700">Câu {19 + idx}:</span> {q.q}
-                </p>
-                <button
-                  onClick={() => onAskAI(`Câu ${19 + idx}: ${q.q}`, q.exp)}
-                  className="px-2.5 py-1 rounded bg-teal-100 hover:bg-teal-200 text-teal-800 text-[11px] font-semibold flex items-center gap-1 shrink-0 transition"
-                >
-                  <i className="fa-solid fa-brain"></i> Hỏi Gia sư AI
-                </button>
-              </div>
-
-              <div className="space-y-1.5 text-xs">
-                {q.items.map((it, itIdx) => {
-                  const key = `${idx}_${itIdx}`;
-                  const userChoice = userAnswers.part2[key];
-                  const isItemCorrect = userChoice === it.ans;
-
-                  return (
-                    <div
-                      key={itIdx}
-                      className={`p-2.5 rounded-lg border ${
-                        isItemCorrect ? 'border-emerald-200 bg-emerald-50/30' : 'border-rose-200 bg-rose-50/30'
-                      } flex flex-col sm:flex-row sm:items-center justify-between gap-2`}
-                    >
-                      <span className="font-medium text-slate-800">{it.t}</span>
-                      <div className="flex items-center gap-2 text-[11px] font-bold shrink-0">
-                        <span className="text-slate-500">
-                          Em chọn: {userChoice === true ? 'Đúng' : (userChoice === false ? 'Sai' : 'Chưa chọn')}
-                        </span>
-                        <span className={it.ans ? 'text-emerald-700' : 'text-rose-700'}>
-                          · Đáp án: {it.ans ? 'Đúng' : 'Sai'}
-                        </span>
-                      </div>
-                    </div>
-                  );
-                })}
-              </div>
-
-              <div className="p-2.5 rounded-lg bg-slate-50 border border-slate-200 text-xs text-slate-700">
-                <strong className="text-teal-800">Giải thích:</strong> {q.exp}
-              </div>
-            </div>
-          ))}
-        </div>
+            ))}
+          </div>
+        )}
 
         {/* Review Part 3 */}
-        <div className="space-y-4">
-          {examData.part3.map((q, idx) => {
-            const userVal = (userAnswers.part3[idx] || '').trim();
-            const trueVal = q.ans.trim();
-            const isCorrect = userVal.toLowerCase().replace(',', '.') === trueVal.toLowerCase().replace(',', '.');
+        {examData.part3.length > 0 && (
+          <div className="space-y-4">
+            {examData.part3.map((q, idx) => {
+              const userVal = (userAnswers.part3[idx] || '').trim();
+              const trueVal = q.ans.trim();
+              const isCorrect = userVal.toLowerCase().replace(/,/g, '.') === trueVal.toLowerCase().replace(/,/g, '.');
 
-            return (
-              <div
-                key={idx}
-                className={`p-4 rounded-xl border ${
-                  isCorrect ? 'border-emerald-200 bg-emerald-50/20' : 'border-rose-200 bg-rose-50/20'
-                } space-y-2 bg-white`}
-              >
-                <div className="flex items-start justify-between gap-2">
-                  <p className="text-xs sm:text-sm font-bold text-slate-900 leading-snug">
-                    <span className={isCorrect ? 'text-emerald-700' : 'text-rose-700'}>
-                      Câu {23 + idx} ({isCorrect ? 'ĐÚNG' : 'SAI'}):
-                    </span>{' '}
-                    {q.q}
-                  </p>
-                  <button
-                    onClick={() => onAskAI(`Câu ${23 + idx}: ${q.q}`, q.exp)}
-                    className="px-2.5 py-1 rounded bg-teal-100 hover:bg-teal-200 text-teal-800 text-[11px] font-semibold flex items-center gap-1 shrink-0 transition"
-                  >
-                    <i className="fa-solid fa-brain"></i> Hỏi Gia sư AI
-                  </button>
-                </div>
+              return (
+                <div
+                  key={idx}
+                  className={`p-4 rounded-xl border ${
+                    isCorrect ? 'border-emerald-200 bg-emerald-50/20' : 'border-rose-200 bg-rose-50/20'
+                  } space-y-2 bg-white`}
+                >
+                  <div className="flex items-start justify-between gap-2">
+                    <p className="text-xs sm:text-sm font-bold text-slate-900 leading-snug whitespace-pre-line">
+                      <span className={isCorrect ? 'text-emerald-700' : 'text-rose-700'}>
+                        Câu {p1Len + p2Len + 1 + idx} ({isCorrect ? 'ĐÚNG' : 'SAI'}):
+                      </span>{' '}
+                      {q.q}
+                    </p>
+                    <button
+                      onClick={() => onAskAI(`Câu ${p1Len + p2Len + 1 + idx}: ${q.q}`, q.exp)}
+                      className="px-2.5 py-1 rounded bg-teal-100 hover:bg-teal-200 text-teal-800 text-[11px] font-semibold flex items-center gap-1 shrink-0 transition"
+                    >
+                      <i className="fa-solid fa-brain"></i> Hỏi Gia sư AI
+                    </button>
+                  </div>
 
-                <div className="flex items-center gap-4 text-xs">
-                  <span>
-                    Em điền:{' '}
-                    <strong className={`font-mono ${isCorrect ? 'text-emerald-700' : 'text-rose-700'}`}>
-                      {userVal || '(Để trống)'}
-                    </strong>
-                  </span>
-                  <span>
-                    Đáp án đúng: <strong className="font-mono text-teal-800">{trueVal}</strong>
-                  </span>
-                </div>
+                  <div className="flex items-center gap-4 text-xs">
+                    <span>
+                      Em điền:{' '}
+                      <strong className={`font-mono ${isCorrect ? 'text-emerald-700' : 'text-rose-700'}`}>
+                        {userVal || '(Để trống)'}
+                      </strong>
+                    </span>
+                    <span>
+                      Đáp án đúng: <strong className="font-mono text-teal-800">{trueVal}</strong>
+                    </span>
+                  </div>
 
-                <div className="p-2.5 rounded-lg bg-slate-50 border border-slate-200 text-xs text-slate-700">
-                  <strong className="text-teal-800">Phương pháp giải:</strong> {q.exp}
+                  <div className="p-2.5 rounded-lg bg-slate-50 border border-slate-200 text-xs text-slate-700 whitespace-pre-line">
+                    <strong className="text-teal-800">Phương pháp giải:</strong> {q.exp}
+                  </div>
                 </div>
-              </div>
-            );
-          })}
-        </div>
+              );
+            })}
+          </div>
+        )}
 
       </div>
 

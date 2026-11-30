@@ -60,6 +60,9 @@ export interface ExamSubmission {
   p1Correct: number;
   p2Correct: number;
   p3Correct: number;
+  p1Total?: number;
+  p2Total?: number;
+  p3Total?: number;
   timeFormatted: string;
   rank: string;
   timestamp: string;

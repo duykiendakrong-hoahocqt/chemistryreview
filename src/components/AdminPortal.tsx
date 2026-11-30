@@ -83,7 +83,7 @@ export const AdminPortal: React.FC<AdminPortalProps> = ({
     let csvContent = '\uFEFFSTT,Họ và tên,Lớp,Khối,Chương kiểm tra,Điểm số (/10),Phần I (đúng),Phần II (đúng),Phần III (đúng),Xếp loại,Thời gian làm bài,Thời điểm nộp\n';
 
     submissions.forEach((s, idx) => {
-      csvContent += `"${idx + 1}","${s.studentName}","${s.className}","Khối ${s.grade}","${s.chapterTitle}","${s.score}","${s.p1Correct}/18","${s.p2Correct}/16","${s.p3Correct}/6","${s.rank}","${s.timeFormatted}","${s.timestamp}"\n`;
+      csvContent += `"${idx + 1}","${s.studentName}","${s.className}","Khối ${s.grade}","${s.chapterTitle}","${s.score}","${s.p1Correct}/${s.p1Total ?? 18}","${s.p2Correct}/${s.p2Total ?? 16}","${s.p3Correct}/${s.p3Total ?? 6}","${s.rank}","${s.timeFormatted}","${s.timestamp}"\n`;
     });
 
     const blob = new Blob([csvContent], { type: 'text/csv;charset=utf-8;' });

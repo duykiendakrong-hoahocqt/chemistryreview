@@ -105,11 +105,11 @@ export default function App() {
 
   // Save Custom Questions from Admin
   const handleSaveCustomQuestions = (chapterId: string, questions: Partial<ChapterExamData>) => {
-    const base = customBank[chapterId] || DEFAULT_EXAM_BANK[chapterId] || DEFAULT_EXAM_BANK['12_1'];
+    const base = customBank[chapterId] || DEFAULT_EXAM_BANK[chapterId] || { part1: [], part2: [], part3: [] };
     const updated: ChapterExamData = {
-      part1: questions.part1 ? [...questions.part1, ...(base.part1 || [])].slice(0, 18) : base.part1,
-      part2: questions.part2 ? [...questions.part2, ...(base.part2 || [])].slice(0, 4) : base.part2,
-      part3: questions.part3 ? [...questions.part3, ...(base.part3 || [])].slice(0, 6) : base.part3
+      part1: questions.part1 ? [...questions.part1, ...(base.part1 || [])] : base.part1,
+      part2: questions.part2 ? [...questions.part2, ...(base.part2 || [])] : base.part2,
+      part3: questions.part3 ? [...questions.part3, ...(base.part3 || [])] : base.part3
     };
 
     const newBank = { ...customBank, [chapterId]: updated };
@@ -127,8 +127,14 @@ export default function App() {
     desc: 'Chương trình chuẩn Hóa học THPT'
   };
 
-  // Get active exam questions for selected chapter
-  const currentExamData: ChapterExamData = customBank[selectedChapterId] || DEFAULT_EXAM_BANK[selectedChapterId] || DEFAULT_EXAM_BANK['12_1'];
+  // Get active exam questions for selected chapter (never fall back to another chapter)
+  const currentExamData: ChapterExamData | null = customBank[selectedChapterId] || DEFAULT_EXAM_BANK[selectedChapterId] || null;
+  const p1Count = currentExamData?.part1.length || 0;
+  const p2Count = currentExamData?.part2.length || 0;
+  const p2ItemsCount = currentExamData?.part2.reduce((sum, q) => sum + q.items.length, 0) || 0;
+  const p3Count = currentExamData?.part3.length || 0;
+  const totalQuestionCount = p1Count + p2Count + p3Count;
+  const hasExamData = currentExamData !== null && totalQuestionCount > 0;
 
   // Handle Exam Submission
   const handleExamSubmit = (answers: {
@@ -136,6 +142,8 @@ export default function App() {
     part2: Record<string, boolean>;
     part3: Record<number, string>;
   }, secondsSpent: number) => {
+    if (!currentExamData) return;
+
     let p1Correct = 0;
     currentExamData.part1.forEach((q, idx) => {
       if (answers.part1[idx] === q.ans) p1Correct++;
@@ -150,12 +158,20 @@ export default function App() {
 
     let p3Correct = 0;
     currentExamData.part3.forEach((q, idx) => {
-      const user = (answers.part3[idx] || '').trim().toLowerCase().replace(',', '.');
-      const trueAns = q.ans.trim().toLowerCase().replace(',', '.');
+      const user = (answers.part3[idx] || '').trim().toLowerCase().replace(/,/g, '.');
+      const trueAns = q.ans.trim().toLowerCase().replace(/,/g, '.');
       if (user && user === trueAns) p3Correct++;
     });
 
-    const totalScore = Math.min(10, Math.round((p1Correct * 0.25 + p2Correct * 0.25 + p3Correct * 0.25) * 100) / 100);
+    const p1Total = currentExamData.part1.length;
+    const p2Total = currentExamData.part2.reduce((sum, q) => sum + q.items.length, 0);
+    const p3Total = currentExamData.part3.length;
+    const maxRawUnits = p1Total + p2Total + p3Total;
+    const rawCorrectUnits = p1Correct + p2Correct + p3Correct;
+
+    const totalScore = maxRawUnits > 0
+      ? Math.min(10, Math.round(((rawCorrectUnits / maxRawUnits) * 10) * 100) / 100)
+      : 0;
 
     let rank = 'Cần cố gắng';
     if (totalScore >= 9.0) rank = 'Xuất sắc';
@@ -178,6 +194,9 @@ export default function App() {
       p1Correct,
       p2Correct,
       p3Correct,
+      p1Total,
+      p2Total,
+      p3Total,
       timeFormatted,
       rank,
       timestamp: new Date().toLocaleString('vi-VN')
@@ -361,64 +380,84 @@ export default function App() {
 
             {/* Tab 2: Exam Intro Card */}
             {chapterTab === 'exam' && (
-              <div className="bg-white rounded-2xl p-6 sm:p-8 shadow-sm border border-slate-200 text-center max-w-3xl mx-auto space-y-6">
-                <div className="w-16 h-16 rounded-2xl bg-teal-50 text-teal-700 flex items-center justify-center mx-auto text-3xl border border-teal-200 shadow-sm">
-                  <i className="fa-solid fa-stopwatch"></i>
-                </div>
-                <div className="space-y-2">
-                  <h3 className="text-xl font-bold text-slate-900">Đề Kiểm Tra Đánh Giá Năng Lực 45 Phút</h3>
-                  <p className="text-sm text-slate-600 max-w-xl mx-auto">
-                    Cấu trúc chuẩn theo mô hình định dạng mới nhất của Bộ Giáo dục & Đào tạo gồm 28 câu hỏi (Thang điểm 10):
-                  </p>
-                </div>
+              hasExamData && currentExamData ? (
+                <div className="bg-white rounded-2xl p-6 sm:p-8 shadow-sm border border-slate-200 text-center max-w-3xl mx-auto space-y-6">
+                  <div className="w-16 h-16 rounded-2xl bg-teal-50 text-teal-700 flex items-center justify-center mx-auto text-3xl border border-teal-200 shadow-sm">
+                    <i className="fa-solid fa-stopwatch"></i>
+                  </div>
+                  <div className="space-y-2">
+                    <h3 className="text-xl font-bold text-slate-900">Đề Kiểm Tra Đánh Giá Năng Lực 45 Phút</h3>
+                    <p className="text-sm text-slate-600 max-w-xl mx-auto">
+                      Chương {currentChapter.num}: <strong>{currentChapter.title}</strong> — Gồm {totalQuestionCount} câu hỏi theo định dạng của Bộ Giáo dục & Đào tạo (Thang điểm 10):
+                    </p>
+                  </div>
 
-                <div className="grid grid-cols-1 sm:grid-cols-3 gap-3 text-left">
-                  <div className="p-4 rounded-xl bg-slate-50 border border-slate-200">
-                    <span className="text-xs font-bold text-teal-700 uppercase">Phần I</span>
-                    <p className="text-sm font-semibold text-slate-900 mt-1">18 câu Trắc nghiệm 4 lựa chọn</p>
-                    <p className="text-xs text-slate-500 mt-0.5">0,25 đ/câu (Tổng 4,5 điểm)</p>
+                  <div className="grid grid-cols-1 sm:grid-cols-3 gap-3 text-left">
+                    <div className="p-4 rounded-xl bg-slate-50 border border-slate-200">
+                      <span className="text-xs font-bold text-teal-700 uppercase">Phần I</span>
+                      <p className="text-sm font-semibold text-slate-900 mt-1">{p1Count} câu Trắc nghiệm 4 lựa chọn</p>
+                      <p className="text-xs text-slate-500 mt-0.5">Tổng {(p1Count * 0.25).toFixed(2).replace(/\.00$/, '')} điểm (theo tỉ lệ đề)</p>
+                    </div>
+                    <div className="p-4 rounded-xl bg-slate-50 border border-slate-200">
+                      <span className="text-xs font-bold text-emerald-700 uppercase">Phần II</span>
+                      <p className="text-sm font-semibold text-slate-900 mt-1">{p2Count} câu Đúng / Sai ({p2ItemsCount} ý)</p>
+                      <p className="text-xs text-slate-500 mt-0.5">Tổng {(p2ItemsCount * 0.25).toFixed(2).replace(/\.00$/, '')} điểm (theo tỉ lệ đề)</p>
+                    </div>
+                    <div className="p-4 rounded-xl bg-slate-50 border border-slate-200">
+                      <span className="text-xs font-bold text-blue-700 uppercase">Phần III</span>
+                      <p className="text-sm font-semibold text-slate-900 mt-1">{p3Count} câu Trả lời ngắn</p>
+                      <p className="text-xs text-slate-500 mt-0.5">Tổng {(p3Count * 0.25).toFixed(2).replace(/\.00$/, '')} điểm (theo tỉ lệ đề)</p>
+                    </div>
                   </div>
-                  <div className="p-4 rounded-xl bg-slate-50 border border-slate-200">
-                    <span className="text-xs font-bold text-emerald-700 uppercase">Phần II</span>
-                    <p className="text-sm font-semibold text-slate-900 mt-1">4 câu Đúng / Sai (16 ý)</p>
-                    <p className="text-xs text-slate-500 mt-0.5">0,25 đ/ý đúng (Tổng 4,0 điểm)</p>
-                  </div>
-                  <div className="p-4 rounded-xl bg-slate-50 border border-slate-200">
-                    <span className="text-xs font-bold text-blue-700 uppercase">Phần III</span>
-                    <p className="text-sm font-semibold text-slate-900 mt-1">6 câu Trả lời ngắn</p>
-                    <p className="text-xs text-slate-500 mt-0.5">0,25 đ/câu (Tổng 1,5 điểm)</p>
-                  </div>
-                </div>
 
-                <div className="p-4 rounded-xl bg-teal-50/70 border border-teal-200/60 text-xs text-teal-900 flex items-center justify-between">
-                  <span className="flex items-center gap-2">
-                    <i className="fa-solid fa-user-graduate text-teal-600 text-sm"></i>
-                    Thí sinh: <strong>{student.name} - {student.class}</strong>
-                  </span>
+                  <div className="p-4 rounded-xl bg-teal-50/70 border border-teal-200/60 text-xs text-teal-900 flex items-center justify-between">
+                    <span className="flex items-center gap-2">
+                      <i className="fa-solid fa-user-graduate text-teal-600 text-sm"></i>
+                      Thí sinh: <strong>{student.name} - {student.class}</strong>
+                    </span>
+                    <button
+                      onClick={() => setIsStudentModalOpen(true)}
+                      className="text-teal-700 underline font-semibold hover:text-teal-900"
+                    >
+                      Thay đổi
+                    </button>
+                  </div>
+
                   <button
-                    onClick={() => setIsStudentModalOpen(true)}
-                    className="text-teal-700 underline font-semibold hover:text-teal-900"
+                    onClick={() => {
+                      setCurrentView('exam');
+                      window.scrollTo({ top: 0, behavior: 'smooth' });
+                    }}
+                    className="px-8 py-3.5 rounded-xl bg-gradient-to-r from-teal-600 to-emerald-600 hover:from-teal-700 hover:to-emerald-700 text-white font-bold text-base shadow-lg shadow-teal-700/20 transition transform active:scale-95 inline-flex items-center gap-2"
                   >
-                    Thay đổi
+                    <i className="fa-solid fa-play"></i> Bắt đầu làm bài thi
                   </button>
                 </div>
-
-                <button
-                  onClick={() => {
-                    setCurrentView('exam');
-                    window.scrollTo({ top: 0, behavior: 'smooth' });
-                  }}
-                  className="px-8 py-3.5 rounded-xl bg-gradient-to-r from-teal-600 to-emerald-600 hover:from-teal-700 hover:to-emerald-700 text-white font-bold text-base shadow-lg shadow-teal-700/20 transition transform active:scale-95 inline-flex items-center gap-2"
-                >
-                  <i className="fa-solid fa-play"></i> Bắt đầu làm bài thi
-                </button>
-              </div>
+              ) : (
+                <div className="bg-white rounded-2xl p-8 shadow-sm border border-slate-200 text-center max-w-2xl mx-auto space-y-4">
+                  <div className="w-14 h-14 rounded-2xl bg-amber-50 text-amber-600 flex items-center justify-center mx-auto text-2xl border border-amber-200">
+                    <i className="fa-solid fa-folder-open"></i>
+                  </div>
+                  <h3 className="text-lg font-bold text-slate-900">
+                    Chưa có ngân hàng đề cho Chương {currentChapter.num}: {currentChapter.title}
+                  </h3>
+                  <p className="text-sm text-slate-600 leading-relaxed">
+                    Hiện tại hệ thống đã tích hợp đầy đủ bộ đề ôn tập theo từng chương của <strong>Hóa học Lớp 12</strong>. Giáo viên có thể nạp thêm câu hỏi cho Khối {currentGrade} trong mục <strong>Quản trị GV</strong>.
+                  </p>
+                  <button
+                    onClick={() => setChapterTab('theory')}
+                    className="px-5 py-2.5 rounded-xl bg-teal-700 hover:bg-teal-800 text-white text-xs font-semibold transition inline-flex items-center gap-2"
+                  >
+                    <i className="fa-solid fa-book-open"></i> Quay lại Hệ thống Lý thuyết
+                  </button>
+                </div>
+              )
             )}
           </section>
         )}
 
         {/* VIEW 3: PHÒNG THI ĐANG LÀM BÀI */}
-        {currentView === 'exam' && (
+        {currentView === 'exam' && currentExamData && (
           <ExamView
             chapter={currentChapter}
             examData={currentExamData}
@@ -432,7 +471,7 @@ export default function App() {
         )}
 
         {/* VIEW 4: KẾT QUẢ VÀ XEM LẠI CHI TIẾT */}
-        {currentView === 'result' && lastSubmission && (
+        {currentView === 'result' && lastSubmission && currentExamData && (
           <ResultView
             chapter={currentChapter}
             examData={currentExamData}

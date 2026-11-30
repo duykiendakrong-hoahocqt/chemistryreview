@@ -1,4 +1,5 @@
 import { Chapter, TheoryCard, ChapterExamData, PeriodicElement, ElectrochemicalRow } from '../types';
+import { GRADE_12_EXAM_BANK } from './grade12ExamBank';
 
 export const CURRICULUM: Record<number, Chapter[]> = {
   10: [
@@ -68,78 +69,7 @@ export const CHAPTER_THEORY_DATA: Record<string, TheoryCard[]> = {
 };
 
 export const DEFAULT_EXAM_BANK: Record<string, ChapterExamData> = {
-  '12_1': {
-    part1: [
-      { q: 'Ester ethyl acetate có công thức phân tử là', opts: ['C₂H₄O₂', 'C₃H₆O₂', 'C₄H₈O₂', 'C₄H₆O₂'], ans: 2, level: 'Biết', exp: 'Ethyl acetate là CH₃COOC₂H₅ có công thức phân tử là C₄H₈O₂ (M = 88).' },
-      { q: 'Chất béo là triester của carboxylic acid béo với alcohol nào sau đây?', opts: ['Ethanol', 'Ethylene glycol', 'Methanol', 'Glycerol'], ans: 3, level: 'Biết', exp: 'Theo định nghĩa SGK, chất béo là triester của glycerol với các acid béo.' },
-      { q: 'Thủy phân tristearin trong dung dịch NaOH đun nóng thu được muối có công thức là', opts: ['C₁₇H₃₅COONa', 'C₁₇H₃₃COONa', 'C₁₅H₃₁COONa', 'CH₃COONa'], ans: 0, level: 'Biết', exp: 'Tristearin là (C₁₇H₃₅COO)₃C₃H₅, phản ứng xà phòng hóa sinh ra sodium stearate C₁₇H₃₅COONa.' },
-      { q: 'Ester nào sau đây có mùi thơm chuối chín đặc trưng?', opts: ['Ethyl formate', 'Isoamyl acetate', 'Benzyl acetate', 'Geranyl acetate'], ans: 1, level: 'Biết', exp: 'Isoamyl acetate có mùi chuối chín; Benzyl acetate có mùi hoa nhài; Ethyl butyrate có mùi dứa.' },
-      { q: 'Chất nào sau đây là acid béo không no có trong dầu thực vật?', opts: ['Palmitic acid', 'Stearic acid', 'Oleic acid', 'Acetic acid'], ans: 2, level: 'Biết', exp: 'Oleic acid có công thức C₁₇H₃₃COOH chứa 1 liên kết đôi C=C dạng cis trong phân tử.' },
-      { q: 'Công thức chung của ester no, đơn chức, mạch hở là', opts: ['CnH₂nO (n ≥ 1)', 'CnH₂nO₂ (n ≥ 2)', 'CnH₂n₋₂O₂ (n ≥ 3)', 'CnH₂n₊₂O₂ (n ≥ 2)'], ans: 1, level: 'Biết', exp: 'Ester no, đơn chức, mạch hở có công thức chung là CnH₂nO₂ với n ≥ 2.' },
-      { q: 'Phản ứng xà phòng hóa ester trong môi trường kiềm thuộc loại phản ứng', opts: ['Thuận nghịch', 'Một chiều', 'Trùng ngưng', 'Tự oxi hóa'], ans: 1, level: 'Biết', exp: 'Thủy phân ester trong dung dịch kiềm đun nóng là phản ứng một chiều (xà phòng hóa).' },
-      { q: 'Xà phòng hóa hoàn toàn methyl formate bằng dung dịch KOH thu được sản phẩm gồm', opts: ['HCOOK và CH₃OH', 'CH₃COOK và H₂O', 'HCOOH và CH₃OK', 'CH₃COOK và CH₃OH'], ans: 0, level: 'Hiểu', exp: 'Phương trình: HCOOCH₃ + KOH → HCOOK + CH₃OH.' },
-      { q: 'Số đồng phân ester ứng với công thức phân tử C₃H₆O₂ là', opts: ['1', '2', '3', '4'], ans: 1, level: 'Hiểu', exp: 'Có 2 đồng phân ester: HCOOC₂H₅ (ethyl formate) và CH₃COOCH₃ (methyl acetate).' },
-      { q: 'Cho 8,8 gam ethyl acetate tác dụng hoàn toàn với dung dịch NaOH dư. Khối lượng muối CH₃COONa thu được là', opts: ['4,1 gam', '8,2 gam', '6,8 gam', '10,2 gam'], ans: 1, level: 'Vận dụng', exp: 'n(CH₃COOC₂H₅) = 8,8 / 88 = 0,1 mol → n(CH₃COONa) = 0,1 mol → m = 0,1 × 82 = 8,2 gam.' },
-      { q: 'Chất béo lỏng dễ bị ôi thiu khi để lâu ngoài không khí là do nguyên nhân nào?', opts: ['Phản ứng thủy phân bởi hơi nước', 'Gốc acid béo không no bị oxi hóa chậm bởi oxygen', 'Vi khuẩn phân hủy glycerol', 'Ester hóa ngược'], ans: 1, level: 'Hiểu', exp: 'Gốc acid béo không no có liên kết đôi C=C dễ bị oxygen không khí oxi hóa chậm tạo peroxide, sau đó phân hủy thành aldehyde có mùi khó chịu (hiện tượng ôi thiu).' },
-      { q: 'Để chuyển hóa chất béo lỏng thành chất béo rắn (sản xuất bơ nhân tạo), người ta dùng phản ứng', opts: ['Xà phòng hóa', 'Hydrogen hóa', 'Thủy phân', 'Oxi hóa'], ans: 1, level: 'Hiểu', exp: 'Phản ứng cộng H₂ (xúc tác Ni, t°) chuyển gốc acid béo không no thành no (dầu lỏng thành mỡ rắn).' },
-      { q: 'Đun nóng ester phenyl acetate với dung dịch NaOH dư, tỉ lệ mol ester : NaOH phản ứng là', opts: ['1 : 1', '1 : 2', '1 : 3', '2 : 1'], ans: 1, level: 'Hiểu', exp: 'CH₃COOC₆H₅ + 2NaOH → CH₃COONa + C₆H₅ONa + H₂O do sinh ra phenol phản ứng tiếp với NaOH.' },
-      { q: 'Ester X được tạo bởi methyl alcohol và acetic acid. Công thức của X là', opts: ['HCOOCH₃', 'CH₃COOCH₃', 'CH₃COOC₂H₅', 'C₂H₅COOCH₃'], ans: 1, level: 'Biết', exp: 'Methyl acetate có công thức là CH₃COOCH₃.' },
-      { q: 'Phát biểu nào sau đây về lipid là KHÔNG đúng?', opts: ['Lipid không tan trong nước', 'Chất béo nhẹ hơn nước', 'Mỡ động vật chứa chủ yếu các acid béo không no', 'Dầu thực vật chứa nhiều acid béo không no'], ans: 2, level: 'Hiểu', exp: 'Mỡ động vật chứa chủ yếu các gốc acid béo no (như stearic, palmitic) nên ở thể rắn ở nhiệt độ phòng.' },
-      { q: 'Hợp chất nào sau đây phản ứng với dung dịch NaOH sinh ra glycerol?', opts: ['Ethyl acetate', 'Triolein', 'Benzyl alcohol', 'Saccharose'], ans: 1, level: 'Biết', exp: 'Triolein là chất béo, khi thủy phân trong NaOH sinh ra glycerol và muối sodium oleate.' },
-      { q: 'Ester có công thức phân tử C₄H₈O₂ khi thủy phân trong môi trường acid thu được alcohol bậc 1. Số đồng phân cấu tạo thỏa mãn là', opts: ['2', '3', '4', '1'], ans: 1, level: 'Vận dụng', exp: 'Gồm: HCOOCH₂CH₂CH₃, HCOOCH₂CH(CH₃)₂, CH₃COOCH₂CH₃ (3 đồng phân cho alcohol bậc 1).' },
-      { q: 'Xà phòng hóa 0,1 mol triolein cần vừa đủ V mL dung dịch KOH 1M. Giá trị của V là', opts: ['100 mL', '200 mL', '300 mL', '400 mL'], ans: 2, level: 'Vận dụng', exp: '1 mol triglyceride phản ứng với 3 mol KOH → n(KOH) = 0,3 mol → V = 0,3 / 1 = 0,3 L = 300 mL.' }
-    ],
-    part2: [
-      {
-        q: 'Câu 19: Cho thông tin về hai ester X (ethyl formate) và Y (methyl acetate):',
-        items: [
-          { t: 'a) X và Y là đồng phân cấu tạo của nhau và đều có công thức phân tử C₃H₆O₂.', ans: true },
-          { t: 'b) Cả X và Y đều có khả năng tham gia phản ứng tráng bạc với thuốc thử Tollens.', ans: false },
-          { t: 'c) Thủy phân X trong môi trường base thu được muối formate.', ans: true },
-          { t: 'd) Ở điều kiện thường, cả X và Y đều tan vô hạn trong nước do tạo liên kết hydrogen mạnh.', ans: false }
-        ],
-        exp: 'Ý b sai vì chỉ có ethyl formate (gốc HCOO-) tráng bạc. Ý d sai vì ester không tạo liên kết hydrogen mạnh với nước nên ít tan.'
-      },
-      {
-        q: 'Câu 20: Tiến hành thí nghiệm điều chế xà phòng từ dầu dừa và dung dịch NaOH:',
-        items: [
-          { t: 'a) Sau khi đun sôi nhẹ hỗn hợp khoảng 30 phút, cần thêm dung dịch NaCl bão hòa để xà phòng kết tinh nổi lên.', ans: true },
-          { t: 'b) Dung dịch NaCl bão hòa làm tăng khối lượng riêng của dung dịch và giảm độ tan của muối carboxylate.', ans: true },
-          { t: 'c) Trong quá trình đun, không cần thêm nước cất vì hỗn hợp đã có đủ nước.', ans: false },
-          { t: 'd) Phần chất lỏng còn lại sau khi tách xà phòng có chứa glycerol.', ans: true }
-        ],
-        exp: 'Ý c sai vì quá trình đun nước bay hơi cần bổ sung nước để giữ thể tích hỗn hợp không bị cạn.'
-      },
-      {
-        q: 'Câu 21: Cho các nhận định về chất béo và acid béo omega:',
-        items: [
-          { t: 'a) Omega-3 và omega-6 là các acid béo không no thiết yếu cơ thể người không tự tổng hợp được.', ans: true },
-          { t: 'b) Triolein phản ứng được với dung dịch nước bromine ở nhiệt độ thường.', ans: true },
-          { t: 'c) Mỡ động vật để lâu ngày trong không khí bị ôi thiu do tạo ra hợp chất muối kiềm.', ans: false },
-          { t: 'd) Phản ứng hydrogen hóa dầu thực vật lỏng được ứng dụng để sản xuất bơ thực vật nhân tạo.', ans: true }
-        ],
-        exp: 'Ý c sai vì ôi thiu do liên kết C=C bị oxi hóa chậm thành peroxide rồi phân hủy thành aldehyde/ketone có mùi ôi.'
-      },
-      {
-        q: 'Câu 22: Xét phản ứng thủy phân ester no, đơn chức, mạch hở E trong môi trường kiềm:',
-        items: [
-          { t: 'a) Phản ứng luôn thu được sản phẩm gồm 1 muối và 1 alcohol.', ans: true },
-          { t: 'b) Số mol NaOH phản ứng luôn bằng số mol của ester E.', ans: true },
-          { t: 'c) Nếu đốt cháy hoàn toàn ester E thì thu được số mol CO₂ lớn hơn số mol H₂O.', ans: false },
-          { t: 'd) Ester E có thể được điều chế trực tiếp từ carboxylic acid và alcohol tương ứng.', ans: true }
-        ],
-        exp: 'Ý c sai vì ester no, đơn chức mạch hở (CnH2nO2) khi đốt cháy luôn cho n(CO2) = n(H2O).'
-      }
-    ],
-    part3: [
-      { q: 'Câu 23: Phân tử ethyl acetate (CH₃COOC₂H₅) chứa bao nhiêu nguyên tử hydrogen?', ans: '8', exp: 'C₄H₈O₂ có 8 nguyên tử H.' },
-      { q: 'Câu 24: Đốt cháy hoàn toàn 0,1 mol ester no, đơn chức, mạch hở X thu được bao nhiêu mol CO₂, biết X có công thức phân tử C₃H₆O₂?', ans: '0.3', exp: '1 mol C₃H₆O₂ cho 3 mol CO₂ → 0,1 mol cho 0,3 mol CO₂.' },
-      { q: 'Câu 25: Cho 0,05 mol tristearin tác dụng hết với dung dịch NaOH đun nóng. Số gam glycerol thu được là bao nhiêu? (Làm tròn đến 1 chữ số thập phân)', ans: '4.6', exp: 'n(glycerol) = 0,05 mol → m = 0,05 × 92 = 4,6 gam.' },
-      { q: 'Câu 26: Có bao nhiêu đồng phân ester ứng với công thức phân tử C₂H₄O₂?', ans: '1', exp: 'Chỉ có 1 ester duy nhất là methyl formate HCOOCH₃.' },
-      { q: 'Câu 27: Xà phòng hóa hoàn toàn 17,6 gam ethyl acetate bằng dung dịch NaOH vừa đủ. Khối lượng muối CH₃COONa thu được là bao nhiêu gam?', ans: '16.4', exp: 'n = 17,6 / 88 = 0,2 mol → m(muối) = 0,2 × 82 = 16,4 gam.' },
-      { q: 'Câu 28: Một phân tử triolein ((C₁₇H₃₃COO)₃C₃H₅) có thể cộng tối đa bao nhiêu phân tử H₂ khi có xúc tác Ni đun nóng?', ans: '3', exp: 'Mỗi gốc C₁₇H₃₃COO- có 1 liên kết đôi C=C, 3 gốc có 3 liên kết đôi nên cộng tối đa 3 H₂.' }
-    ]
-  }
+  ...GRADE_12_EXAM_BANK
 };
 
 export const PERIODIC_ELEMENTS: PeriodicElement[] = [
