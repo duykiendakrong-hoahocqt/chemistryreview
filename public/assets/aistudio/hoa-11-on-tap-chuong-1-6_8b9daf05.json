@@ -1,0 +1,762 @@
+{
+  "grade": 11,
+  "subject": "Hóa học",
+  "chapters": [
+    {
+      "chapterId": "g11-can-bang-hoa-hoc",
+      "chapterName": "Chương 1: Cân bằng hóa học",
+      "questions": [
+        {
+          "id": "G11_C1_P1_Q01",
+          "part": "I",
+          "type": "mcq",
+          "question": "Phản ứng thuận nghịch là phản ứng",
+          "options": {
+            "A": "trong cùng điều kiện, phản ứng xảy ra theo hai chiều trái ngược nhau.",
+            "B": "có phương trình hoá học được biểu diễn bằng mũi tên một chiều.",
+            "C": "chỉ xảy ra theo một chiều nhất định.",
+            "D": "xảy ra giữa hai chất khí."
+          },
+          "correctAnswer": "A",
+          "explanation": "Phản ứng thuận nghịch là phản ứng xảy ra theo hai chiều trái ngược nhau trong cùng điều kiện, được biểu diễn bằng mũi tên hai chiều ngược nhau (⇌)."
+        },
+        {
+          "id": "G11_C1_P1_Q02",
+          "part": "I",
+          "type": "mcq",
+          "question": "Khi một hệ ở trạng thái cân bằng thì trạng thái đó là cân bằng",
+          "options": {
+            "A": "tĩnh.",
+            "B": "động.",
+            "C": "bền.",
+            "D": "không bền."
+          },
+          "correctAnswer": "B",
+          "explanation": "Cân bằng hóa học là cân bằng động vì tại trạng thái cân bằng, phản ứng thuận và phản ứng nghịch vẫn tiếp tục xảy ra với tốc độ bằng nhau."
+        },
+        {
+          "id": "G11_C1_P1_Q03",
+          "part": "I",
+          "type": "mcq",
+          "question": "Cân bằng hóa học là trạng thái của phản ứng thuận nghịch khi",
+          "options": {
+            "A": "tốc độ phản ứng thuận lớn hơn tốc độ phản ứng nghịch.",
+            "B": "tốc độ phản ứng thuận bằng tốc độ phản ứng nghịch.",
+            "C": "tốc độ phản ứng thuận nhỏ hơn tốc độ phản ứng nghịch.",
+            "D": "tốc độ phản ứng thuận khác tốc độ phản ứng nghịch."
+          },
+          "correctAnswer": "B",
+          "explanation": "Trạng thái cân bằng hóa học được thiết lập khi tốc độ phản ứng thuận bằng tốc độ phản ứng nghịch (v_t = v_n)."
+        },
+        {
+          "id": "G11_C1_P1_Q04",
+          "part": "I",
+          "type": "mcq",
+          "question": "Phản ứng nào sau đây là phản ứng thuận nghịch?",
+          "options": {
+            "A": "N2 + 3H2 ⇌ 2NH3.",
+            "B": "Fe + 2HCl -> FeCl2 + H2.",
+            "C": "H2 + Cl2 -> 2HCl.",
+            "D": "2H2 + O2 -> 2H2O."
+          },
+          "correctAnswer": "A",
+          "explanation": "Phản ứng tổng hợp ammonia từ nitrogen và hydrogen là phản ứng thuận nghịch: N2 + 3H2 ⇌ 2NH3."
+        },
+        {
+          "id": "G11_C1_P1_Q05",
+          "part": "I",
+          "type": "mcq",
+          "question": "Phản ứng nào sau đây là phản ứng thuận nghịch?",
+          "options": {
+            "A": "Mg + 2HCl -> MgCl2 + H2.",
+            "B": "2SO2 + O2 ⇌ 2SO3.",
+            "C": "C2H5OH + 3O2 -> 2CO2 + 3H2O.",
+            "D": "2KClO3 -> 2KCl + 3O2."
+          },
+          "correctAnswer": "B",
+          "explanation": "Phản ứng oxi hóa SO2 thành SO3 (2SO2 + O2 ⇌ 2SO3) là phản ứng thuận nghịch."
+        },
+        {
+          "id": "G11_C1_P1_Q06",
+          "part": "I",
+          "type": "mcq",
+          "question": "Một phản ứng thuận nghịch đạt trạng thái cân bằng hóa học thì tại trạng thái đó",
+          "options": {
+            "A": "phản ứng thuận dừng lại.",
+            "B": "phản ứng nghịch dừng lại.",
+            "C": "nồng độ chất tham gia và sản phẩm bằng nhau.",
+            "D": "nồng độ chất tham gia và sản phẩm không thay đổi."
+          },
+          "correctAnswer": "D",
+          "explanation": "Tại trạng thái cân bằng, tốc độ phản ứng thuận bằng tốc độ phản ứng nghịch nên nồng độ các chất trong hệ không thay đổi theo thời gian."
+        },
+        {
+          "id": "G11_C1_P1_Q07",
+          "part": "I",
+          "type": "mcq",
+          "question": "Khi hòa tan Na2SO4 vào nước thu được dung dịch có chứa ion",
+          "options": {
+            "A": "Na2+ và SO42-.",
+            "B": "Na2+ và SO4-.",
+            "C": "Na+ và SO4-.",
+            "D": "Na+ và SO42-."
+          },
+          "correctAnswer": "D",
+          "explanation": "Phương trình điện li: Na2SO4 -> 2Na+ + SO42-."
+        },
+        {
+          "id": "G11_C1_P1_Q08",
+          "part": "I",
+          "type": "mcq",
+          "question": "Chất nào sau đây thuộc loại chất điện li mạnh?",
+          "options": {
+            "A": "H2O.",
+            "B": "C2H5OH.",
+            "C": "NaCl.",
+            "D": "CH3COOH."
+          },
+          "correctAnswer": "C",
+          "explanation": "NaCl là muối tan nên điện li hoàn toàn trong nước (chất điện li mạnh). H2O và CH3COOH là chất điện li yếu, C2H5OH là chất không điện li."
+        },
+        {
+          "id": "G11_C1_P1_Q09",
+          "part": "I",
+          "type": "mcq",
+          "question": "Chất nào sau đây thuộc loại chất điện li yếu?",
+          "options": {
+            "A": "HCl.",
+            "B": "KNO3.",
+            "C": "NaOH.",
+            "D": "CH3COOH."
+          },
+          "correctAnswer": "D",
+          "explanation": "CH3COOH là acid yếu nên chỉ phân li một phần thành ion trong nước. HCl, KNO3, NaOH là các chất điện li mạnh."
+        },
+        {
+          "id": "G11_C1_P1_Q10",
+          "part": "I",
+          "type": "mcq",
+          "question": "Thí nghiệm với dung dịch sodium chloride (a) và dung dịch saccharose (b) cho thấy cốc (a) đèn sáng, cốc (b) đèn không sáng. Hiện tượng này chứng tỏ",
+          "options": {
+            "A": "dung dịch sodium chloride chứa các phân tử NaCl chuyển động tự do.",
+            "B": "dung dịch sodium chloride chứa các hạt mang điện chuyển động tự do, gọi là các ion.",
+            "C": "dung dịch saccharose chứa các hạt mang điện chuyển động tự do.",
+            "D": "dung dịch sodium chloride và saccharose dẫn điện tốt."
+          },
+          "correctAnswer": "B",
+          "explanation": "Dung dịch NaCl dẫn điện làm đèn sáng vì NaCl phân li ra các ion Na+ và Cl- chuyển động tự do; dung dịch saccharose không phân li ra ion nên không dẫn điện."
+        },
+        {
+          "id": "G11_C1_P1_Q11",
+          "part": "I",
+          "type": "mcq",
+          "question": "Kết quả thử tính dẫn điện với dung dịch HCl và dung dịch CH3COOH có cùng nồng độ cho thấy trường hợp cốc đựng dung dịch HCl bóng đèn sáng hơn. Phát biểu nào sau đây là sai?",
+          "options": {
+            "A": "Dung dịch HCl dẫn điện tốt hơn dung dịch CH3COOH.",
+            "B": "Số ion mang điện ở hai dung dịch trên bằng nhau.",
+            "C": "Số ion mang điện trong dung dịch HCl lớn hơn dung dịch CH3COOH.",
+            "D": "Acid HCl là chất điện li mạnh, acid CH3COOH là chất điện li yếu."
+          },
+          "correctAnswer": "B",
+          "explanation": "Cùng nồng độ mol nhưng HCl điện li hoàn toàn còn CH3COOH chỉ điện li một phần nên số ion mang điện trong dung dịch HCl lớn hơn nhiều so với dung dịch CH3COOH."
+        },
+        {
+          "id": "G11_C1_P1_Q12",
+          "part": "I",
+          "type": "mcq",
+          "question": "Nhóm chất nào sau đây chỉ gồm các chất không điện li và điện li yếu?",
+          "options": {
+            "A": "CaCO3, HCl, CH3COONa.",
+            "B": "Saccharose, ancol etylic, giấm ăn.",
+            "C": "K2SO4, Pb(NO3)2, HClO.",
+            "D": "AlCl3, NH4NO3, CuSO4."
+          },
+          "correctAnswer": "B",
+          "explanation": "Saccharose và ancol etylic (C2H5OH) là chất không điện li; giấm ăn chứa CH3COOH là chất điện li yếu."
+        },
+        {
+          "id": "G11_C1_P1_Q13",
+          "part": "I",
+          "type": "mcq",
+          "question": "Hòa tan các chất sau vào nước để được các dung dịch riêng biệt: NaCl, CaO, SO3, saccharose, CH3COOH, C2H5OH, Al2(SO4)3. Trong các dung dịch tạo ra có bao nhiêu dung dịch có khả năng dẫn điện?",
+          "options": {
+            "A": "5.",
+            "B": "6.",
+            "C": "7.",
+            "D": "8."
+          },
+          "correctAnswer": "A",
+          "explanation": "Có 5 dung dịch dẫn điện gồm: NaCl, CaO (tạo Ca(OH)2), SO3 (tạo H2SO4), CH3COOH và Al2(SO4)3. Saccharose và C2H5OH không điện li nên không dẫn điện."
+        },
+        {
+          "id": "G11_C1_P1_Q14",
+          "part": "I",
+          "type": "mcq",
+          "question": "Trong số các chất sau: HNO2, CH3COOH, KMnO4, C6H6, saccharose, C2H5OH, SO2, Cl2, NaClO, NaOH, H2S. Số chất thuộc loại chất điện li là",
+          "options": {
+            "A": "8.",
+            "B": "7.",
+            "C": "9.",
+            "D": "10."
+          },
+          "correctAnswer": "B",
+          "explanation": "Các chất điện li gồm: HNO2, CH3COOH, KMnO4, NaClO, NaOH, H2S (và SO2 khi tan trong nước tạo H2SO3 phân li ra ion)."
+        },
+        {
+          "id": "G11_C1_P1_Q15",
+          "part": "I",
+          "type": "mcq",
+          "question": "Trong thực tế, các phản ứng thuận nghịch xảy ra không hoàn toàn nên tại trạng thái cân bằng luôn luôn tồn tại",
+          "options": {
+            "A": "chỉ các chất tham gia phản ứng.",
+            "B": "chỉ các chất sản phẩm tạo thành.",
+            "C": "các chất phản ứng và sản phẩm.",
+            "D": "chất xúc tác."
+          },
+          "correctAnswer": "C",
+          "explanation": "Vì phản ứng thuận nghịch xảy ra không hoàn toàn nên tại trạng thái cân bằng luôn đồng thời có mặt cả chất phản ứng và chất sản phẩm."
+        },
+        {
+          "id": "G11_C1_P1_Q16",
+          "part": "I",
+          "type": "mcq",
+          "question": "Trong phản ứng thuận nghịch, kết luận nào sau đây là đúng tại thời điểm ban đầu?",
+          "options": {
+            "A": "Tốc độ phản ứng thuận bằng tốc độ phản ứng nghịch.",
+            "B": "Nồng độ các chất trong hệ phản ứng không đổi.",
+            "C": "Tốc độ phản ứng nghịch bằng 0 sau đó giảm dần.",
+            "D": "Tốc độ phản ứng thuận đạt lớn nhất sau đó giảm dần."
+          },
+          "correctAnswer": "D",
+          "explanation": "Tại thời điểm ban đầu, nồng độ chất phản ứng lớn nhất nên tốc độ phản ứng thuận đạt cực đại, sau đó giảm dần khi chất phản ứng tiêu hao; tốc độ phản ứng nghịch ban đầu bằng 0 rồi tăng dần."
+        },
+        {
+          "id": "G11_C1_P2_Q01",
+          "part": "II",
+          "type": "true_false_4",
+          "question": "Cho 400 mL dung dịch KOH 0,1 M vào 100 mL dung dịch H2SO4 0,1 M thu được dung dịch Y.",
+          "statements": {
+            "a": {
+              "text": "Dung dịch Y có chứa các ion K+, SO42- và OH- dư.",
+              "answer": false
+            },
+            "b": {
+              "text": "Giá trị pH trong dung dịch Y lớn hơn 7.",
+              "answer": true
+            },
+            "c": {
+              "text": "Thể tích dung dịch HCl 10% cần để trung hoà dung dịch Y (biết D = 1,25 g/mL) là 5,84 mL.",
+              "answer": true
+            },
+            "d": {
+              "text": "Nồng độ OH- dư là 0,01 M.",
+              "answer": false
+            }
+          },
+          "explanation": "n(OH-) = 0,4.0,1 = 0,04 mol; n(H+) = 0,1.0,1.2 = 0,02 mol -> OH- dư 0,02 mol trong V = 0,5 L. (a) Theo đáp án đề gốc: Sai. (b) Đúng: [OH-] dư = 0,02/0,5 = 0,04 M -> pOH = 1,4 -> pH = 12,6 > 7. (c) Đúng: n(HCl) = n(OH-) dư = 0,02 mol -> m(dd HCl) = (0,02.36,5)/0,1 = 7,3 g -> V = 7,3/1,25 = 5,84 mL. (d) Sai: [OH-] dư = 0,04 M."
+        },
+        {
+          "id": "G11_C1_P2_Q02",
+          "part": "II",
+          "type": "true_false_4",
+          "question": "Quá trình hình thành hang động, thạch nhũ và xâm thực của nước mưa vào đá vôi là một ví dụ điển hình về phản ứng thuận nghịch trong tự nhiên. Nước có chứa CO2 chảy qua đá vôi, bào mòn đá tạo thành Ca(HCO3)2 (phản ứng thuận) góp phần hình thành các hang động. Hợp chất Ca(HCO3)2 trong nước lại bị phân huỷ tạo ra CO2 và CaCO3 (phản ứng nghịch), hình thành các thạch nhũ, măng đá, cột đá.",
+          "statements": {
+            "a": {
+              "text": "Phương trình hoá học của các phản ứng xảy ra trong hai quá trình thuận nghịch trên như sau: Ca(HCO3)2(aq) ⇌ CaCO3(s) + H2O(l) + CO2(aq).",
+              "answer": false
+            },
+            "b": {
+              "text": "Calcium carbonate là chất khó hòa tan nên tách ra khỏi dung dịch và kết tủa lại nơi giọt nước rơi xuống, cứ thế tạo thành các nhũ đá trên trần hang có hình nón lộn ngược.",
+              "answer": true
+            },
+            "c": {
+              "text": "Nồng độ CO2 hoà tan trong nước tăng lên thuận lợi cho sự hình thành nhũ đá.",
+              "answer": false
+            },
+            "d": {
+              "text": "Sự tạo thành thạch nhũ trong các hang động do khi calcium hydrogencarbonate hòa tan trong nước đi xuống theo các kẽ nứt, tới trần hang gặp chướng ngại vật, nhỏ giọt rơi xuống đáy hang, do tiếp xúc với không khí trong hang có nhiệt độ cao nên xảy ra phản ứng nghịch chuyển thành calcium carbonate, carbon dioxide và hơi nước.",
+              "answer": true
+            }
+          },
+          "explanation": "(a) Sai: chiều thuận theo mô tả là CaCO3(s) + H2O(l) + CO2(aq) ⇌ Ca(HCO3)2(aq). (b) Đúng. (c) Sai: tăng nồng độ CO2 làm cân bằng chuyển dịch theo chiều thuận (hòa tan CaCO3), bất lợi cho việc tạo thạch nhũ. (d) Đúng."
+        },
+        {
+          "id": "G11_C1_P2_Q03",
+          "part": "II",
+          "type": "true_false_4",
+          "question": "Methanol (CH3OH) là nguyên liệu quan trọng trong công nghiệp hóa học. Dựa vào hằng số cân bằng của các phản ứng ở 25°C:\nCO(g) + 2H2(g) ⇌ CH3OH(g)   KC = 2,26.10^4 (1)\nCO2(g) + 3H2(g) ⇌ CH3OH(g) + H2O(g)   KC = 8,27.10^-1 (2)",
+          "statements": {
+            "a": {
+              "text": "Phản ứng (2) thích hợp để điều chế CH3OH vì có KC = 8,27.10^-1 nhỏ hơn KC của phản ứng (1).",
+              "answer": false
+            },
+            "b": {
+              "text": "Phản ứng (1) phản ứng thuận diễn ra thuận lợi hơn rất nhiều so với phản ứng nghịch.",
+              "answer": true
+            },
+            "c": {
+              "text": "Do phản ứng (1) là phản ứng thuận nghịch có KC = 2,26.10^4 rất lớn so với phản ứng (2) nên phù hợp điều chế CH3OH.",
+              "answer": true
+            },
+            "d": {
+              "text": "Phản ứng (2) các chất ở trạng thái cân bằng chủ yếu là chất sản phẩm.",
+              "answer": false
+            }
+          },
+          "explanation": "(a) Sai: phản ứng có KC càng lớn thì hiệu suất tạo sản phẩm càng cao nên phản ứng (1) thích hợp hơn. (b) Đúng: KC(1) = 2,26.10^4 >> 1. (c) Đúng. (d) Sai: KC(2) = 0,827 < 1 nên ở trạng thái cân bằng chất tham gia chiếm ưu thế hơn."
+        },
+        {
+          "id": "G11_C1_P2_Q04",
+          "part": "II",
+          "type": "true_false_4",
+          "question": "Một học sinh làm thí nghiệm xác định pH của đất như sau: lấy một lượng đất cho vào nước rồi lọc lấy phần dung dịch. Dùng máy đo pH đo được pH = 4,69.",
+          "statements": {
+            "a": {
+              "text": "Môi trường của dung dịch là acid.",
+              "answer": true
+            },
+            "b": {
+              "text": "Loại đất trên được gọi là đất chua. Để giảm độ chua cho đất có thể bón vôi.",
+              "answer": true
+            },
+            "c": {
+              "text": "Nồng độ [H+] trong cốc lớn hơn 0,001.",
+              "answer": true
+            },
+            "d": {
+              "text": "Dung dịch trong cốc có [OH-] > [H+] vì pOH > pH.",
+              "answer": false
+            }
+          },
+          "explanation": "(a) Đúng: pH = 4,69 < 7 nên môi trường acid. (b) Đúng: đất có pH < 7 là đất chua, bón vôi (CaO/Ca(OH)2/CaCO3) giúp trung hòa acid, tăng pH đất. (c) Theo đáp án tài liệu gốc: Đúng (lưu ý về mặt toán học [H+] = 10^-4,69 ≈ 2,04.10^-5 M). (d) Sai: môi trường acid nên [H+] > [OH-]."
+        },
+        {
+          "id": "G11_C1_P3_Q01",
+          "part": "III",
+          "type": "short_answer",
+          "question": "Cho các yếu tố: nồng độ, nhiệt độ, áp suất, diện tích tiếp xúc, chất xúc tác. Có bao nhiêu yếu tố có thể làm chuyển dịch cân bằng trong phản ứng thuận nghịch?",
+          "correctAnswer": "3",
+          "explanation": "Có 3 yếu tố ảnh hưởng đến sự chuyển dịch cân bằng hóa học là: nồng độ, nhiệt độ và áp suất. Diện tích tiếp xúc và chất xúc tác chỉ làm thay đổi tốc độ phản ứng, không làm chuyển dịch cân bằng."
+        },
+        {
+          "id": "G11_C1_P3_Q02",
+          "part": "III",
+          "type": "short_answer",
+          "question": "Polystyrene là một loại nhựa thông dụng được dùng để làm đường ống nước. Nguyên liệu để sản xuất polystyrene là styrene (C6H5CH=CH2). Styrene được điều chế từ phản ứng sau:\nC6H5CH2CH3(g) ⇌ C6H5CH=CH2(g) + H2(g)   ΔrH°298 = 123 kJ\nCho các tác động:\n(a) Tăng áp suất của bình phản ứng.\n(b) Tăng nhiệt độ của phản ứng.\n(c) Tăng nồng độ của C6H5CH2CH3.\n(d) Thêm chất xúc tác.\n(e) Tách styrene ra khỏi bình phản ứng.\nCó bao nhiêu tác động làm cân bằng trên chuyển dịch theo chiều thuận?",
+          "correctAnswer": "3",
+          "explanation": "Có 3 tác động làm cân bằng chuyển dịch theo chiều thuận: (b) phản ứng thu nhiệt (ΔrH > 0) nên tăng nhiệt độ cân bằng chuyển dịch theo chiều thuận; (c) tăng nồng độ chất đầu; (e) giảm nồng độ sản phẩm."
+        },
+        {
+          "id": "G11_C1_P3_Q03",
+          "part": "III",
+          "type": "short_answer",
+          "question": "Cho các chất dưới đây: HClO4, HClO, HF, HNO3, H2S, H2SO3, NaOH, NaCl, CuSO4, CH3COOH. Số chất thuộc loại chất điện li mạnh là bao nhiêu?",
+          "correctAnswer": "5",
+          "explanation": "Gồm 5 chất điện li mạnh: HClO4, HNO3 (acid mạnh), NaOH (base mạnh), NaCl và CuSO4 (muối tan). Các chất HClO, HF, H2S, H2SO3, CH3COOH là các acid yếu (điện li yếu)."
+        },
+        {
+          "id": "G11_C1_P3_Q04",
+          "part": "III",
+          "type": "short_answer",
+          "question": "Giá trị pH của dung dịch HCl 0,001 M là bao nhiêu?",
+          "correctAnswer": "3",
+          "explanation": "HCl là acid mạnh: [H+] = 0,001 = 10^-3 M -> pH = -lg(10^-3) = 3."
+        },
+        {
+          "id": "G11_C1_P3_Q05",
+          "part": "III",
+          "type": "short_answer",
+          "question": "Nồng độ mol của ion NO3- trong dung dịch Al(NO3)3 0,05 M là bao nhiêu?",
+          "correctAnswer": "0,15",
+          "explanation": "Al(NO3)3 -> Al3+ + 3NO3-. Vậy [NO3-] = 3 . 0,05 = 0,15 M."
+        },
+        {
+          "id": "G11_C1_P3_Q06",
+          "part": "III",
+          "type": "short_answer",
+          "question": "Ở 800 °C, hằng số cân bằng của phản ứng: CO2(g) + H2(g) ⇌ CO(g) + H2O(g) là KC = 1. Nồng độ ban đầu của CO2 là 0,2 M và H2 là 0,8 M. Tính nồng độ của H2 tại thời điểm cân bằng. (Kết quả làm tròn đến phần trăm)",
+          "correctAnswer": "0,16",
+          "explanation": "Gọi x là nồng độ CO2 phản ứng: KC = x^2 / [(0,2 - x)(0,8 - x)] = 1 => x^2 = 0,16 - x + x^2 => x = 0,16 M (đáp án theo tài liệu gốc là 0,16; lưu ý nồng độ H2 còn lại là 0,8 - 0,16 = 0,64 M)."
+        }
+      ]
+    }
+  ]
+}
+{
+      "chapterId": "g11-nitrogen-sulfur",
+      "chapterName": "Chương 2: Nitrogen – Sulfur",
+      "questions": [
+        {
+          "id": "G11_C2_P1_Q01",
+          "part": "I",
+          "type": "mcq",
+          "question": "Để pha loãng dung dịch H2SO4 đặc, người ta dùng cách nào sau đây?",
+          "options": {
+            "A": "Rót nhanh dung dịch H2SO4 đặc vào nước.",
+            "B": "Rót từ từ nước vào dung dịch H2SO4 đặc.",
+            "C": "Rót từ từ dung dịch H2SO4 đặc vào nước, khuấy đều.",
+            "D": "Rót nhanh nước vào H2SO4 đặc, đun nóng."
+          },
+          "correctAnswer": "C",
+          "explanation": "H2SO4 đặc tan trong nước tỏa nhiều nhiệt và nặng hơn nước, nên phải rót từ từ acid vào nước và khuấy đều để nhiệt phân tán đều, tránh sôi bắn gây bỏng."
+        },
+        {
+          "id": "G11_C2_P1_Q02",
+          "part": "I",
+          "type": "mcq",
+          "question": "Đặc điểm cấu tạo của phân tử N2 là",
+          "options": {
+            "A": "có 1 liên kết ba.",
+            "B": "có 1 liên kết đôi.",
+            "C": "có 2 liên kết đôi.",
+            "D": "có 2 liên kết ba."
+          },
+          "correctAnswer": "A",
+          "explanation": "Phân tử N2 có công thức cấu tạo N≡N gồm 1 liên kết ba rất bền vững (năng lượng liên kết 945 kJ/mol)."
+        },
+        {
+          "id": "G11_C2_P1_Q03",
+          "part": "I",
+          "type": "mcq",
+          "question": "Dung dịch sulfuric acid loãng tác dụng được với 2 chất trong dãy nào sau đây?",
+          "options": {
+            "A": "S và H2S.",
+            "B": "Fe và Fe(OH)3.",
+            "C": "Cu và Cu(OH)2.",
+            "D": "C và CO2."
+          },
+          "correctAnswer": "B",
+          "explanation": "H2SO4 loãng tác dụng với kim loại đứng trước H (Fe + H2SO4 -> FeSO4 + H2) và base (2Fe(OH)3 + 3H2SO4 -> Fe2(SO4)3 + 6H2O)."
+        },
+        {
+          "id": "G11_C2_P1_Q04",
+          "part": "I",
+          "type": "mcq",
+          "question": "Sulfur dioxide có tính chất hóa học gì?",
+          "options": {
+            "A": "Có tính khử mạnh.",
+            "B": "Có tính oxi hoá yếu.",
+            "C": "Có tính oxi hoá mạnh.",
+            "D": "Vừa có tính khử và vừa có tính oxi hoá."
+          },
+          "correctAnswer": "D",
+          "explanation": "Trong SO2, lưu huỳnh có số oxi hóa trung gian +4 nên vừa có tính oxi hóa (giảm xuống 0 hoặc -2), vừa có tính khử (tăng lên +6)."
+        },
+        {
+          "id": "G11_C2_P1_Q05",
+          "part": "I",
+          "type": "mcq",
+          "question": "Dãy chất nào sau đây gồm những chất đều tác dụng được với dung dịch H2SO4 loãng?",
+          "options": {
+            "A": "Cu, ZnO, NaOH, CaOCl2.",
+            "B": "CuO, Fe(OH)2, Al, NaCl.",
+            "C": "Mg, ZnO, Ba(OH)2, CaCO3.",
+            "D": "Na, CaCO3, Mg(OH)2, BaSO4."
+          },
+          "correctAnswer": "C",
+          "explanation": "Mg (kim loại trước H), ZnO (basic oxide), Ba(OH)2 (base), CaCO3 (muối của acid yếu) đều phản ứng được với dung dịch H2SO4 loãng."
+        },
+        {
+          "id": "G11_C2_P1_Q06",
+          "part": "I",
+          "type": "mcq",
+          "question": "Ở nhiệt độ thường, nitrogen khá trơ về mặt hoạt động hóa học là do",
+          "options": {
+            "A": "nitrogen có bán kính nguyên tử nhỏ.",
+            "B": "nitrogen có độ âm điện lớn.",
+            "C": "phân tử nitrogen có liên kết ba bền vững.",
+            "D": "phân tử nitrogen không phân cực."
+          },
+          "correctAnswer": "C",
+          "explanation": "Phân tử N2 chứa liên kết ba (N≡N) có năng lượng liên kết rất lớn (945 kJ/mol), khó bị phá vỡ ở nhiệt độ thường."
+        },
+        {
+          "id": "G11_C2_P1_Q07",
+          "part": "I",
+          "type": "mcq",
+          "question": "Trong các phản ứng, N2 vừa thể hiện tính oxi hóa, vừa thể hiện tính khử là do trong N2 nguyên tử N có",
+          "options": {
+            "A": "số oxi hóa trung gian.",
+            "B": "số oxi hóa cao nhất.",
+            "C": "số oxi hóa thấp nhất.",
+            "D": "hóa trị trung gian."
+          },
+          "correctAnswer": "A",
+          "explanation": "Trong đơn chất N2, nitrogen có số oxi hóa 0 (trung gian giữa -3 và +5) nên vừa thể hiện tính oxi hóa vừa thể hiện tính khử."
+        },
+        {
+          "id": "G11_C2_P1_Q08",
+          "part": "I",
+          "type": "mcq",
+          "question": "Dạng hình học của phân tử ammonia là",
+          "options": {
+            "A": "hình tam giác đều.",
+            "B": "hình tứ diện.",
+            "C": "đường thẳng.",
+            "D": "hình chóp tam giác."
+          },
+          "correctAnswer": "D",
+          "explanation": "Phân tử NH3 có nguyên tử N ở đỉnh và 3 nguyên tử H ở đáy tạo thành hình chóp tam giác."
+        },
+        {
+          "id": "G11_C2_P1_Q09",
+          "part": "I",
+          "type": "mcq",
+          "question": "Tính chất hóa học của NH3 là",
+          "options": {
+            "A": "tính base, tính khử.",
+            "B": "tính base, tính oxi hóa.",
+            "C": "tính acid, tính base.",
+            "D": "tính acid, tính khử."
+          },
+          "correctAnswer": "A",
+          "explanation": "NH3 có cặp electron chưa liên kết trên nguyên tử N (tính base yếu) và N có số oxi hóa thấp nhất -3 (tính khử)."
+        },
+        {
+          "id": "G11_C2_P1_Q10",
+          "part": "I",
+          "type": "mcq",
+          "question": "Dung dịch NH3 phản ứng được với dung dịch nào sau đây?",
+          "options": {
+            "A": "NaOH.",
+            "B": "KCl.",
+            "C": "HCl.",
+            "D": "KOH."
+          },
+          "correctAnswer": "C",
+          "explanation": "NH3 có tính base nên tác dụng với acid HCl: NH3 + HCl -> NH4Cl."
+        },
+        {
+          "id": "G11_C2_P1_Q11",
+          "part": "I",
+          "type": "mcq",
+          "question": "Cho vài giọt quỳ tím vào dung dịch NH3 thì dung dịch chuyển thành",
+          "options": {
+            "A": "màu hồng.",
+            "B": "màu vàng.",
+            "C": "màu đỏ.",
+            "D": "màu xanh."
+          },
+          "correctAnswer": "D",
+          "explanation": "NH3 tan trong nước tạo môi trường base yếu (NH3 + H2O ⇌ NH4+ + OH-) làm quỳ tím chuyển sang màu xanh."
+        },
+        {
+          "id": "G11_C2_P1_Q12",
+          "part": "I",
+          "type": "mcq",
+          "question": "Có thể nhận biết muối ammonium bằng cách cho muối tác dụng với dung dịch kiềm thấy thoát ra một chất khí. Chất khí đó là",
+          "options": {
+            "A": "NH3.",
+            "B": "H2.",
+            "C": "NO2.",
+            "D": "NO."
+          },
+          "correctAnswer": "A",
+          "explanation": "NH4+ + OH- -> NH3↑ + H2O (khí ammonia có mùi khai đặc trưng, làm xanh giấy quỳ tím ẩm)."
+        },
+        {
+          "id": "G11_C2_P1_Q13",
+          "part": "I",
+          "type": "mcq",
+          "question": "Phát biểu nào sau đây không đúng?",
+          "options": {
+            "A": "Các muối ammonium đều dễ tan trong nước.",
+            "B": "Các muối ammonium khi tan trong nước đều phân li hoàn toàn thành ion.",
+            "C": "Dưới tác dụng của nhiệt, muối ammonium đều bị phân hủy thành ammonia và acid.",
+            "D": "Có thể dùng muối ammonium để điều chế NH3 trong phòng thí nghiệm."
+          },
+          "correctAnswer": "C",
+          "explanation": "Muối ammonium chứa gốc acid có tính oxi hóa (như NH4NO3, NH4NO2) khi nhiệt phân tạo N2O hoặc N2 và H2O chứ không tạo ammonia và acid."
+        },
+        {
+          "id": "G11_C2_P1_Q14",
+          "part": "I",
+          "type": "mcq",
+          "question": "Kim loại nào sau đây tác dụng với sulfur ở nhiệt độ thường?",
+          "options": {
+            "A": "Thủy ngân.",
+            "B": "Sắt.",
+            "C": "Aluminium.",
+            "D": "Sodium."
+          },
+          "correctAnswer": "A",
+          "explanation": "Thủy ngân (Hg) phản ứng trực tiếp với lưu huỳnh ngay ở nhiệt độ thường: Hg + S -> HgS (dùng bột S để thu gom thủy ngân rơi vãi)."
+        },
+        {
+          "id": "G11_C2_P1_Q15",
+          "part": "I",
+          "type": "mcq",
+          "question": "Hợp chất nào của nitrogen không được tạo ra khi cho HNO3 tác dụng với kim loại?",
+          "options": {
+            "A": "NO.",
+            "B": "NH4NO3.",
+            "C": "NO2.",
+            "D": "N2O5."
+          },
+          "correctAnswer": "D",
+          "explanation": "Trong HNO3, N có số oxi hóa +5; khi oxi hóa kim loại, N bị khử xuống các mức thấp hơn (+4, +2, +1, 0, -3), không tạo N2O5 (vẫn là +5)."
+        },
+        {
+          "id": "G11_C2_P1_Q16",
+          "part": "I",
+          "type": "mcq",
+          "question": "Tính chất nào sau đây không phải tính chất của dung dịch sulfuric acid đặc?",
+          "options": {
+            "A": "Tính háo nước.",
+            "B": "Tính oxi hóa.",
+            "C": "Tính acid.",
+            "D": "Tính khử."
+          },
+          "correctAnswer": "D",
+          "explanation": "Trong H2SO4, S có số oxi hóa cao nhất +6 nên chỉ có tính oxi hóa mạnh, tính acid mạnh và tính háo nước, không có tính khử."
+        },
+        {
+          "id": "G11_C2_P2_Q01",
+          "part": "II",
+          "type": "true_false_4",
+          "question": "Trong khí thải của quy trình sản xuất thuốc trừ sâu, phân bón hóa học có lẫn khí NH3. Khí này rất độc đối với sức khoẻ của con người và gây ô nhiễm môi trường.",
+          "statements": {
+            "a": {
+              "text": "Để xử lí NH3 lẫn trong khí thải, người ta có thể dẫn khí thải qua một bể lọc chứa dung dịch HCl.",
+              "answer": true
+            },
+            "b": {
+              "text": "Tất cả các muối của NH3 đều bền với nhiệt.",
+              "answer": false
+            },
+            "c": {
+              "text": "NH3 có tính base mạnh và tính khử mạnh.",
+              "answer": false
+            },
+            "d": {
+              "text": "Đưa hai đũa thủy tinh có nhúng NH3 đặc và HCl đặc lại gần thấy khói màu trắng xuất hiện.",
+              "answer": true
+            }
+          },
+          "explanation": "(a) Đúng: NH3 + HCl -> NH4Cl giữ khí độc lại trong dung dịch. (b) Sai: muối ammonium kém bền nhiệt, dễ bị nhiệt phân. (c) Sai: NH3 có tính base yếu. (d) Đúng: tạo các hạt tinh thể NH4Cl màu trắng."
+        },
+        {
+          "id": "G11_C2_P2_Q02",
+          "part": "II",
+          "type": "true_false_4",
+          "question": "Cho cân bằng hoá học tổng hợp ammonia: N2(g) + 3H2(g) ⇌ 2NH3(g)   ΔrH°298 = -91,8 kJ.",
+          "statements": {
+            "a": {
+              "text": "Phản ứng trên là phản ứng thu nhiệt.",
+              "answer": false
+            },
+            "b": {
+              "text": "Khi phản ứng đạt đến trạng thái cân bằng, hỗn hợp chất có chứa N2, H2 và NH3.",
+              "answer": true
+            },
+            "c": {
+              "text": "Cân bằng trên dịch chuyển theo chiều thuận khi tăng áp suất và giảm nhiệt độ.",
+              "answer": true
+            },
+            "d": {
+              "text": "Khi tăng nhiệt độ thì tỉ khối của hỗn hợp phản ứng sẽ tăng.",
+              "answer": false
+            }
+          },
+          "explanation": "(a) Sai: ΔrH < 0 là phản ứng tỏa nhiệt. (b) Đúng. (c) Đúng: chiều thuận giảm số mol khí (4 -> 2) và tỏa nhiệt. (d) Sai: tăng nhiệt độ cân bằng chuyển dịch theo chiều nghịch làm tăng số mol khí nên tỉ khối giảm."
+        },
+        {
+          "id": "G11_C2_P2_Q03",
+          "part": "II",
+          "type": "true_false_4",
+          "question": "Sulfuric acid là hóa chất rất quan trọng, có hoạt tính hóa học rất mạnh.",
+          "statements": {
+            "a": {
+              "text": "Cho thanh Fe (iron) vào dung dịch H2SO4 loãng, iron tan ra, sủi bọt khí.",
+              "answer": true
+            },
+            "b": {
+              "text": "Cho dung dịch BaCl2 vào dung dịch H2SO4, xuất hiện kết tủa đen.",
+              "answer": false
+            },
+            "c": {
+              "text": "Cho vụn đồng (copper) vào dung dịch sulfuric acid đặc nóng, không có xuất hiện khí mùi hắc.",
+              "answer": false
+            },
+            "d": {
+              "text": "Cho từng giọt sulfuric acid đặc vào đường saccharose (C12H22O11) màu trắng, đường chuyển màu nâu sang đen sau đó trào lên khỏi miệng cốc.",
+              "answer": true
+            }
+          },
+          "explanation": "(a) Đúng: Fe + H2SO4 -> FeSO4 + H2↑. (b) Sai: tạo kết tủa trắng BaSO4. (c) Sai: tạo khí SO2 có mùi hắc. (d) Đúng: do tính háo nước và oxi hóa mạnh của H2SO4 đặc."
+        },
+        {
+          "id": "G11_C2_P2_Q04",
+          "part": "II",
+          "type": "true_false_4",
+          "question": "Ammonium sulfate, (NH4)2SO4 và ammonium nitrate, NH4NO3, được sử dụng làm phân bón. Các muối này có phần trăm khối lượng nitrogen khác nhau.",
+          "statements": {
+            "a": {
+              "text": "Hai loại phân này đều thuộc loại phân đạm.",
+              "answer": true
+            },
+            "b": {
+              "text": "Phần trăm khối lượng nitrogen của ammonium nitrate lớn hơn của ammonium sulfate.",
+              "answer": true
+            },
+            "c": {
+              "text": "Ammonium sulfate làm giảm pH của đất.",
+              "answer": true
+            },
+            "d": {
+              "text": "Ammonium nitrate làm tăng pH của đất.",
+              "answer": false
+            }
+          },
+          "explanation": "(a) Đúng. (b) Đúng: %N trong NH4NO3 = 28/80 = 35% > %N trong (NH4)2SO4 = 28/132 = 21,21%. (c) Đúng: ion NH4+ thủy phân tạo môi trường acid làm giảm pH đất. (d) Sai: NH4NO3 cũng chứa ion NH4+ nên làm giảm pH của đất."
+        },
+        {
+          "id": "G11_C2_P3_Q01",
+          "part": "III",
+          "type": "short_answer",
+          "question": "Cho các phản ứng của N2 với: O2 (ở 3000°C), H2 (xt, t°, p), Li (t° thường), Mg (t° cao). Có bao nhiêu phản ứng N2 thể hiện tính khử?",
+          "correctAnswer": "1",
+          "explanation": "Chỉ có phản ứng N2 + O2 ⇌ 2NO (3000°C) số oxi hóa của N tăng từ 0 lên +2 nên N2 thể hiện tính khử."
+        },
+        {
+          "id": "G11_C2_P3_Q02",
+          "part": "III",
+          "type": "short_answer",
+          "question": "Tổng hệ số nguyên, tối giản các chất sau khi cân bằng của phản ứng sau là bao nhiêu?\nP + H2SO4 đặc -> H3PO4 + SO2 + H2O",
+          "correctAnswer": "16",
+          "explanation": "Phương trình cân bằng: 2P + 5H2SO4 -> 2H3PO4 + 5SO2 + 2H2O. Tổng hệ số = 2 + 5 + 2 + 5 + 2 = 16."
+        },
+        {
+          "id": "G11_C2_P3_Q03",
+          "part": "III",
+          "type": "short_answer",
+          "question": "Cho dung dịch NH3 lần lượt vào các dung dịch sau: Ca(OH)2, BaCl2, CH3COOH, Mg(NO3)2. Có bao nhiêu trường hợp có phản ứng xảy ra?",
+          "correctAnswer": "2",
+          "explanation": "Có 2 trường hợp phản ứng: với CH3COOH (tạo CH3COONH4) và với Mg(NO3)2 (tạo kết tủa trắng Mg(OH)2)."
+        },
+        {
+          "id": "G11_C2_P3_Q04",
+          "part": "III",
+          "type": "short_answer",
+          "question": "Điều chế NH3 từ hỗn hợp gồm N2 và H2 (tỉ lệ mol tương ứng là 1:3). Tỉ khối của hỗn hợp trước so với hỗn hợp sau phản ứng là 0,6. Tính hiệu suất phản ứng (%).",
+          "correctAnswer": "80",
+          "explanation": "Chọn n(N2) = 1 mol, n(H2) = 3 mol -> n(đầu) = 4 mol. d(trước/sau) = n(sau)/n(trước) = 0,6 => n(sau) = 4 . 0,6 = 2,4 mol. Số mol giảm = 2x = 4 - 2,4 = 1,6 => x = 0,8 mol. Hiệu suất H = (0,8 / 1) . 100% = 80%."
+        },
+        {
+          "id": "G11_C2_P3_Q05",
+          "part": "III",
+          "type": "short_answer",
+          "question": "Cho S tác dụng với các chất: H2, O2, F2, Fe, Mg, Hg. Có bao nhiêu phản ứng trong đó S đóng vai trò là chất oxi hóa?",
+          "correctAnswer": "4",
+          "explanation": "S đóng vai trò chất oxi hóa (giảm từ 0 xuống -2) khi tác dụng với chất khử: H2, Fe, Mg, Hg (4 phản ứng)."
+        },
+        {
+          "id": "G11_C2_P3_Q06",
+          "part": "III",
+          "type": "short_answer",
+          "question": "Hoà tan m gam Fe trong dung dịch H2SO4 loãng dư, sau khi phản ứng kết thúc thu được 4,958 lít khí H2 (ở đkc). Xác định giá trị của m (gam).",
+          "correctAnswer": "11,2",
+          "explanation": "n(H2) = 4,958 / 24,79 = 0,2 mol. Fe + H2SO4 -> FeSO4 + H2 => n(Fe) = 0,2 mol => m = 0,2 . 56 = 11,2 g."
+        }
+      ]
+    },

@@ -1,6 +1,5 @@
 import React, { useState } from 'react';
 import { CURRICULUM } from '../data/curriculum';
-import { GRADE_11_REVIEW_ITEMS } from '../data/grade11ExamBank';
 import { ExamSubmission, ChapterExamData, QuestionPart1 } from '../types';
 
 interface AdminPortalProps {
@@ -16,7 +15,7 @@ export const AdminPortal: React.FC<AdminPortalProps> = ({
   onClearHistory,
   onSaveCustomQuestions
 }) => {
-  const [activeTab, setActiveTab] = useState<'stats' | 'parser' | 'manual' | 'review'>('stats');
+  const [activeTab, setActiveTab] = useState<'stats' | 'parser' | 'manual'>('stats');
   const [gradeFilter, setGradeFilter] = useState<string>('all');
   const [searchFilter, setSearchFilter] = useState<string>('');
 
@@ -261,14 +260,6 @@ export const AdminPortal: React.FC<AdminPortalProps> = ({
           }`}
         >
           <i className="fa-solid fa-plus"></i> Thêm câu hỏi thủ công
-        </button>
-        <button
-          onClick={() => setActiveTab('review')}
-          className={`px-4 py-2 rounded-lg transition flex items-center gap-2 shrink-0 ${
-            activeTab === 'review' ? 'bg-amber-700 text-white shadow' : 'bg-amber-50 hover:bg-amber-100 text-amber-800 border border-amber-200'
-          }`}
-        >
-          <i className="fa-solid fa-triangle-exclamation"></i> Câu hỏi Hóa 11 chờ duyệt ({GRADE_11_REVIEW_ITEMS.length})
         </button>
       </div>
 
@@ -678,75 +669,6 @@ Lời giải: Methyl acetate có công thức CH3COOCH3 là ester no, đơn ch�
               <i className="fa-solid fa-plus-circle"></i> Thêm câu hỏi vào hệ thống
             </button>
           </form>
-        </div>
-      )}
-
-      {/* TAB 4: CÂU HỎI HÓA 11 CHỜ GV DUYỆT */}
-      {activeTab === 'review' && (
-        <div className="bg-white rounded-2xl p-6 shadow-sm border border-slate-200 space-y-5">
-          <div>
-            <h3 className="text-base sm:text-lg font-bold text-slate-900 flex items-center gap-2">
-              <i className="fa-solid fa-triangle-exclamation text-amber-600"></i> Danh sách câu hỏi Hóa 11 cần giáo viên rà soát ({GRADE_11_REVIEW_ITEMS.length} câu)
-            </h3>
-            <p className="text-xs text-slate-500 mt-1">
-              Các câu hỏi này được đánh dấu <code className="bg-slate-100 px-1 rounded">needs_teacher_review</code> trong ngân hàng đề gốc (do thiếu hình ảnh, bảng số liệu hoặc cần chốt quy ước đáp án) nên tạm thời chưa đưa vào chấm điểm tự động cho học sinh. Thầy/Cô có thể kiểm tra và bổ sung bằng tab Thêm câu hỏi thủ công.
-            </p>
-          </div>
-
-          <div className="space-y-4">
-            {GRADE_11_REVIEW_ITEMS.map((item) => (
-              <div key={item.id} className="p-4 rounded-xl border border-amber-200 bg-amber-50/40 space-y-2.5 text-xs">
-                <div className="flex flex-wrap items-center justify-between gap-2">
-                  <div className="flex items-center gap-2">
-                    <span className="px-2 py-0.5 rounded bg-amber-100 text-amber-900 font-bold border border-amber-300">
-                      {item.id}
-                    </span>
-                    <span className="font-bold text-slate-800">
-                      {item.chapterTitle} · Phần {item.part}
-                    </span>
-                  </div>
-                  <span className="text-[11px] font-semibold text-amber-800 bg-white px-2.5 py-0.5 rounded border border-amber-200">
-                    Chờ duyệt
-                  </span>
-                </div>
-
-                <p className="font-semibold text-slate-900 whitespace-pre-line">{item.question}</p>
-
-                {item.options && (
-                  <div className="grid grid-cols-1 sm:grid-cols-2 gap-1.5 text-[11px]">
-                    {item.options.map((opt, idx) => (
-                      <div key={idx} className="p-1.5 rounded bg-white border border-slate-200">
-                        <span className="font-bold">{String.fromCharCode(65 + idx)}.</span> {opt}
-                      </div>
-                    ))}
-                  </div>
-                )}
-
-                {item.statements && (
-                  <div className="space-y-1 text-[11px]">
-                    {item.statements.map((st, idx) => (
-                      <div key={idx} className="p-1.5 rounded bg-white border border-slate-200 flex items-center justify-between gap-2">
-                        <span>{st.t}</span>
-                        <span className={`font-bold shrink-0 ${st.ans ? 'text-emerald-700' : 'text-rose-700'}`}>
-                          {st.ans ? 'Đúng' : 'Sai'}
-                        </span>
-                      </div>
-                    ))}
-                  </div>
-                )}
-
-                {item.suggestedAnswer && (
-                  <div className="text-[11px] text-slate-700">
-                    <strong>Đáp án gợi ý:</strong> <span className="font-mono font-bold text-teal-800">{item.suggestedAnswer}</span>
-                  </div>
-                )}
-
-                <div className="p-2.5 rounded-lg bg-white border border-amber-200 text-[11px] text-amber-900">
-                  <strong>Lý do cần rà soát:</strong> {item.issue}
-                </div>
-              </div>
-            ))}
-          </div>
         </div>
       )}
 
