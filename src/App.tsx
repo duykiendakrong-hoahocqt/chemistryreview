@@ -441,7 +441,7 @@ export default function App() {
                     Chưa có ngân hàng đề cho Chương {currentChapter.num}: {currentChapter.title}
                   </h3>
                   <p className="text-sm text-slate-600 leading-relaxed">
-                    Hiện tại hệ thống đã tích hợp đầy đủ bộ đề ôn tập theo từng chương của <strong>Hóa học Lớp 11 &amp; Lớp 12</strong>. Giáo viên có thể nạp thêm câu hỏi cho Khối {currentGrade} trong mục <strong>Quản trị GV</strong>.
+                    Hiện tại hệ thống đã tích hợp bộ đề ôn tập cho <strong>Hóa học Lớp 10 (Chương 1–4)</strong>, cùng đầy đủ các chương của <strong>Lớp 11 &amp; Lớp 12</strong>. Giáo viên có thể nạp thêm câu hỏi cho Khối {currentGrade} trong mục <strong>Quản trị GV</strong>.
                   </p>
                   <button
                     onClick={() => setChapterTab('theory')}
