@@ -252,7 +252,7 @@ export default function App() {
               </div>
               <div className="relative z-10 max-w-3xl space-y-3">
                 <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-white/10 backdrop-blur border border-white/20 text-xs font-semibold text-teal-200">
-                  <i className="fa-solid fa-graduation-cap"></i> Trường THPT Đakrông - Năm học 2025 - 2026
+                  <i className="fa-solid fa-graduation-cap"></i> Trường THPT Đakrông - Năm học 2026 - 2027
                 </div>
                 <h2 className="text-2xl sm:text-3xl font-extrabold tracking-tight text-white leading-tight">
                   Ôn Luyện & Đánh Giá Năng Lực Hóa Học
