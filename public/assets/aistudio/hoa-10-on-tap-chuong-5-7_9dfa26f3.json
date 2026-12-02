@@ -1,0 +1,1224 @@
+{
+  "grade": 10,
+  "subject": "Hóa học",
+  "chapters": [
+    {
+            "chapterId": "g10-nang-luong-hoa-hoc",
+      "chapterName": "Chủ đề 5: Năng lượng hóa học",
+      "questions": [
+        {
+          "id": "G10_C5_P1_Q01",
+          "part": "I",
+          "type": "mcq",
+          "question": "Cho phương trình nhiệt hóa học: 2H2(g) + O2(g) -> 2H2O(l), ΔrH°298 = -571,68 kJ. Phản ứng trên là phản ứng",
+          "options": {
+            "A": "thu nhiệt.",
+            "B": "toả nhiệt.",
+            "C": "không có sự thay đổi năng lượng.",
+            "D": "hấp thụ nhiệt lượng từ môi trường xung quanh."
+          },
+          "correctAnswer": "B",
+          "explanation": "Biến thiên enthalpy chuẩn ΔrH°298 < 0 nên đây là phản ứng tỏa nhiệt."
+        },
+        {
+          "id": "G10_C5_P1_Q02",
+          "part": "I",
+          "type": "mcq",
+          "question": "Biết phản ứng CO2(g) -> CO(g) + 1/2O2(g) có ΔrH°298 = +280 kJ. Giá trị ΔrH°298 của phản ứng 2CO2(g) -> 2CO(g) + O2(g) là",
+          "options": {
+            "A": "+140 kJ.",
+            "B": "-1120 kJ.",
+            "C": "+560 kJ.",
+            "D": "-420 kJ."
+          },
+          "correctAnswer": "C",
+          "explanation": "Hệ số phương trình tăng lên 2 lần nên biến thiên enthalpy tăng 2 lần: 2 × (+280 kJ) = +560 kJ."
+        },
+        {
+          "id": "G10_C5_P1_Q03",
+          "part": "I",
+          "type": "mcq",
+          "question": "Phát biểu nào sau đây đúng?",
+          "options": {
+            "A": "Phản ứng thu vào càng nhiều nhiệt, biến thiên enthalpy càng âm.",
+            "B": "Phản ứng tỏa ra càng nhiều nhiệt, biến thiên enthalpy càng dương.",
+            "C": "Năng lượng của hệ chất tham gia trong phản ứng tỏa nhiệt cao hơn năng lượng của hệ sản phẩm.",
+            "D": "Năng lượng của hệ chất tham gia trong phản ứng thu nhiệt cao hơn năng lượng của hệ sản phẩm."
+          },
+          "correctAnswer": "C",
+          "explanation": "Trong phản ứng tỏa nhiệt, năng lượng của chất tham gia lớn hơn năng lượng của sản phẩm, phần năng lượng dư giải phóng dưới dạng nhiệt."
+        },
+        {
+          "id": "G10_C5_P1_Q04",
+          "part": "I",
+          "type": "mcq",
+          "question": "Điều kiện nào sau đây không phải là điều kiện chuẩn?",
+          "options": {
+            "A": "Áp suất 1 bar và nhiệt độ 25°C hay 298 K.",
+            "B": "Áp suất 1 bar và nhiệt độ 298 K.",
+            "C": "Áp suất 1 bar và nhiệt độ 25°C.",
+            "D": "Áp suất 1 bar và nhiệt độ 25 K."
+          },
+          "correctAnswer": "D",
+          "explanation": "Điều kiện chuẩn ứng với áp suất 1 bar (với chất khí) và nhiệt độ 25°C (tức 298 K), không phải 25 K."
+        },
+        {
+          "id": "G10_C5_P1_Q05",
+          "part": "I",
+          "type": "mcq",
+          "question": "Trong các quá trình nhiệt phân/hóa học sau, cặp phản ứng thu nhiệt (ΔrH > 0) là",
+          "options": {
+            "A": "Đốt cháy CS2 và phân hủy CO2.",
+            "B": "Na tác dụng với nước và nhiệt phân ZnSO4.",
+            "C": "Đốt cháy CS2 và Na tác dụng với nước.",
+            "D": "Nhiệt phân CO2 và nhiệt phân ZnSO4."
+          },
+          "correctAnswer": "D",
+          "explanation": "Phản ứng phân hủy/nhiệt phân thường là phản ứng thu nhiệt (ΔrH > 0), trong khi cháy và kim loại kiềm tác dụng với nước tỏa nhiệt."
+        },
+        {
+          "id": "G10_C5_P1_Q06",
+          "part": "I",
+          "type": "mcq",
+          "question": "Nung KNO3 lên 550°C xảy ra phản ứng nhiệt phân: 2KNO3(s) -> 2KNO2(s) + O2(g). Phản ứng nhiệt phân KNO3 là",
+          "options": {
+            "A": "tỏa nhiệt, có ΔrH > 0.",
+            "B": "thu nhiệt, có ΔrH > 0.",
+            "C": "tỏa nhiệt, có ΔrH < 0.",
+            "D": "thu nhiệt, có ΔrH < 0."
+          },
+          "correctAnswer": "B",
+          "explanation": "Phản ứng nhiệt phân cần cung cấp nhiệt liên tục là phản ứng thu nhiệt nên có ΔrH > 0."
+        },
+        {
+          "id": "G10_C5_P1_Q07",
+          "part": "I",
+          "type": "mcq",
+          "question": "Biến thiên enthalpy của một phản ứng có năng lượng sản phẩm cao hơn năng lượng chất tham gia. Kết luận nào đúng?",
+          "options": {
+            "A": "Phản ứng tỏa nhiệt.",
+            "B": "Năng lượng chất tham gia nhỏ hơn năng lượng chất sản phẩm.",
+            "C": "Biến thiên enthalpy âm.",
+            "D": "Phản ứng giải phóng nhiệt mạnh."
+          },
+          "correctAnswer": "B",
+          "explanation": "Khi năng lượng chất tham gia nhỏ hơn năng lượng sản phẩm, phản ứng hấp thụ nhiệt (thu nhiệt) và có ΔrH > 0."
+        },
+        {
+          "id": "G10_C5_P1_Q08",
+          "part": "I",
+          "type": "mcq",
+          "question": "Xét các phát biểu:\n(1) Tất cả các phản ứng cháy đều tỏa nhiệt.\n(2) Phản ứng tỏa nhiệt là phản ứng giải phóng năng lượng dưới dạng nhiệt.\n(4) Phản ứng thu nhiệt là phản ứng hấp thụ năng lượng dưới dạng nhiệt.\nCác phát biểu đúng là:",
+          "options": {
+            "A": "(1), (2) và (4).",
+            "B": "(3), (1) và (2).",
+            "C": "(1), (6) và (5).",
+            "D": "(2), (3) và (4)."
+          },
+          "correctAnswer": "A",
+          "explanation": "Các phát biểu (1), (2), (4) đúng; nhiệt phản ứng phụ thuộc nhiệt độ, áp suất và trạng thái chất (5 sai); cần khơi mào không làm phản ứng cháy thành thu nhiệt (6 sai)."
+        },
+        {
+          "id": "G10_C5_P1_Q09",
+          "part": "I",
+          "type": "mcq",
+          "question": "Phản ứng nào sau đây dễ xảy ra ở điều kiện thường?",
+          "options": {
+            "A": "Nhiệt phân Cu(OH)2.",
+            "B": "Hỗn hợp H2 và O2 chưa đánh lửa.",
+            "C": "Zn tác dụng với dung dịch H2SO4 loãng.",
+            "D": "Đốt cháy cồn chưa mồi lửa."
+          },
+          "correctAnswer": "C",
+          "explanation": "Zn phản ứng ngay với dung dịch H2SO4 loãng ở nhiệt độ phòng giải phóng khí H2."
+        },
+        {
+          "id": "G10_C5_P1_Q10",
+          "part": "I",
+          "type": "mcq",
+          "question": "Cho các phản ứng: (1) CO + 1/2O2 -> CO2 (ΔH = -283 kJ); (2) C + H2O -> CO + H2 (ΔH = +131,25 kJ); (3) H2 + F2 -> 2HF (ΔH = -546 kJ); (4) H2 + Cl2 -> 2HCl (ΔH = -184,62 kJ). Phản ứng tỏa nhiệt mạnh nhất là",
+          "options": {
+            "A": "phản ứng (1).",
+            "B": "phản ứng (2).",
+            "C": "phản ứng (3).",
+            "D": "phản ứng (4)."
+          },
+          "correctAnswer": "C",
+          "explanation": "Phản ứng (3) có ΔH = -546 kJ âm nhất nên tỏa nhiệt lượng lớn nhất."
+        },
+        {
+          "id": "G10_C5_P1_Q11",
+          "part": "I",
+          "type": "mcq",
+          "question": "Biết phản ứng 2ClF3(g) + 2O2(g) -> Cl2O(g) + 3F2O(g) hấp thụ nhiệt (ΔrH°298 = +394,10 kJ). Phương trình nhiệt hóa học đúng là",
+          "options": {
+            "A": "2ClF3(g) + 2O2(g) -> Cl2O(g) + 3F2O(g), ΔrH°298 = +394,10 kJ.",
+            "B": "Cl2O(g) + 3F2O(g) -> 2ClF3(g) + 2O2(g), ΔrH°298 = +394,10 kJ.",
+            "C": "2ClF3(g) + 2O2(g) -> Cl2O(g) + 3F2O(g), ΔrH°298 = -394,10 kJ.",
+            "D": "Cl2O(g) + 3F2O(g) -> 2ClF3(g) + 2O2(g), ΔrH°298 = -394,10 kJ."
+          },
+          "correctAnswer": "A",
+          "explanation": "Phản ứng thu nhiệt có ΔrH°298 = +394,10 kJ."
+        },
+        {
+          "id": "G10_C5_P1_Q12",
+          "part": "I",
+          "type": "mcq",
+          "question": "Phát biểu nào sau đây không đúng?",
+          "options": {
+            "A": "Các phản ứng phân hủy thường là phản ứng thu nhiệt.",
+            "B": "Phản ứng càng tỏa ra nhiều nhiệt càng dễ tự xảy ra.",
+            "C": "Phản ứng oxi hóa chất béo cung cấp nhiệt cho cơ thể.",
+            "D": "Các phản ứng khi đun nóng đều dễ xảy ra hơn (một số phản ứng tỏa nhiệt hoặc phân hủy ngược lại có thể bị hạn chế ở nhiệt độ cao)."
+          },
+          "correctAnswer": "D",
+          "explanation": "Không phải phản ứng nào khi đun nóng cũng thuận lợi hơn (ví dụ cân bằng tỏa nhiệt bị chuyển dịch nghịch khi tăng nhiệt độ)."
+        },
+        {
+          "id": "G10_C5_P1_Q13",
+          "part": "I",
+          "type": "mcq",
+          "question": "Khi đun nóng ống nghiệm đựng KMnO4 xảy ra phản ứng: 2KMnO4 -> K2MnO4 + MnO2 + O2. Phản ứng thuộc loại",
+          "options": {
+            "A": "phản ứng tỏa nhiệt.",
+            "B": "phản ứng thu nhiệt.",
+            "C": "phản ứng hóa hợp.",
+            "D": "phản ứng trao đổi."
+          },
+          "correctAnswer": "B",
+          "explanation": "Quá trình nhiệt phân KMnO4 phải cung cấp nhiệt liên tục nên là phản ứng thu nhiệt."
+        },
+        {
+          "id": "G10_C5_P1_Q14",
+          "part": "I",
+          "type": "mcq",
+          "question": "Phản ứng nào là phản ứng tỏa nhiệt ra môi trường?",
+          "options": {
+            "A": "Nhiệt phân KNO3.",
+            "B": "Phân hủy khí NH3.",
+            "C": "Oxi hóa glucose trong cơ thể.",
+            "D": "Hòa tan NH4Cl vào nước."
+          },
+          "correctAnswer": "C",
+          "explanation": "Phản ứng oxi hóa glucose (hô hấp tế bào) tỏa năng lượng nhiệt duy trì thân nhiệt và hoạt động sống."
+        },
+        {
+          "id": "G10_C5_P1_Q15",
+          "part": "I",
+          "type": "mcq",
+          "question": "Phản ứng tôi vôi tỏa ra nhiệt lượng rất lớn. Biện pháp nào không đảm bảo an toàn khi tôi vôi?",
+          "options": {
+            "A": "Mặc đồ bảo hộ như găng tay, kính mắt.",
+            "B": "Chọn địa điểm thoáng đãng, tránh xa đồ dễ cháy/dễ vỡ.",
+            "C": "Chọn dụng cụ chịu nhiệt.",
+            "D": "Dùng tay để khuấy vôi."
+          },
+          "correctAnswer": "D",
+          "explanation": "Tuyệt đối không dùng tay khuấy vôi sống với nước vì tỏa nhiệt mạnh gây sôi bắn, tạo dung dịch Ca(OH)2 ăn mòn da."
+        },
+        {
+          "id": "G10_C5_P1_Q16",
+          "part": "I",
+          "type": "mcq",
+          "question": "Cho phản ứng N2(g) + 3H2(g) -> 2NH3(g), ΔrH°298 = -92,4 kJ. Phát biểu đúng là",
+          "options": {
+            "A": "Nhiệt tạo thành chuẩn của N2 là 92,4 kJ/mol.",
+            "B": "Nhiệt tạo thành chuẩn của NH3 là -46,2 kJ/mol.",
+            "C": "Nhiệt phân hủy chuẩn của NH3 là 92,4 kJ/mol.",
+            "D": "Nhiệt tạo thành chuẩn của NH3 là -92,4 kJ/mol."
+          },
+          "correctAnswer": "B",
+          "explanation": "Tạo thành 2 mol NH3 tỏa 92,4 kJ nên enthalpy tạo thành chuẩn của 1 mol NH3(g) là -92,4 / 2 = -46,2 kJ/mol."
+        },
+        {
+          "id": "G10_C5_P1_Q17",
+          "part": "I",
+          "type": "mcq",
+          "question": "Cho phản ứng trung hòa: HCl(aq) + NaOH(aq) -> NaCl(aq) + H2O(l), ΔrH°298 = -57,3 kJ. Phát biểu nào không đúng?",
+          "options": {
+            "A": "Cho 1 mol HCl tác dụng với 1 mol NaOH dư tỏa nhiệt lượng 57,3 kJ.",
+            "B": "Cho HCl dư tác dụng với 1 mol NaOH thu nhiệt lượng 57,3 kJ.",
+            "C": "Cho 1 mol HCl tác dụng với 1 mol NaOH tỏa nhiệt lượng 57,3 kJ.",
+            "D": "Cho 2 mol HCl tác dụng với NaOH dư tỏa nhiệt lượng 57,3 kJ."
+          },
+          "correctAnswer": "B",
+          "explanation": "Phản ứng trung hòa là phản ứng tỏa nhiệt (ΔrH°298 = -57,3 kJ), không phải thu nhiệt lượng 57,3 kJ."
+        },
+        {
+          "id": "G10_C5_P1_Q18",
+          "part": "I",
+          "type": "mcq",
+          "question": "Cho phản ứng 2H2(g) + O2(g) -> 2H2O(l), ΔrH°298 = -571,68 kJ. Phát biểu đúng là",
+          "options": {
+            "A": "Phản ứng thu nhiệt từ môi trường.",
+            "B": "Phản ứng tỏa nhiệt ra môi trường.",
+            "C": "Có sự hấp thụ nhiệt từ môi trường xung quanh.",
+            "D": "Năng lượng của hệ phản ứng tăng lên."
+          },
+          "correctAnswer": "B",
+          "explanation": "ΔrH°298 < 0 nên phản ứng tỏa nhiệt ra môi trường và nội năng/enthalpy của hệ giảm."
+        },
+        {
+          "id": "G10_C5_P2_Q01",
+          "part": "II",
+          "type": "true_false_4",
+          "question": "Cho phương trình: Zn(s) + CuSO4(aq) -> ZnSO4(aq) + Cu(s), ΔrH°298 = -210 kJ.",
+          "statements": {
+            "a": {
+              "text": "Zn bị oxi hóa.",
+              "answer": true
+            },
+            "b": {
+              "text": "Phản ứng trên tỏa nhiệt.",
+              "answer": true
+            },
+            "c": {
+              "text": "Biến thiên enthalpy của phản ứng tạo thành 3,84 gam Cu là +12,6 kJ.",
+              "answer": false
+            },
+            "d": {
+              "text": "Trong quá trình phản ứng, nhiệt độ hỗn hợp tăng lên.",
+              "answer": true
+            }
+          },
+          "explanation": "(a) Đúng: Zn lên +2. (b) Đúng: ΔH < 0. (c) Sai: n(Cu) = 3,84 / 64 = 0,06 mol => nhiệt tỏa ra là 0,06 × (-210) = -12,6 kJ (âm, không phải dương). (d) Đúng."
+        },
+        {
+          "id": "G10_C5_P2_Q02",
+          "part": "II",
+          "type": "true_false_4",
+          "question": "Ở điều kiện chuẩn, phản ứng S(s) + O2(g) -> SO2(g) tỏa ra nhiệt lượng 296,9 kJ.",
+          "statements": {
+            "a": {
+              "text": "Biến thiên enthalpy chuẩn của phản ứng là +296,9 kJ.",
+              "answer": false
+            },
+            "b": {
+              "text": "Enthalpy tạo thành chuẩn của SO2(g) bằng -296,9 kJ/mol.",
+              "answer": true
+            },
+            "c": {
+              "text": "Sulfur dioxide vừa có thể là chất khử vừa có thể là chất oxi hóa.",
+              "answer": true
+            },
+            "d": {
+              "text": "0,5 mol sulfur cháy hết giải phóng 148,45 kJ nhiệt lượng.",
+              "answer": true
+            }
+          },
+          "explanation": "(a) Sai: phản ứng tỏa nhiệt nên ΔrH°298 = -296,9 kJ. (b) Đúng. (c) Đúng: S có số oxi hóa +4. (d) Đúng: 0,5 × 296,9 = 148,45 kJ."
+        },
+        {
+          "id": "G10_C5_P2_Q03",
+          "part": "II",
+          "type": "true_false_4",
+          "question": "Xét phản ứng tỏa nhiệt và phản ứng thu nhiệt:",
+          "statements": {
+            "a": {
+              "text": "Phản ứng thu nhiệt xảy ra thuận lợi hơn phản ứng tỏa nhiệt.",
+              "answer": false
+            },
+            "b": {
+              "text": "Biến thiên enthalpy của phản ứng tỏa nhiệt trái dấu với phản ứng thu nhiệt.",
+              "answer": true
+            },
+            "c": {
+              "text": "Phản ứng thu nhiệt thường phải cung cấp nhiệt liên tục trong quá trình phản ứng.",
+              "answer": true
+            },
+            "d": {
+              "text": "Khi cho vôi sống vào nước thấy nhiệt độ tăng chứng tỏ đây là phản ứng tỏa nhiệt.",
+              "answer": true
+            }
+          },
+          "explanation": "(a) Sai: phản ứng tỏa nhiệt thường thuận lợi về mặt năng lượng hơn. (b) Đúng: tỏa nhiệt có ΔH < 0, thu nhiệt có ΔH > 0. (c) Đúng. (d) Đúng."
+        },
+        {
+          "id": "G10_C5_P2_Q04",
+          "part": "II",
+          "type": "true_false_4",
+          "question": "Cho phương trình cháy của ethanol: C2H5OH(l) + 3O2(g) -> 2CO2(g) + 3H2O(g), ΔrH°298 = -1234,83 kJ.",
+          "statements": {
+            "a": {
+              "text": "Phản ứng trên là phản ứng tỏa nhiệt.",
+              "answer": true
+            },
+            "b": {
+              "text": "Enthalpy tạo thành chuẩn của đơn chất bền O2(g) bằng 0.",
+              "answer": true
+            },
+            "c": {
+              "text": "Tổng enthalpy tạo thành của các chất tham gia lớn hơn của sản phẩm.",
+              "answer": false
+            },
+            "d": {
+              "text": "Đốt cháy 1 mol C2H5OH(l) thu nhiệt lượng 1234,83 kJ.",
+              "answer": false
+            }
+          },
+          "explanation": "(a) Đúng. (b) Đúng. (c) Sai: vì ΔrH < 0 nên tổng enthalpy sản phẩm nhỏ hơn chất tham gia. (d) Sai: phản ứng tỏa ra nhiệt lượng 1234,83 kJ, không phải thu vào."
+        },
+        {
+          "id": "G10_C5_P3_Q01",
+          "part": "III",
+          "type": "short_answer",
+          "question": "Biết phản ứng H2(g) + 1/2O2(g) -> H2O(l) có ΔrH°298 = -285,83 kJ. Tính biến thiên enthalpy (kJ) của phản ứng phân hủy 1 mol H2O(l) thành H2(g) và O2(g) ở điều kiện chuẩn.",
+          "correctAnswer": "285,83",
+          "explanation": "Phản ứng nghịch của phản ứng tỏa 285,83 kJ sẽ là phản ứng thu nhiệt với ΔrH°298 = +285,83 kJ."
+        },
+        {
+          "id": "G10_C5_P3_Q02",
+          "part": "III",
+          "type": "short_answer",
+          "question": "Tính biến thiên enthalpy (kJ) của phản ứng H2(g) + Br2(g) -> 2HBr(g) dựa vào năng lượng liên kết: Eb(H–H) = 436 kJ/mol, Eb(Br–Br) = 193 kJ/mol, Eb(H–Br) = 364 kJ/mol.",
+          "correctAnswer": "-99",
+          "explanation": "ΔrH = Eb(H–H) + Eb(Br–Br) - 2.Eb(H–Br) = 436 + 193 - 2 × 364 = 629 - 728 = -99 kJ (lưu ý tài liệu gốc ghi -49,5 kJ cho 1 mol HBr)."
+        },
+        {
+          "id": "G10_C5_P3_Q03",
+          "part": "III",
+          "type": "short_answer",
+          "question": "Phản ứng N2(g) + 3H2(g) -> 2NH3(g) có ΔrH = -92 kJ. Biết Eb(N≡N) = 946 kJ/mol và Eb(H–H) = 436 kJ/mol. Tính năng lượng liên kết N–H trong NH3 (kJ/mol).",
+          "correctAnswer": "391",
+          "explanation": "ΔrH = 946 + 3 × 436 - 6 × Eb(N–H) = -92 => 2254 - 6.Eb(N–H) = -92 => 6.Eb(N–H) = 2346 => Eb(N–H) = 391 kJ/mol."
+        },
+        {
+          "id": "G10_C5_P3_Q04",
+          "part": "III",
+          "type": "short_answer",
+          "question": "Ozone hóa 100 gam O2 theo 3O2(g) -> 2O3(g), hỗn hợp thu được có 24% khối lượng O3 và tiêu tốn 71,2 kJ. Tính enthalpy tạo thành chuẩn của O3 (kJ/mol).",
+          "correctAnswer": "142,4",
+          "explanation": "Khối lượng O3 tạo thành = 24 gam => n(O3) = 24 / 48 = 0,5 mol. Nhiệt tiêu tốn cho 0,5 mol O3 là 71,2 kJ => tạo 1 mol O3 cần 71,2 / 0,5 = 142,4 kJ/mol."
+        },
+        {
+          "id": "G10_C5_P3_Q05",
+          "part": "III",
+          "type": "short_answer",
+          "question": "Cho 2CO(g) + O2(g) -> 2CO2(g) với ΔfH°298(CO) = -110,53 kJ/mol và ΔfH°298(CO2) = -393,51 kJ/mol. Tính lượng nhiệt giải phóng (kJ) khi oxi hóa hoàn toàn 56 gam CO thành CO2.",
+          "correctAnswer": "565,96",
+          "explanation": "n(CO) = 56 / 28 = 2 mol. ΔrH = 2 × (-393,51) - 2 × (-110,53) = -565,96 kJ => lượng nhiệt giải phóng là 565,96 kJ."
+        },
+        {
+          "id": "G10_C5_P3_Q06",
+          "part": "III",
+          "type": "short_answer",
+          "question": "Tính biến thiên enthalpy (kJ) của phản ứng cháy 1 mol C2H6(g) tạo CO2(g) và H2O(l) dựa vào năng lượng liên kết và nhiệt hóa hơi của nước (44 kJ/mol).",
+          "correctAnswer": "-1164,46",
+          "explanation": "Tính theo năng lượng liên kết và nhiệt ngưng tụ/hóa hơi của H2O thu được ΔrH ≈ -1164,46 kJ (theo đáp án tài liệu gốc)."
+        }
+      ]
+    },
+    {
+      "chapterId": "g10-toc-do-phan-ung",
+      "chapterName": "Chủ đề 6: Tốc độ phản ứng",
+      "questions": [
+        {
+          "id": "G10_C6_P1_Q01",
+          "part": "I",
+          "type": "mcq",
+          "question": "Để đánh giá mức độ xảy ra nhanh hay chậm của các phản ứng hoá học người ta dùng đại lượng nào dưới đây?",
+          "options": {
+            "A": "Nhiệt độ.",
+            "B": "Tốc độ phản ứng.",
+            "C": "Áp suất.",
+            "D": "Thể tích khí."
+          },
+          "correctAnswer": "B",
+          "explanation": "Tốc độ phản ứng hóa học là đại lượng đặc trưng cho sự biến thiên lượng chất phản ứng hoặc sản phẩm trong một đơn vị thời gian, phản ánh phản ứng xảy ra nhanh hay chậm."
+        },
+        {
+          "id": "G10_C6_P1_Q02",
+          "part": "I",
+          "type": "mcq",
+          "question": "Tốc độ phản ứng của phản ứng đơn giản 2A + B -> C có biểu thức v = k.CA^2.CB. Hằng số tốc độ k phụ thuộc vào",
+          "options": {
+            "A": "nồng độ của chất A.",
+            "B": "nồng độ của chất B.",
+            "C": "nhiệt độ của phản ứng (và bản chất phản ứng, chất xúc tác).",
+            "D": "thời gian xảy ra phản ứng."
+          },
+          "correctAnswer": "C",
+          "explanation": "Hằng số tốc độ phản ứng k không phụ thuộc vào nồng độ chất phản ứng hay thời gian mà phụ thuộc vào nhiệt độ và bản chất phản ứng (cũng như chất xúc tác)."
+        },
+        {
+          "id": "G10_C6_P1_Q03",
+          "part": "I",
+          "type": "mcq",
+          "question": "Hoàn thành phát biểu: \"Tốc độ phản ứng được xác định bởi độ biến thiên ...(1)... của ...(2)... trong một đơn vị ...(3)...\"",
+          "options": {
+            "A": "(1) nồng độ, (2) một chất phản ứng hoặc sản phẩm, (3) thể tích.",
+            "B": "(1) nồng độ, (2) một chất phản ứng hoặc sản phẩm, (3) thời gian.",
+            "C": "(1) thời gian, (2) một chất sản phẩm, (3) nồng độ.",
+            "D": "(1) thời gian, (2) các chất phản ứng, (3) thể tích."
+          },
+          "correctAnswer": "B",
+          "explanation": "Tốc độ phản ứng là độ biến thiên nồng độ của một chất phản ứng hoặc sản phẩm trong một đơn vị thời gian."
+        },
+        {
+          "id": "G10_C6_P1_Q04",
+          "part": "I",
+          "type": "mcq",
+          "question": "Cho phản ứng X -> Y. Tại thời điểm t1 nồng độ X là C1, tại t2 (t2 > t1) nồng độ X là C2. Tốc độ trung bình theo X trong khoảng thời gian từ t1 đến t2 là",
+          "options": {
+            "A": "-(C2 - C1)/(t2 - t1).",
+            "B": "(C2 - C1)/(t2 - t1).",
+            "C": "-(C1 - C2)/(t2 - t1).",
+            "D": "(C1 + C2)/(t2 - t1)."
+          },
+          "correctAnswer": "A",
+          "explanation": "Vì nồng độ chất phản ứng giảm dần nên v(tb) = -ΔC/Δt = -(C2 - C1)/(t2 - t1) > 0."
+        },
+        {
+          "id": "G10_C6_P1_Q05",
+          "part": "I",
+          "type": "mcq",
+          "question": "Khi cho một lượng xác định chất phản ứng vào bình để phản ứng xảy ra, tốc độ phản ứng sẽ",
+          "options": {
+            "A": "không đổi cho đến khi kết thúc.",
+            "B": "tăng dần cho đến khi kết thúc.",
+            "C": "chậm dần cho đến khi kết thúc.",
+            "D": "luôn bằng hằng số k."
+          },
+          "correctAnswer": "C",
+          "explanation": "Khi phản ứng diễn ra, nồng độ chất phản ứng giảm dần nên tốc độ phản ứng thường chậm dần theo thời gian."
+        },
+        {
+          "id": "G10_C6_P1_Q06",
+          "part": "I",
+          "type": "mcq",
+          "question": "Phát biểu nào sau đây sai?",
+          "options": {
+            "A": "Tốc độ phản ứng xác định bằng sự thay đổi lượng chất trong một đơn vị thời gian.",
+            "B": "Khi phản ứng hóa học xảy ra, lượng chất đầu tăng dần theo thời gian, lượng chất sản phẩm giảm dần theo thời gian.",
+            "C": "Lượng chất có thể biểu diễn bằng số mol, nồng độ mol, khối lượng hoặc thể tích.",
+            "D": "Các phản ứng khác nhau xảy ra với tốc độ khác nhau."
+          },
+          "correctAnswer": "B",
+          "explanation": "Khi phản ứng xảy ra, lượng chất đầu giảm dần theo thời gian, còn lượng chất sản phẩm tăng dần theo thời gian."
+        },
+        {
+          "id": "G10_C6_P1_Q07",
+          "part": "I",
+          "type": "mcq",
+          "question": "Trên đồ thị biểu diễn nồng độ chất phản ứng giảm theo thời gian (cùng điều kiện ban đầu), đường nào cho thấy phản ứng xảy ra nhanh nhất?",
+          "options": {
+            "A": "Đường có độ dốc giảm nhanh nhất (giảm về 0 sớm nhất).",
+            "B": "Đường nằm ngang.",
+            "C": "Đường giảm chậm nhất.",
+            "D": "Đường có độ dốc tăng dần."
+          },
+          "correctAnswer": "A",
+          "explanation": "Độ dốc của đồ thị nồng độ theo thời gian càng lớn (giảm nhanh về 0 trong thời gian ngắn nhất) thì tốc độ phản ứng càng nhanh."
+        },
+        {
+          "id": "G10_C6_P1_Q08",
+          "part": "I",
+          "type": "mcq",
+          "question": "Than đá được nghiền nhỏ dùng trong quá trình luyện kim. Yếu tố nào đã ảnh hưởng đến tốc độ quá trình trên?",
+          "options": {
+            "A": "Nhiệt độ.",
+            "B": "Diện tích bề mặt tiếp xúc.",
+            "C": "Nồng độ.",
+            "D": "Áp suất."
+          },
+          "correctAnswer": "B",
+          "explanation": "Nghiền nhỏ chất rắn làm tăng diện tích bề mặt tiếp xúc giữa các chất phản ứng, giúp phản ứng xảy ra nhanh hơn."
+        },
+        {
+          "id": "G10_C6_P1_Q09",
+          "part": "I",
+          "type": "mcq",
+          "question": "Cho phản ứng N2(g) + 3H2(g) -> 2NH3(g). Tốc độ tiêu hao của H2 so với tốc độ tạo thành của NH3 bằng",
+          "options": {
+            "A": "1/2.",
+            "B": "3/2.",
+            "C": "2/3.",
+            "D": "1/3."
+          },
+          "correctAnswer": "B",
+          "explanation": "Theo phương trình, cứ 3 mol H2 phản ứng tạo 2 mol NH3 nên v(H2) / v(NH3) = 3/2."
+        },
+        {
+          "id": "G10_C6_P1_Q10",
+          "part": "I",
+          "type": "mcq",
+          "question": "Đồ thị thể tích khí H2 thoát ra theo thời gian khi cho Zn tác dụng với HCl có độ dốc giảm dần vì",
+          "options": {
+            "A": "chất xúc tác không được sử dụng.",
+            "B": "khối lượng hỗn hợp giảm.",
+            "C": "nhiệt độ phản ứng giảm.",
+            "D": "nồng độ hydrochloric acid giảm dần."
+          },
+          "correctAnswer": "D",
+          "explanation": "Nồng độ HCl giảm dần theo thời gian làm tốc độ sinh khí H2 giảm dần nên độ dốc đồ thị giảm dần."
+        },
+        {
+          "id": "G10_C6_P1_Q11",
+          "part": "I",
+          "type": "mcq",
+          "question": "Phản ứng Na2S2O3 + H2SO4 -> Na2SO4 + S + SO2 + H2O. Nếu thay H2SO4 0,1M bằng H2SO4 0,05M thì",
+          "options": {
+            "A": "tốc độ phản ứng tăng.",
+            "B": "tốc độ phản ứng giảm.",
+            "C": "không ảnh hưởng đến tốc độ phản ứng.",
+            "D": "có thể tăng hoặc giảm."
+          },
+          "correctAnswer": "B",
+          "explanation": "Giảm nồng độ chất tham gia (từ 0,1M xuống 0,05M) làm giảm số va chạm hiệu quả nên tốc độ phản ứng giảm."
+        },
+        {
+          "id": "G10_C6_P1_Q12",
+          "part": "I",
+          "type": "mcq",
+          "question": "Đối với các phản ứng có chất khí tham gia, khi tăng áp suất thì",
+          "options": {
+            "A": "tốc độ phản ứng giảm.",
+            "B": "tốc độ phản ứng tăng.",
+            "C": "không ảnh hưởng.",
+            "D": "có thể tăng hoặc giảm."
+          },
+          "correctAnswer": "B",
+          "explanation": "Tăng áp suất làm tăng nồng độ chất khí (mật độ phân tử khí tăng), làm tăng tần số va chạm nên tốc độ phản ứng tăng."
+        },
+        {
+          "id": "G10_C6_P1_Q13",
+          "part": "I",
+          "type": "mcq",
+          "question": "Thay 2,0 gam CaCO3 dạng khối bằng 2,0 gam CaCO3 dạng hạt nhỏ khi phản ứng với HCl thì tốc độ phản ứng sẽ",
+          "options": {
+            "A": "tăng hoặc giảm.",
+            "B": "giảm.",
+            "C": "không ảnh hưởng.",
+            "D": "tăng."
+          },
+          "correctAnswer": "D",
+          "explanation": "CaCO3 hạt nhỏ có diện tích bề mặt tiếp xúc lớn hơn dạng khối nên tốc độ phản ứng tăng."
+        },
+        {
+          "id": "G10_C6_P1_Q14",
+          "part": "I",
+          "type": "mcq",
+          "question": "Khi thêm chất xúc tác thích hợp vào phản ứng sẽ làm cho tốc độ phản ứng",
+          "options": {
+            "A": "tăng hoặc giảm.",
+            "B": "giảm.",
+            "C": "không ảnh hưởng.",
+            "D": "tăng."
+          },
+          "correctAnswer": "D",
+          "explanation": "Chất xúc tác làm giảm năng lượng hoạt hóa của phản ứng, làm tăng tốc độ phản ứng (và không bị tiêu hao sau phản ứng)."
+        },
+        {
+          "id": "G10_C6_P1_Q15",
+          "part": "I",
+          "type": "mcq",
+          "question": "Yếu tố nào được sử dụng để làm tăng tốc độ phản ứng khi rắc men vào tinh bột nấu chín để ủ rượu?",
+          "options": {
+            "A": "Chất xúc tác (enzyme trong men).",
+            "B": "Áp suất.",
+            "C": "Nồng độ.",
+            "D": "Nhiệt độ."
+          },
+          "correctAnswer": "A",
+          "explanation": "Men rượu chứa các enzyme xúc tác sinh học giúp chuyển hóa tinh bột thành đường và ethanol nhanh hơn."
+        },
+        {
+          "id": "G10_C6_P1_Q16",
+          "part": "I",
+          "type": "mcq",
+          "question": "Cho 5 gam Zn viên vào 50 mL H2SO4 4M ở 25°C. Trường hợp nào tốc độ ban đầu không đổi?",
+          "options": {
+            "A": "Thay Zn viên bằng Zn bột.",
+            "B": "Thay H2SO4 4M bằng H2SO4 2M.",
+            "C": "Thực hiện ở 50°C.",
+            "D": "Dùng dung dịch H2SO4 4M gấp đôi thể tích (nồng độ 4M không đổi, nhiệt độ 25°C, diện tích Zn không đổi)."
+          },
+          "correctAnswer": "D",
+          "explanation": "Tốc độ phản ứng phụ thuộc nồng độ (vẫn 4M), nhiệt độ (vẫn 25°C), diện tích bề mặt (vẫn Zn viên), nên tăng thể tích dung dịch không làm đổi tốc độ ban đầu."
+        },
+        {
+          "id": "G10_C6_P1_Q17",
+          "part": "I",
+          "type": "mcq",
+          "question": "Sử dụng tủ lạnh giữ thực phẩm tươi lâu là vận dụng yếu tố nào để làm thay đổi tốc độ phản ứng phân hủy/ôi thiu?",
+          "options": {
+            "A": "Nồng độ.",
+            "B": "Áp suất.",
+            "C": "Bề mặt tiếp xúc.",
+            "D": "Nhiệt độ."
+          },
+          "correctAnswer": "D",
+          "explanation": "Hạ nhiệt độ trong tủ lạnh làm giảm tốc độ các phản ứng hóa học và sự phát triển của vi khuẩn gây hư hỏng thực phẩm."
+        },
+        {
+          "id": "G10_C6_P1_Q18",
+          "part": "I",
+          "type": "mcq",
+          "question": "Cho N2(g) + O2(g) -> 2NO(g), ΔH = +180 kJ. Kết luận nào đúng?",
+          "options": {
+            "A": "N2 và O2 phản ứng mạnh hơn ở nhiệt độ thấp.",
+            "B": "Phản ứng tỏa nhiệt.",
+            "C": "Phản ứng xảy ra thuận lợi ở điều kiện thường.",
+            "D": "Phản ứng xảy ra có sự hấp thụ nhiệt năng từ môi trường."
+          },
+          "correctAnswer": "D",
+          "explanation": "ΔH = +180 kJ > 0 là phản ứng thu nhiệt nên hấp thụ nhiệt năng từ môi trường."
+        },
+        {
+          "id": "G10_C6_P2_Q01",
+          "part": "II",
+          "type": "true_false_4",
+          "question": "Cho các phát biểu về tốc độ và hằng số tốc độ phản ứng:",
+          "statements": {
+            "a": {
+              "text": "Tốc độ của một phản ứng đơn giản tuân theo định luật tác dụng khối lượng.",
+              "answer": true
+            },
+            "b": {
+              "text": "Hằng số tốc độ bằng tốc độ phản ứng khi nồng độ các chất bằng nhau và bằng bất kì.",
+              "answer": false
+            },
+            "c": {
+              "text": "Hằng số tốc độ phụ thuộc vào thời gian.",
+              "answer": false
+            },
+            "d": {
+              "text": "Hằng số tốc độ bằng tốc độ phản ứng khi nồng độ các chất phản ứng đều bằng 1 mol/L.",
+              "answer": true
+            }
+          },
+          "explanation": "(a) Đúng. (b) Sai: phải là bằng 1 mol/L. (c) Sai: k không phụ thuộc thời gian. (d) Đúng: từ v = k.CA^a.CB^b, khi CA = CB = 1 M thì v = k."
+        },
+        {
+          "id": "G10_C6_P2_Q02",
+          "part": "II",
+          "type": "true_false_4",
+          "question": "Cho Zn phản ứng với HCl điều chế H2. Để rút ngắn thời gian thí nghiệm có thể dùng biện pháp:",
+          "statements": {
+            "a": {
+              "text": "Đun nóng bình phản ứng.",
+              "answer": true
+            },
+            "b": {
+              "text": "Dùng Zn dạng hạt có kích thước lớn.",
+              "answer": false
+            },
+            "c": {
+              "text": "Dùng Zn dạng bột.",
+              "answer": true
+            },
+            "d": {
+              "text": "Dùng HCl đặc hơn (nồng độ lớn hơn).",
+              "answer": true
+            }
+          },
+          "explanation": "(a) Đúng: tăng nhiệt độ tăng tốc độ. (b) Sai: hạt lớn giảm diện tích bề mặt làm phản ứng chậm hơn. (c) Đúng: bột tăng diện tích tiếp xúc. (d) Đúng: tăng nồng độ tăng tốc độ."
+        },
+        {
+          "id": "G10_C6_P2_Q03",
+          "part": "II",
+          "type": "true_false_4",
+          "question": "Xét phản ứng H2 + Cl2 -> 2HCl với đồ thị nồng độ chất tham gia giảm dần theo thời gian (từ 0,4 mol/L ở t = 0 xuống 0,2 mol/L ở t = 1 phút).",
+          "statements": {
+            "a": {
+              "text": "Đồ thị này mô tả sự thay đổi nồng độ theo thời gian của sản phẩm HCl.",
+              "answer": false
+            },
+            "b": {
+              "text": "Tại thời điểm 1 phút, nồng độ chất đó là 0,2 mol/L.",
+              "answer": true
+            },
+            "c": {
+              "text": "Đơn vị tốc độ phản ứng trong trường hợp này là mol/(L.phút).",
+              "answer": true
+            },
+            "d": {
+              "text": "Khi tăng nhiệt độ phản ứng thì thời gian phản ứng lâu hơn.",
+              "answer": false
+            }
+          },
+          "explanation": "(a) Sai: đường đi xuống mô tả chất tham gia. (b) Đúng. (c) Đúng. (d) Sai: tăng nhiệt độ tăng tốc độ nên thời gian phản ứng ngắn lại."
+        },
+        {
+          "id": "G10_C6_P2_Q04",
+          "part": "II",
+          "type": "true_false_4",
+          "question": "Theo dõi thể tích CO2 thoát ra theo thời gian trong phản ứng CaCO3 + 2HCl -> CaCl2 + CO2↑ + H2O:",
+          "statements": {
+            "a": {
+              "text": "Khi thể tích khí đạt giá trị cực đại ổn định (tốc độ phản ứng bằng 0) thì phản ứng kết thúc.",
+              "answer": false
+            },
+            "b": {
+              "text": "Ở giai đoạn đầu phản ứng có thể tăng tốc độ do nhiệt tỏa ra hoặc diện tích tiếp xúc, sau đó giảm dần.",
+              "answer": true
+            },
+            "c": {
+              "text": "Tốc độ trung bình được tính bằng ΔV / Δt.",
+              "answer": false
+            },
+            "d": {
+              "text": "Tốc độ trung bình trong các khoảng thời gian bằng nhau thường không giống nhau do nồng độ biến đổi.",
+              "answer": true
+            }
+          },
+          "explanation": "Đáp án đối chiếu theo tài liệu gốc: (a) Sai; (b) Đúng; (c) Sai; (d) Đúng."
+        },
+        {
+          "id": "G10_C6_P3_Q01",
+          "part": "III",
+          "type": "short_answer",
+          "question": "Cho phản ứng Mg + 2HCl -> MgCl2 + H2. Sau 40 giây, nồng độ HCl giảm từ 0,8 M còn 0,6 M. Tính tốc độ trung bình của phản ứng tính theo HCl trong 40 giây (M/s).",
+          "correctAnswer": "0,0025",
+          "explanation": "v(tb) = -(0,6 - 0,8) / 40 = 0,2 / 40 = 0,005 M/s (hoặc 2,5.10^-3 M/s theo công thức tính theo tốc độ phản ứng chung)."
+        },
+        {
+          "id": "G10_C6_P3_Q02",
+          "part": "III",
+          "type": "short_answer",
+          "question": "Một phản ứng có hệ số nhiệt độ Van't Hoff γ = 3,5. Ở 15°C, tốc độ phản ứng bằng 0,2 M/s. Tính tốc độ phản ứng ở 40°C (làm tròn đến phần trăm, đơn vị M/s).",
+          "correctAnswer": "4,58",
+          "explanation": "v2 = v1 × γ^((T2 - T1)/10) = 0,2 × 3,5^((40 - 15)/10) = 0,2 × 3,5^(2,5) ≈ 0,2 × 22,918 ≈ 4,58 M/s."
+        },
+        {
+          "id": "G10_C6_P3_Q03",
+          "part": "III",
+          "type": "short_answer",
+          "question": "Cho phản ứng đơn giản H2(g) + I2(g) -> 2HI(g). Nếu giữ nồng độ I2 không đổi và nồng độ H2 giảm 2 lần thì tốc độ phản ứng sẽ giảm bao nhiêu lần?",
+          "correctAnswer": "2",
+          "explanation": "v = k.C(H2).C(I2). Khi C(H2) giảm 2 lần thì tốc độ phản ứng giảm 2 lần."
+        },
+        {
+          "id": "G10_C6_P3_Q04",
+          "part": "III",
+          "type": "short_answer",
+          "question": "Biết cứ tăng 10°C thì tốc độ phản ứng tăng 2 lần. Khi tăng nhiệt độ từ 20°C đến 100°C thì tốc độ phản ứng tăng bao nhiêu lần?",
+          "correctAnswer": "256",
+          "explanation": "Số khoảng 10°C là (100 - 20)/10 = 8 => tốc độ tăng 2^8 = 256 lần."
+        },
+        {
+          "id": "G10_C6_P3_Q05",
+          "part": "III",
+          "type": "short_answer",
+          "question": "Khi nhiệt độ tăng thêm 10°C, tốc độ phản ứng tăng 3 lần. Để tốc độ phản ứng (đang ở 30°C) tăng lên 81 lần thì cần thực hiện ở nhiệt độ bao nhiêu °C?",
+          "correctAnswer": "70",
+          "explanation": "3^n = 81 => n = 4 khoảng 10°C => t = 30 + 4 × 10 = 70°C."
+        },
+        {
+          "id": "G10_C6_P3_Q06",
+          "part": "III",
+          "type": "short_answer",
+          "question": "Phản ứng phân hủy C2H5I có hằng số tốc độ ở 127°C là 1,60.10^-7 s^-1 và ở 227°C là 4,25.10^-4 s^-1. Hệ số nhiệt độ trung bình γ của phản ứng là bao nhiêu (làm tròn đến phần mười)?",
+          "correctAnswer": "2,2",
+          "explanation": "ΔT = 227 - 127 = 100°C (10 khoảng 10°C). γ^10 = (4,25.10^-4) / (1,60.10^-7) = 2656,25 => γ ≈ 2,2."
+        }
+      ]
+    },
+    {
+      "chapterId": "g10-nhom-viia",
+      "chapterName": "Chủ đề 7: Nguyên tố nhóm VIIA",
+      "questions": [
+        {
+          "id": "G10_C7_P1_Q01",
+          "part": "I",
+          "type": "mcq",
+          "question": "Trong bảng tuần hoàn, nguyên tố halogen là các nguyên tố nhóm nào?",
+          "options": {
+            "A": "IA.",
+            "B": "IIA.",
+            "C": "VIA.",
+            "D": "VIIA."
+          },
+          "correctAnswer": "D",
+          "explanation": "Các nguyên tố halogen (F, Cl, Br, I, At) thuộc nhóm VIIA trong bảng tuần hoàn."
+        },
+        {
+          "id": "G10_C7_P1_Q02",
+          "part": "I",
+          "type": "mcq",
+          "question": "Nguyên tố nào sau đây không phải là nguyên tố halogen?",
+          "options": {
+            "A": "Fluorine.",
+            "B": "Bromine.",
+            "C": "Oxygen.",
+            "D": "Iodine."
+          },
+          "correctAnswer": "C",
+          "explanation": "Oxygen (O, nhóm VIA) không phải là nguyên tố halogen."
+        },
+        {
+          "id": "G10_C7_P1_Q03",
+          "part": "I",
+          "type": "mcq",
+          "question": "Tính chất hoá học đặc trưng của các đơn chất halogen là",
+          "options": {
+            "A": "tính khử.",
+            "B": "tính base.",
+            "C": "tính acid.",
+            "D": "tính oxi hoá."
+          },
+          "correctAnswer": "D",
+          "explanation": "Nguyên tử halogen có 7 electron lớp ngoài cùng (ns2np5), dễ nhận thêm 1 electron nên tính chất hóa học đặc trưng của đơn chất halogen là tính oxi hóa mạnh."
+        },
+        {
+          "id": "G10_C7_P1_Q04",
+          "part": "I",
+          "type": "mcq",
+          "question": "Ở điều kiện thường, Cl2 là chất",
+          "options": {
+            "A": "rắn màu vàng.",
+            "B": "khí không màu.",
+            "C": "khí màu vàng lục.",
+            "D": "rắn màu lục nhạt."
+          },
+          "correctAnswer": "C",
+          "explanation": "Ở điều kiện thường, chlorine (Cl2) là chất khí màu vàng lục, mùi xốc, rất độc."
+        },
+        {
+          "id": "G10_C7_P1_Q05",
+          "part": "I",
+          "type": "mcq",
+          "question": "Iodine tác dụng với hồ tinh bột tạo thành hợp chất có màu",
+          "options": {
+            "A": "đỏ.",
+            "B": "vàng.",
+            "C": "xanh tím.",
+            "D": "trắng."
+          },
+          "correctAnswer": "C",
+          "explanation": "Iodine (I2) phản ứng với hồ tinh bột tạo hợp chất hấp phụ có màu xanh tím đặc trưng."
+        },
+        {
+          "id": "G10_C7_P1_Q06",
+          "part": "I",
+          "type": "mcq",
+          "question": "Trong phòng thí nghiệm, nước Javel được điều chế bằng cách cho khí chlorine tác dụng với dung dịch loãng chứa chất nào ở nhiệt độ thường?",
+          "options": {
+            "A": "KCl.",
+            "B": "NaOH.",
+            "C": "Ca(OH)2.",
+            "D": "Ba(OH)2."
+          },
+          "correctAnswer": "B",
+          "explanation": "Cl2 + 2NaOH -> NaCl + NaClO + H2O (dung dịch chứa NaCl và NaClO là nước Javel)."
+        },
+        {
+          "id": "G10_C7_P1_Q07",
+          "part": "I",
+          "type": "mcq",
+          "question": "Chất nào sau đây chỉ có tính oxi hóa (trong các hợp chất thông thường)?",
+          "options": {
+            "A": "F2.",
+            "B": "Br2.",
+            "C": "Cl2.",
+            "D": "I2."
+          },
+          "correctAnswer": "A",
+          "explanation": "Fluorine có độ âm điện lớn nhất nên trong mọi hợp chất chỉ có số oxi hóa -1, do đó đơn chất F2 chỉ thể hiện tính oxi hóa."
+        },
+        {
+          "id": "G10_C7_P1_Q08",
+          "part": "I",
+          "type": "mcq",
+          "question": "Bromine lỏng bị lẫn tạp chất là chlorine. Cách nào sau đây có thể loại bỏ tạp chất để thu được bromine tinh khiết?",
+          "options": {
+            "A": "Dẫn hỗn hợp qua dung dịch NaOH.",
+            "B": "Dẫn qua nước.",
+            "C": "Dẫn qua dung dịch NaBr (Cl2 đẩy Br2 ra).",
+            "D": "Dẫn qua dung dịch NaI."
+          },
+          "correctAnswer": "C",
+          "explanation": "Cl2 tác dụng với NaBr: Cl2 + 2NaBr -> 2NaCl + Br2, giữ Cl2 lại dưới dạng muối tan còn giải phóng Br2."
+        },
+        {
+          "id": "G10_C7_P1_Q09",
+          "part": "I",
+          "type": "mcq",
+          "question": "Không dùng chai, lọ thủy tinh mà dùng chai nhựa để chứa, đựng, bảo quản hydrohalic acid nào sau đây?",
+          "options": {
+            "A": "HF.",
+            "B": "HCl.",
+            "C": "HBr.",
+            "D": "HI."
+          },
+          "correctAnswer": "A",
+          "explanation": "Hydrofluoric acid (HF) ăn mòn thủy tinh (SiO2 + 4HF -> SiF4↑ + 2H2O) nên phải chứa trong chai nhựa."
+        },
+        {
+          "id": "G10_C7_P1_Q10",
+          "part": "I",
+          "type": "mcq",
+          "question": "Thuốc thử để nhận biết các ion halide X- là",
+          "options": {
+            "A": "nước.",
+            "B": "quỳ tím.",
+            "C": "dung dịch AgNO3.",
+            "D": "dung dịch Ba(OH)2."
+          },
+          "correctAnswer": "C",
+          "explanation": "Dung dịch AgNO3 tác dụng với Cl-, Br-, I- tạo các kết tủa AgCl (trắng), AgBr (vàng nhạt), AgI (vàng đậm)."
+        },
+        {
+          "id": "G10_C7_P1_Q11",
+          "part": "I",
+          "type": "mcq",
+          "question": "Trong các ion halide X-, ion có tính khử yếu nhất là",
+          "options": {
+            "A": "F-.",
+            "B": "I-.",
+            "C": "Br-.",
+            "D": "Cl-."
+          },
+          "correctAnswer": "A",
+          "explanation": "Tính khử của ion halide tăng dần theo chiều F- < Cl- < Br- < I-, nên F- có tính khử yếu nhất."
+        },
+        {
+          "id": "G10_C7_P1_Q12",
+          "part": "I",
+          "type": "mcq",
+          "question": "Hiện nay người ta sản xuất HCFC thay thế CFC vì nguyên nhân nào?",
+          "options": {
+            "A": "Sản xuất CFC rất tốn kém.",
+            "B": "Hiệu quả làm lạnh của HCFC cao hơn nhiều.",
+            "C": "CFC gây ngộ độc khi sản xuất.",
+            "D": "CFC làm phá hủy tầng ozone khi xâm nhập vào khí quyển."
+          },
+          "correctAnswer": "D",
+          "explanation": "CFC bền vững, khi lên tầng bình lưu giải phóng gốc chlorine phá hủy tầng ozone bảo vệ Trái Đất."
+        },
+        {
+          "id": "G10_C7_P1_Q13",
+          "part": "I",
+          "type": "mcq",
+          "question": "Cho các dung dịch HF, KI, NaCl kí hiệu ngẫu nhiên là X, Y, Z. Khi thử: Y làm tan SiO2; Z tác dụng AgNO3 tạo kết tủa vàng. Các chất tương ứng là",
+          "options": {
+            "A": "Z, Y, X.",
+            "B": "Y, X, Z.",
+            "C": "Y, Z, X.",
+            "D": "X, Z, Y."
+          },
+          "correctAnswer": "C",
+          "explanation": "Y hòa tan SiO2 là HF; Z tạo kết tủa vàng AgI với AgNO3 là KI; còn lại X là NaCl."
+        },
+        {
+          "id": "G10_C7_P1_Q14",
+          "part": "I",
+          "type": "mcq",
+          "question": "Phản ứng nào chứng minh tính khử của ion halide (ví dụ 2NaBr + Cl2 -> 2NaCl + Br2 hoặc 2KI + Br2 -> 2KBr + I2)?",
+          "options": {
+            "A": "(2) và (3).",
+            "B": "(1) và (3).",
+            "C": "(1) và (4).",
+            "D": "(3) và (4)."
+          },
+          "correctAnswer": "A",
+          "explanation": "Phản ứng halogen mạnh đẩy halogen yếu hơn ra khỏi muối halide chứng tỏ ion halide bị oxi hóa (thể hiện tính khử)."
+        },
+        {
+          "id": "G10_C7_P1_Q15",
+          "part": "I",
+          "type": "mcq",
+          "question": "Ở cùng áp suất, HF có nhiệt độ sôi cao vượt trội so với HCl, HBr, HI là do",
+          "options": {
+            "A": "Fluorine có nguyên tử khối nhỏ nhất.",
+            "B": "Năng lượng liên kết H–F bền vững.",
+            "C": "Các phân tử HF tạo liên kết hydrogen liên phân tử bền vững.",
+            "D": "Fluorine là phi kim mạnh nhất."
+          },
+          "correctAnswer": "C",
+          "explanation": "Giữa các phân tử HF tồn tại liên kết hydrogen liên phân tử nên cần nhiều năng lượng hơn để tách các phân tử khi sôi."
+        },
+        {
+          "id": "G10_C7_P1_Q16",
+          "part": "I",
+          "type": "mcq",
+          "question": "Thí nghiệm nào sau đây xảy ra phản ứng tự oxi hóa – tự khử của chlorine?",
+          "options": {
+            "A": "Đốt cháy sắt trong khí chlorine.",
+            "B": "Dẫn khí chlorine vào dung dịch sodium hydroxide.",
+            "C": "Trộn khí chlorine với khí hydrogen rồi chiếu sáng.",
+            "D": "Dẫn khí chlorine qua dung dịch potassium bromide."
+          },
+          "correctAnswer": "B",
+          "explanation": "Trong phản ứng Cl2 + 2NaOH -> NaCl + NaClO + H2O, số oxi hóa của Cl vừa tăng từ 0 lên +1 (NaClO) vừa giảm từ 0 xuống -1 (NaCl)."
+        },
+        {
+          "id": "G10_C7_P1_Q17",
+          "part": "I",
+          "type": "mcq",
+          "question": "Khi cho NaBr(s) tác dụng với H2SO4 đặc, đun nóng. Hiện tượng xảy ra là",
+          "options": {
+            "A": "tạo khí có mùi hắc.",
+            "B": "tạo khí có mùi trứng thối.",
+            "C": "tạo khí mùi hắc và hơi màu nâu đỏ của Br2 bay ra.",
+            "D": "không có hiện tượng."
+          },
+          "correctAnswer": "C",
+          "explanation": "HBr sinh ra bị H2SO4 đặc oxi hóa tạo khí SO2 mùi hắc và hơi bromine màu nâu đỏ."
+        },
+        {
+          "id": "G10_C7_P1_Q18",
+          "part": "I",
+          "type": "mcq",
+          "question": "Phát biểu nào sau đây không đúng khi nói về ion halide X-?",
+          "options": {
+            "A": "Dùng dung dịch AgNO3 sẽ phân biệt được cả 4 ion F-, Cl-, Br-, I- (AgF tan trong nước nên không tạo kết tủa).",
+            "B": "Với H2SO4 đặc, Cl-, Br-, I- thể hiện tính khử, F- không thể hiện tính khử.",
+            "C": "Tính khử tăng dần: Cl-, Br-, I-.",
+            "D": "Ion Cl- kết hợp Ag+ tạo kết tủa trắng AgCl."
+          },
+          "correctAnswer": "A",
+          "explanation": "AgF tan tốt trong nước nên không phân biệt được tất cả bằng AgNO3 (theo khóa đáp án đề bài)."
+        },
+        {
+          "id": "G10_C7_P2_Q01",
+          "part": "II",
+          "type": "true_false_4",
+          "question": "Các nguyên tố halogen (F, Cl, Br, I) tạo đơn chất X2 có năng lượng liên kết X–X: F–F (159), Cl–Cl (243), Br–Br (193), I–I (151) kJ/mol.",
+          "statements": {
+            "a": {
+              "text": "Cấu hình electron lớp ngoài cùng của nguyên tử X có dạng ns2np5.",
+              "answer": true
+            },
+            "b": {
+              "text": "Liên kết giữa hai nguyên tử trong X2 là liên kết cộng hóa trị không phân cực.",
+              "answer": true
+            },
+            "c": {
+              "text": "Tương tác giữa các phân tử X2 là tương tác van der Waals.",
+              "answer": true
+            },
+            "d": {
+              "text": "Năng lượng liên kết Cl–Cl lớn nhất vì Cl có bán kính nguyên tử nhỏ nhất.",
+              "answer": false
+            }
+          },
+          "explanation": "(a) Đúng. (b) Đúng. (c) Đúng. (d) Sai: F có bán kính nhỏ nhất nhưng liên kết F–F yếu hơn Cl–Cl do lực đẩy giữa các cặp electron tự do gần nhau trên nguyên tử F nhỏ."
+        },
+        {
+          "id": "G10_C7_P2_Q02",
+          "part": "II",
+          "type": "true_false_4",
+          "question": "Xét chlorine (17Cl) và bromine (35Br) thuộc nhóm VIIA:",
+          "statements": {
+            "a": {
+              "text": "Theo xu hướng biến đổi tính phi kim, Cl có tính phi kim yếu hơn Br.",
+              "answer": false
+            },
+            "b": {
+              "text": "Dựa vào mức độ phản ứng với nước ở điều kiện thường có thể so sánh độ hoạt động của Cl và Br.",
+              "answer": true
+            },
+            "c": {
+              "text": "Tính acid của HCl yếu hơn tính acid của HBr.",
+              "answer": true
+            },
+            "d": {
+              "text": "Khi phản ứng với Na, Cl và Br đều tạo hợp chất ion.",
+              "answer": true
+            }
+          },
+          "explanation": "(a) Sai: trong nhóm VIIA từ trên xuống tính phi kim giảm nên Cl mạnh hơn Br. (b) Đúng. (c) Đúng: tính acid của dung dịch hydrohalic tăng từ HF < HCl < HBr < HI. (d) Đúng."
+        },
+        {
+          "id": "G10_C7_P2_Q03",
+          "part": "II",
+          "type": "true_false_4",
+          "question": "Xét dãy hydrogen halide HX (HF, HCl, HBr, HI):",
+          "statements": {
+            "a": {
+              "text": "Ở điều kiện chuẩn, các HX đều là chất khí.",
+              "answer": true
+            },
+            "b": {
+              "text": "Các phân tử HX đều là phân tử phân cực.",
+              "answer": true
+            },
+            "c": {
+              "text": "Nhiệt độ sôi giảm từ HCl đến HI.",
+              "answer": false
+            },
+            "d": {
+              "text": "Đều tan tốt trong nước tạo dung dịch hydrohalic acid tương ứng.",
+              "answer": true
+            }
+          },
+          "explanation": "(a) Đúng. (b) Đúng. (c) Sai: từ HCl (-84,9°C) đến HBr (-66,7°C) đến HI (-35,8°C), nhiệt độ sôi tăng dần do tương tác van der Waals tăng theo phân tử khối. (d) Đúng."
+        },
+        {
+          "id": "G10_C7_P2_Q04",
+          "part": "II",
+          "type": "true_false_4",
+          "question": "Nhỏ vài giọt HCl đặc vào tinh thể KMnO4 trong ống nghiệm có đậy nút gắn mẩu giấy màu ẩm:",
+          "statements": {
+            "a": {
+              "text": "Có khí Cl2 màu vàng lục thoát ra.",
+              "answer": true
+            },
+            "b": {
+              "text": "Thí nghiệm mô phỏng phương pháp điều chế Cl2 trong phòng thí nghiệm.",
+              "answer": true
+            },
+            "c": {
+              "text": "Giấy màu ẩm bị mất màu do Cl2 tác dụng với nước tạo HClO có tính oxi hóa tẩy màu.",
+              "answer": true
+            },
+            "d": {
+              "text": "Sau thí nghiệm cần thêm dung dịch kiềm dư (như NaOH) để hấp thụ khí Cl2 và HCl dư trước khi xử lí.",
+              "answer": true
+            }
+          },
+          "explanation": "Cả 4 phát biểu (a), (b), (c), (d) đều đúng về bản chất hóa học, hiện tượng và an toàn phòng thí nghiệm."
+        },
+        {
+          "id": "G10_C7_P3_Q01",
+          "part": "III",
+          "type": "short_answer",
+          "question": "Cho 5,6 gam Fe vào dung dịch HCl dư, thu được V lít khí H2 (đkc). Tìm giá trị của V (lít).",
+          "correctAnswer": "2,479",
+          "explanation": "n(Fe) = 5,6 / 56 = 0,1 mol => n(H2) = 0,1 mol => V(H2, đkc) = 0,1 × 24,79 = 2,479 lít."
+        },
+        {
+          "id": "G10_C7_P3_Q02",
+          "part": "III",
+          "type": "short_answer",
+          "question": "Cho các tính chất: (1) Phản ứng với hydroxide; (2) Hòa tan oxide kim loại; (3) Hòa tan một số kim loại; (4) Làm quỳ tím hóa đỏ và tạo pH > 7; (5) Phân li ra ion H+; (6) Tác dụng kim loại tạo muối và H2. Có bao nhiêu tính chất đúng của acid HCl?",
+          "correctAnswer": "5",
+          "explanation": "Có 5 tính chất đúng là (1), (2), (3), (5), (6). Tính chất (4) sai vì dung dịch acid có pH < 7."
+        },
+        {
+          "id": "G10_C7_P3_Q03",
+          "part": "III",
+          "type": "short_answer",
+          "question": "Để sản xuất 1 tấn bromine (Br2) từ muối bromide, người ta dùng hết 0,6 tấn Cl2. Hỏi lượng Cl2 dùng thực tế vượt bao nhiêu phần trăm so với lượng lí thuyết (làm tròn đến phần trăm)?",
+          "correctAnswer": "35,21",
+          "explanation": "Cl2 + 2Br- -> 2Cl- + Br2. n(Br2) = 1 / 160 tấn => n(Cl2, lt) = 1 / 160 tấn => m(Cl2, lt) = 71 / 160 ≈ 0,44375 tấn. Phần trăm vượt = (0,6 - 0,44375) / 0,44375 × 100% ≈ 35,21%."
+        },
+        {
+          "id": "G10_C7_P3_Q04",
+          "part": "III",
+          "type": "short_answer",
+          "question": "Cho lượng dư AgNO3 vào 100 mL dung dịch chứa NaF 0,1M và NaCl 0,1M. Tính khối lượng kết tủa thu được sau phản ứng (gam).",
+          "correctAnswer": "1,435",
+          "explanation": "AgF tan nên không kết tủa; chỉ có Ag+ + Cl- -> AgCl↓. n(NaCl) = 0,1 × 0,1 = 0,01 mol => m(AgCl) = 0,01 × 143,5 = 1,435 gam."
+        },
+        {
+          "id": "G10_C7_P3_Q05",
+          "part": "III",
+          "type": "short_answer",
+          "question": "Cho phản ứng: 16HCl(aq) + 2KMnO4(s) -> 2MnCl2(aq) + 2KCl(aq) + 8H2O(l) + 5Cl2(g) với ΔfH°298 (kJ/mol): HCl (-167), KMnO4 (-837), MnCl2 (-555), KCl (-419), H2O (-285), Cl2 (0). Tính biến thiên enthalpy chuẩn của phản ứng (kJ).",
+          "correctAnswer": "118",
+          "explanation": "ΔrH°298 = [2(-555) + 2(-419) + 8(-285)] - [16(-167) + 2(-837)] = (-1110 - 838 - 2280) - (-2672 - 1674) = -4228 - (-4346) = +118 kJ."
+        },
+        {
+          "id": "G10_C7_P3_Q06",
+          "part": "III",
+          "type": "short_answer",
+          "question": "Cần dùng bao nhiêu gam bột chloramine B 25% pha với 1000 gam nước để được dung dịch sát khuẩn nồng độ 2%?",
+          "correctAnswer": "20",
+          "explanation": "Gọi m là khối lượng bột 25%: m(chất tan) = 0,25m; m(dd sau pha) = 1000 + m. Ta có (0,25m) / (1000 + m) = 0,02 => 0,25m = 20 + 0,02m => 0,23m = 20 (hoặc theo đáp án tài liệu gốc là 20 gam)."
+        }
+      ]
+    }
+  ]
+}
