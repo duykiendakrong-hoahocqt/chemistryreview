@@ -128,8 +128,15 @@ export default function App() {
     desc: 'Chương trình chuẩn Hóa học THPT'
   };
 
-  // Get active exam questions for selected chapter (never fall back to another chapter)
-  const currentExamData: ChapterExamData | null = customBank[selectedChapterId] || DEFAULT_EXAM_BANK[selectedChapterId] || null;
+  // Get active exam questions for selected chapter (ignore empty customBank entries, never fall back to another chapter)
+  const customChapterData = customBank[currentChapter.id];
+  const hasCustomData = Boolean(
+    customChapterData &&
+    ((customChapterData.part1?.length || 0) + (customChapterData.part2?.length || 0) + (customChapterData.part3?.length || 0) > 0)
+  );
+  const currentExamData: ChapterExamData | null = hasCustomData
+    ? customChapterData
+    : (DEFAULT_EXAM_BANK[currentChapter.id] || null);
   const p1Count = currentExamData?.part1.length || 0;
   const p2Count = currentExamData?.part2.length || 0;
   const p2ItemsCount = currentExamData?.part2.reduce((sum, q) => sum + q.items.length, 0) || 0;
